@@ -6342,7 +6342,12 @@
    "modelVer": "20261210-132",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1796952559248,
-   "scored": false
+   "scored": true,
+   "actualScore": "2:1",
+   "actualResult": "H",
+   "hit": true,
+   "brier": 0.2454,
+   "scoredAt": 1797112738109
   },
   {
    "kickoffISO": "2026-12-13T03:45:00+08:00",
@@ -6379,7 +6384,12 @@
    "modelVer": "20261210-132",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1796952559248,
-   "scored": false
+   "scored": true,
+   "actualScore": "1:0",
+   "actualResult": "H",
+   "hit": true,
+   "brier": 0.5208,
+   "scoredAt": 1797112738109
   },
   {
    "kickoffISO": "2026-12-13T03:45:00+08:00",
@@ -6416,7 +6426,12 @@
    "modelVer": "20261210-132",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1796952559248,
-   "scored": false
+   "scored": true,
+   "actualScore": "0:1",
+   "actualResult": "A",
+   "hit": false,
+   "brier": 1.6243,
+   "scoredAt": 1797112738109
   },
   {
    "kickoffISO": "2026-12-13T03:45:00+08:00",
@@ -6453,7 +6468,12 @@
    "modelVer": "20261210-132",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1796952559248,
-   "scored": false
+   "scored": true,
+   "actualScore": "2:0",
+   "actualResult": "H",
+   "hit": false,
+   "brier": 1.0414,
+   "scoredAt": 1797112738109
   },
   {
    "kickoffISO": "2026-12-13T03:45:00+08:00",
@@ -6490,7 +6510,12 @@
    "modelVer": "20261210-132",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1796952559248,
-   "scored": false
+   "scored": true,
+   "actualScore": "1:2",
+   "actualResult": "A",
+   "hit": false,
+   "brier": 0.8978,
+   "scoredAt": 1797112738109
   },
   {
    "kickoffISO": "2026-12-13T03:45:00+08:00",
@@ -6527,7 +6552,12 @@
    "modelVer": "20261210-132",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1796952559248,
-   "scored": false
+   "scored": true,
+   "actualScore": "3:0",
+   "actualResult": "H",
+   "hit": true,
+   "brier": 0.2055,
+   "scoredAt": 1797112738109
   },
   {
    "kickoffISO": "2026-12-13T03:45:00+08:00",
@@ -6564,7 +6594,12 @@
    "modelVer": "20261210-132",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1796952559248,
-   "scored": false
+   "scored": true,
+   "actualScore": "4:2",
+   "actualResult": "H",
+   "hit": false,
+   "brier": 0.7531,
+   "scoredAt": 1797112738109
   },
   {
    "kickoffISO": "2026-12-13T04:00:00+08:00",
@@ -9712,6 +9747,6 @@
    "scored": false
   }
  ],
- "generatedAt": "2026-12-13 05:42",
+ "generatedAt": "2026-12-13 05:58",
  "modelVer": "20261210-150"
 }
