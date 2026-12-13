@@ -265,13 +265,14 @@ input:focus,select:focus{outline:none;border-color:var(--acc)}
 .jcrow .teams{display:flex;align-items:center;flex-wrap:wrap;gap:4px 7px;font-size:16px;font-weight:800;margin:9px 0 11px;line-height:1.4;letter-spacing:-.01em}
 .jcrow .teams .rq{background:var(--amb-bg);color:var(--amb);font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
 .jcrow .teams .predgo{margin-left:auto;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;font-size:11.5px;font-weight:700;padding:3.5px 11px;border-radius:999px;white-space:nowrap}
-.odrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:6px}
-.od{flex:1;min-width:64px;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:9px 6px;font-size:12px;color:var(--mut);position:relative;overflow:hidden;cursor:pointer;user-select:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
-.od .od-lb{display:block;font-size:11.5px;color:var(--mut)}
-.od .od-val,.jcall .odgrid .od-val{display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap}
-.od b{display:inline;color:var(--txt);font-size:15px;font-variant-numeric:tabular-nums}
-.jc-init{display:none;font-size:10.5px;font-weight:600;color:#fde047;background:rgba(245,158,11,.15);border:1px solid rgba(245,158,11,.35);padding:0 4px;border-radius:4px;white-space:nowrap}
+.odrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:6px}
+.od{min-width:0;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:9px 6px;min-height:58px;font-size:12px;color:var(--mut);position:relative;overflow:hidden;cursor:pointer;user-select:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.od .od-lb{display:block;font-size:11.5px;color:var(--mut);line-height:1.2}
+.od .od-val,.jcall .odgrid .od-val{display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;min-height:20px;line-height:1.2;max-width:100%}
+.od b{display:inline;color:var(--txt);font-size:15px;font-variant-numeric:tabular-nums;line-height:1.2}
+.jc-init{display:none;font-size:10px;font-weight:600;color:#fde047;background:rgba(245,158,11,.15);border:1px solid rgba(245,158,11,.35);padding:1px 4px;border-radius:4px;white-space:nowrap;line-height:1.2}
 .show-init .jc-init{display:inline-block}
+.od.show-init,.jcall .odgrid>span.show-init{border-color:rgba(245,158,11,.55)}
 details.jcall{margin-top:10px}
 details.jcall summary{color:var(--acc);font-size:12.5px;font-weight:600;cursor:pointer;padding:2px 0}
 details.jcall[open] > *:not(summary){animation:fadeSlide .22s var(--ease)}
@@ -544,5 +545,7 @@ body:not(.ds-mode) .ls-card{border-radius:16px;padding:12px 14px;margin-bottom:1
 @media (max-width:520px){
   .jcall .odgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
   .jcall .odgrid.odgrid-tg{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .jcall .odgrid>span{padding:9px 4px;min-height:52px}
+  .jcall .odgrid>span{padding:9px 3px;min-height:54px}
+  .jcall .odgrid>span b,.od b{font-size:13.5px}
+  .jc-init{font-size:9px;padding:0 3px}
 }
