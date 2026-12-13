@@ -523,3 +523,17 @@ body.ds-mode .ls-card .liveprob{display:none}
 header{z-index:60}
 .trgrid{grid-template-columns:repeat(auto-fit,minmax(115px,1fr))}
 body:not(.ds-mode) .ls-card{border-radius:16px;padding:12px 14px;margin-bottom:10px;box-shadow:var(--shadow),var(--inset)}
+
+/* v190：竞猜展开区 比分/总进球/半全场 卡片网格化，告别拥挤 */
+.jcall-sec{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+.jcall-hd{font-size:12.5px;font-weight:700;color:var(--txt);padding-left:8px;border-left:3px solid var(--acc);margin-bottom:8px}
+.jcall .odgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:6px;margin-top:0}
+.jcall .odgrid.odgrid-tg{grid-template-columns:repeat(4,minmax(0,1fr))}
+.jcall .odgrid.odgrid-htft{grid-template-columns:repeat(3,minmax(0,1fr))}
+.jcall .odgrid>span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:7px 4px;border-radius:10px;background:var(--panel2);border:1px solid var(--line);font-size:11.5px;color:var(--mut);text-align:center}
+.jcall .odgrid>span b{font-size:14px;color:var(--txt);line-height:1.2}
+.jcall .odgrid>span .ds-up,.jcall .odgrid>span .ds-dn{font-size:11px;margin-left:2px}
+@media (max-width:520px){
+  .jcall .odgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .jcall .odgrid.odgrid-tg{grid-template-columns:repeat(4,minmax(0,1fr))}
+}

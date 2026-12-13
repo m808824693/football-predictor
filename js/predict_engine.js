@@ -661,10 +661,10 @@ function jcRow(m) {
     return "";
   };
   const od = (lb, v, pv) => `<span class="od">${lb}<b>${v != null ? Number(v).toFixed(2) : "--"}</b>${arr(v, pv)}</span>`;
-  const grid = (obj, pobj, keys) => `<div class="odgrid">${keys.map(k => {
+  const grid = (obj, pobj, keys, cls) => `<div class="odgrid ${cls || ""}">${keys.map(k => {
     const cv = obj && obj[k] != null ? obj[k] : null;
     const pv = pobj && pobj[k] != null ? pobj[k] : null;
-    return `<span>${k} <b>${cv != null ? Number(cv).toFixed(2) : "--"}</b>${arr(cv, pv)}</span>`;
+    return `<span><span>${k}</span><b>${cv != null ? Number(cv).toFixed(2) : "--"}${arr(cv, pv)}</b></span>`;
   }).join("")}</div>`;
   const pSpf = p30.spf || [], pRq = p30.rqspf || [];
   return `<div class="jcrow">
@@ -674,11 +674,11 @@ function jcRow(m) {
     ${(() => { const mv = devigOdds(m.spf); return mv ? `<div class="impbar"><span>去水隐含</span><span>胜 <b>${(mv.probs[0]*100).toFixed(1)}%</b></span><span>平 <b>${(mv.probs[1]*100).toFixed(1)}%</b></span><span>负 <b>${(mv.probs[2]*100).toFixed(1)}%</b></span><span style="margin-left:auto">返还率 ${mv.payout.toFixed(1)}%</span></div>` : ""; })()}
     <div class="odrow">${od("让胜", m.rqspf[0], pRq[0])}${od("让平", m.rqspf[1], pRq[1])}${od("让负", m.rqspf[2], pRq[2])}</div>
     <details class="jcall"><summary>展开全部玩法：胜平负 / 让球 / 比分 / 总进球 / 半全场（含半小时升降）</summary>
-      <p class="note" style="margin-top:6px">胜平负</p><div class="odrow">${od("胜", m.spf[0], pSpf[0])}${od("平", m.spf[1], pSpf[1])}${od("负", m.spf[2], pSpf[2])}</div>
-      <p class="note" style="margin-top:6px">让球胜平负 (${m.rq > 0 ? "+" + m.rq : m.rq})</p><div class="odrow">${od("让胜", m.rqspf[0], pRq[0])}${od("让平", m.rqspf[1], pRq[1])}${od("让负", m.rqspf[2], pRq[2])}</div>
-      <p class="note" style="margin-top:6px">比分</p>${grid(m.score, p30.score, Object.keys(m.score || {}))}
-      <p class="note" style="margin-top:6px">总进球数</p>${grid(m.tg, p30.tg, Object.keys(m.tg || {}))}
-      <p class="note" style="margin-top:6px">半全场</p>${grid(m.htft, p30.htft, Object.keys(m.htft || {}))}
+      <div class="jcall-sec"><div class="jcall-hd">胜平负</div><div class="odrow">${od("胜", m.spf[0], pSpf[0])}${od("平", m.spf[1], pSpf[1])}${od("负", m.spf[2], pSpf[2])}</div></div>
+      <div class="jcall-sec"><div class="jcall-hd">让球胜平负 (${m.rq > 0 ? "+" + m.rq : m.rq})</div><div class="odrow">${od("让胜", m.rqspf[0], pRq[0])}${od("让平", m.rqspf[1], pRq[1])}${od("让负", m.rqspf[2], pRq[2])}</div></div>
+      <div class="jcall-sec"><div class="jcall-hd">比分</div>${grid(m.score, p30.score, Object.keys(m.score || {}), "odgrid-score")}</div>
+      <div class="jcall-sec"><div class="jcall-hd">总进球数</div>${grid(m.tg, p30.tg, Object.keys(m.tg || {}), "odgrid-tg")}</div>
+      <div class="jcall-sec"><div class="jcall-hd">半全场</div>${grid(m.htft, p30.htft, Object.keys(m.htft || {}), "odgrid-htft")}</div>
     </details>
     <div style="margin-top:8px"><button class="btn ghost sm" onclick="loadJCBg(this,'${esc(m.code)}')">📊 两队背景（近10场）</button><div class="jcbg"></div></div>
   </div>`;
