@@ -272,10 +272,11 @@
         BASE_ODDS = snap; LAST_UPD = data.updatedAt;
         try { localStorage.setItem('jc-odds-base-v1', JSON.stringify(BASE_ODDS)); localStorage.setItem('jc-odds-arrows-v1', JSON.stringify({ at: LAST_UPD, arrows: ARROWS })); } catch (e) {}
       }
-      // 优先以 matches.json 服务端 30 分钟快照 (m.prev30) 计算五项玩法赔率升降箭头
+      // 优先以 matches.json 服务端 30 分钟快照 (m.prev30) 或独立 jc_odds_30m.json 计算五项玩法赔率升降箭头
       rawAll.forEach(m => {
-        if (!m || !m.code || !m.prev30) return;
-        const p30 = m.prev30;
+        if (!m || !m.code) return;
+        const p30 = m.prev30 || (window._JC_O30M && window._JC_O30M.matches && window._JC_O30M.matches[m.code]) || null;
+        if (!p30) return;
         const cmp = (kind, key, cur, pv) => {
           const c = parseFloat(cur), p = parseFloat(pv);
           if (isNaN(c) || isNaN(p)) return;
@@ -289,6 +290,7 @@
         Object.entries(m.htft || {}).forEach(([k, v]) => cmp('htft', k, v, (p30.htft || {})[k]));
       });
       META = { dateLabel: data.dateLabel || '', updatedAt: data.updatedAt || '', source: data.source || '' };
+      window._LAST_JC_RAW = data;
       const manual = matches.filter(m => (m.code || '').indexOf('手动') === 0);
       let all = buildMatches(data.matches || [], data.dateLabel || '');
       (data.upcomingDays || []).forEach(d => { all = all.concat(buildMatches(d.matches || [], d.dateLabel || '')); });
@@ -296,11 +298,23 @@
       DAYS = 1 + (data.upcomingDays || []).length;
       applySaved();
     }
+    async function loadO30m() {
+      try {
+        const r = await fetch(DATA_BASE + 'jc_odds_30m.json?t=' + Math.floor(Date.now() / 60000));
+        if (r && r.ok) { window._JC_O30M = await r.json(); if (matches && matches.length) { applyData({ ...META, matches: matches, upcomingDays: [] }); } }
+      } catch (e) {}
+    }
+    fetch(DATA_BASE + 'jc_odds_30m.json?t=' + Math.floor(Date.now() / 60000)).then(r => r && r.ok ? r.json() : null).then(j => { if (j && j.matches) { window._JC_O30M = j; if (typeof matches !== 'undefined' && matches.length) { const raw0 = window._LAST_JC_RAW; if (raw0) { applyData(raw0); render(); } } } }).catch(() => {});
     async function pollOdds() {
       try {
-        const res = await fetch(DATA_BASE + 'matches.json?t=' + Date.now(), { cache: 'no-store' });
+        const [res, o30] = await Promise.all([
+          fetch(DATA_BASE + 'matches.json?t=' + Date.now(), { cache: 'no-store' }),
+          fetch(DATA_BASE + 'jc_odds_30m.json?t=' + Math.floor(Date.now() / 60000)).then(r => r && r.ok ? r.json() : null).catch(() => null)
+        ]);
+        if (o30 && o30.matches) window._JC_O30M = o30;
         if (!res.ok) return;
         const data = await res.json();
+        window._LAST_JC_RAW = data;
         if (data.updatedAt && data.updatedAt !== LAST_UPD && data.matches && data.matches.length) { applyData(data); render(); }
       } catch (e) {}
     }

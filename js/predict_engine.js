@@ -650,8 +650,9 @@ async function loadJC() {
   try { buildJcLgOv(jcData); } catch (e) {} /* v94：F28 竞彩联赛覆盖图谱（当日+未来日+赛果） */
   return jcData;
 }
+let JC_ODDS_30M = null;
 function jcRow(m) {
-  const p30 = m.prev30 || {};
+  const p30 = m.prev30 || ((JC_ODDS_30M && JC_ODDS_30M.matches && JC_ODDS_30M.matches[m.code]) ? { at: JC_ODDS_30M.at, ...JC_ODDS_30M.matches[m.code] } : {});
   const arr = (cur, prev) => {
     if (cur == null || prev == null || isNaN(Number(cur)) || isNaN(Number(prev))) return "";
     const d = Number(cur) - Number(prev);
@@ -692,7 +693,11 @@ async function loadJingcai() {
   }
   const box = $("jcBody");
   try {
-    const d = await loadJC();
+    const [d, o30] = await Promise.all([
+      loadJC(),
+      fetch(dynUrl("jc_odds_30m.json?t=" + Math.floor(Date.now() / 60000))).then(r => r && r.ok ? r.json() : null).catch(() => null)
+    ]);
+    if (o30 && o30.matches) JC_ODDS_30M = o30;
     Object.keys(JC_BY_CODE).forEach(k => delete JC_BY_CODE[k]);
     (d.matches || []).forEach(m => JC_BY_CODE[m.code] = m);
     (d.upcomingDays || []).forEach(day => (day.matches || []).forEach(m => JC_BY_CODE[m.code] = m));
