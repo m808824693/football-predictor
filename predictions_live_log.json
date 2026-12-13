@@ -7224,7 +7224,12 @@
    "modelVer": "20261210-142",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1796995759993,
-   "scored": false
+   "scored": true,
+   "actualScore": "1:6",
+   "actualResult": "A",
+   "hit": true,
+   "brier": 0.2446,
+   "scoredAt": 1797156890027
   },
   {
    "kickoffISO": "2026-12-13T18:30:00+08:00",
@@ -9817,6 +9822,6 @@
    "scored": false
   }
  ],
- "generatedAt": "2026-12-13 16:14",
+ "generatedAt": "2026-12-13 18:14",
  "modelVer": "20261210-150"
 }
