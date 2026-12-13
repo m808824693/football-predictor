@@ -2,15 +2,15 @@
    - HTML 外壳与拆分后的 CSS/JS、crests.json、zh_dict.json 走 stale-while-revalidate：缓存秒开、后台静默更新
    - matches.json / version.json 网络优先保新鲜
    - 其余同源静态资源网络优先、失败回退缓存 */
-const CACHE = 'football-predictor-v187';
+const CACHE = 'football-predictor-v188';
 const CORE = [
   './',
   './index.html',
-  './css/app.css?v=20261213-187',
-  './js/zh_translator.js?v=20261213-187',
-  './js/cn_dict.js?v=20261213-187',
-  './js/app_core.js?v=20261213-187',
-  './js/views_detail.js?v=20261213-187',
+  './css/app.css?v=20261213-188',
+  './js/zh_translator.js?v=20261213-188',
+  './js/cn_dict.js?v=20261213-188',
+  './js/app_core.js?v=20261213-188',
+  './js/views_detail.js?v=20261213-188',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -41,12 +41,16 @@ self.addEventListener('fetch', event => {
       const cache = await caches.open(CACHE);
       const hit = await cache.match(event.request, { ignoreSearch: isDoc }) || (isDoc ? await cache.match('./index.html', { ignoreSearch: true }) : null);
       const net = fetch(event.request).then(res => {
-        if (res && res.ok) cache.put(event.request, res.clone()).catch(() => {});
+        if (res && res.ok && !res.redirected) cache.put(event.request, res.clone()).catch(() => {});
         return res;
       }).catch(() => null);
       if (hit) { event.waitUntil(net); return hit; }
       const res = await net;
-      return res || Response.error();
+      if (!res) return Response.error();
+      if (res.redirected) {
+        return new Response(res.body, { status: res.status, statusText: res.statusText, headers: res.headers });
+      }
+      return res;
     })());
     return;
   }

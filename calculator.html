@@ -315,7 +315,7 @@
       } catch (e) {}
     }
     /* v55：点“分析”跳回主页预测板块并展开该场（index.html?pred=场次编号） */
-    function analyzeMatch(idx) { const m = matches[idx]; if (m && m.code) location.href = "index.html?pred=" + encodeURIComponent(m.code); }
+    function analyzeMatch(idx) { const m = matches[idx]; if (m && m.code) location.href = "./?pred=" + encodeURIComponent(m.code); }
     function applySaved() {
       try {
         const raw = localStorage.getItem('jc-calc-v5');

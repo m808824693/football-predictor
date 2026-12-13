@@ -572,7 +572,7 @@ async function openCacheTeam(teamName, leagueId) {
     const slug = (typeof ESPN_BY_ID !== "undefined" && ESPN_BY_ID[leagueId]) || null;
     if (slug) {
       const ds = off => { const d = new Date(Date.now() + off * 864e5); return `${d.getUTCFullYear()}${String(d.getUTCMonth() + 1).padStart(2, "0")}${String(d.getUTCDate()).padStart(2, "0")}`; };
-      const r = await fetchT(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${ds(-70)}-${ds(0)}&limit=400`, {}, 6000);
+      const r = await fetchT(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${ds(0)}`, {}, 4000);
       if (r && r.ok) {
         const j = await r.json();
         const espnRecent = [];
@@ -808,7 +808,7 @@ async function searchTeams() {
           const en = r.team_name || "";
           const cn = tcn(en);
           if (en.toLowerCase().includes(ql) || en.toLowerCase().includes(qe) || cn.toLowerCase().includes(ql)) {
-            const k = lid + "|" + en;
+            const k = lid + "|" + (typeof normTN === "function" ? normTN(en) : en.toLowerCase());
             if (!seen.has(k)) { seen.add(k); hits.push({ lid: Number(lid), en, cn, lgCn: (LG[lid] && LG[lid].cn) || "" }); }
           }
         });

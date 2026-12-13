@@ -23,7 +23,7 @@ function toggleLang() {
   try {
     localStorage.setItem("fp3_lang", lang);
     sessionStorage.setItem("fp3_skip_splash", "1");
-    localStorage.setItem("fp3_pred_tab", reviewOpen ? "past" : "today");
+    localStorage.setItem("fp3_pred_tab", (typeof reviewOpen !== "undefined" && reviewOpen) ? "past" : "today");
   } catch (e) {}
   location.reload();
 }
@@ -2003,7 +2003,7 @@ const SS_COMP_CN = {
   "ALG U20": "阿尔U20", "Algeria Women's Cup": "阿尔及利亚女足杯", "Aus Champ": "澳锦标", "Bangladesh Premier League": "孟加拉超", "Indonesian Championship": "印尼甲", "Israel C League": "以丙", "Malaysia A1 Semi-Pro League": "马来A1半职业联赛", "Malaysian Super League": "马来超", "Myanmar League 1": "缅甸联", "University Athletic Association of the Philippines": "菲律宾大学体育协会", /* v140：雷速巡检 17:31 十联赛名整名英文未译，补 SS_COMP_CN */
   "Ethiopia HL W": "埃塞高女联", "Ethiopian Higher League": "埃塞高联", "Indian Bangalore Super Division": "印度班加罗尔超级联赛", /* v139：雷速巡检 15:32 三联赛名整名英文未译，补 SS_COMP_CN */
   "Copa Ecuador": "厄瓜多尔杯", "Suriname Major League": "苏里南超级联赛", "Costa Rica Primera Division": "哥斯达黎加甲级", /* v133：SportScore 哥斯甲联赛名未译，与 ESPN「哥斯达黎加甲级」联赛段不归一，致同场双卡 */ /* v132：苏里南联联赛名未译，补 SS_COMP_CN */ /* v131：雷速巡检 08:08 SportScore 厄瓜杯联赛名未译（v130 补 BSD_LG_CN 未覆盖此源路径），补 SS_COMP_CN */
-  "Australia A-League": "澳超", "Japanese J1 League": "日职联", "Japanese J2 League": "日职乙", "Chongqing City Football League": "重庆城市联赛", "Ganzhou City Football League": "赣州城市联赛", "Sichuan City Football League": "四川城市联赛", "Chinese Taiwan Football League Division 2": "台湾乙级联赛", "Liga Portugal 2": "葡甲", "2. Bundesliga": "德乙",
+  "Japanese Women's Empresss Cup": "日本皇后杯", "Japanese Women's Empress's Cup": "日本皇后杯", "Chinese Hong Kong First Division": "港甲", "Australia A-League": "澳超", "Japanese J1 League": "日职联", "Japanese J2 League": "日职乙", "Chongqing City Football League": "重庆城市联赛", "Ganzhou City Football League": "赣州城市联赛", "Sichuan City Football League": "四川城市联赛", "Chinese Taiwan Football League Division 2": "台湾乙级联赛", "Liga Portugal 2": "葡甲", "2. Bundesliga": "德乙",
   "Indonesian Super League": "印尼超", "Indonesian Liga 1": "印尼超", "Indo D4": "印尼丁级联赛",
   "Cambodia Cup": "柬埔寨杯", "Cambodian Premier League": "柬超",
   "Heritage Football Star League": "老甲A明星联赛",

@@ -668,7 +668,7 @@ function jcRow(m) {
   const pSpf = p30.spf || [], pRq = p30.rqspf || [];
   return `<div class="jcrow">
     <div class="top"><span class="code">${esc(m.code)}</span><span>${esc(lgCnCanon(m.league))}</span><span>${esc(m.kickoff)} 开赛</span><span class="xchk77" data-xh="${esc(m.home)}" data-xa="${esc(m.away)}" style="color:var(--grn);font-weight:600"></span><span style="margin-left:auto">${p30.at ? `对比${esc(p30.at)}赔率 · ` : ""}${esc(String(m.deadline || "").replace(/\s*截止$/, ""))} 截止</span></div>
-    <div class="teams" onclick="const d=this.closest('.jcrow').querySelector('details.jcall');if(d)d.open=!d.open;" title="点此展开/收起全部玩法赔率" style="cursor:pointer"><span>${jcLogo(m.home)}${jcName(m.home)}${m.hr ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.hr}]</span>` : ""}</span><span style="color:var(--mut);font-weight:400;font-size:13px">vs</span><span>${jcLogo(m.away)}${jcName(m.away)}${m.ar ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.ar}]</span>` : ""}</span><span class="rq">让球 ${m.rq > 0 ? "+" + m.rq : m.rq}</span><span class="predgo" onclick="event.stopPropagation();predictJCByCode('${esc(m.code)}')">预测 ›</span></div>
+    <div class="teams" onclick="const d=this.closest('.jcrow').querySelector('details.jcall');if(d)d.open=!d.open;" title="点此展开/收起全部玩法赔率" style="cursor:pointer"><span>${jcLogo(m.home)}${jcName(m.home)}${m.hr ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.hr}]</span>` : ""}</span><span style="color:var(--mut);font-weight:400;font-size:13px">vs</span><span>${jcLogo(m.away)}${jcName(m.away)}${m.ar ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.ar}]</span>` : ""}</span><span class="rq">让球 ${m.rq > 0 ? "+" + m.rq : m.rq}</span><button type="button" class="predgo" style="border:none;cursor:pointer;position:relative;z-index:2" onclick="event.stopPropagation();predictJCByCode('${esc(m.code)}')">预测 ›</button></div>
     <div class="odrow">${od("胜", m.spf[0], pSpf[0])}${od("平", m.spf[1], pSpf[1])}${od("负", m.spf[2], pSpf[2])}</div>
     ${(() => { const mv = devigOdds(m.spf); return mv ? `<div class="impbar"><span>去水隐含</span><span>胜 <b>${(mv.probs[0]*100).toFixed(1)}%</b></span><span>平 <b>${(mv.probs[1]*100).toFixed(1)}%</b></span><span>负 <b>${(mv.probs[2]*100).toFixed(1)}%</b></span><span style="margin-left:auto">返还率 ${mv.payout.toFixed(1)}%</span></div>` : ""; })()}
     <div class="odrow">${od("让胜", m.rqspf[0], pRq[0])}${od("让平", m.rqspf[1], pRq[1])}${od("让负", m.rqspf[2], pRq[2])}</div>
@@ -1121,12 +1121,15 @@ async function ensureJcList() {
    最坏约 70 秒），中文界面长时间停在「加载今日比赛…」，切 EN 时缓存已暖才出。
    热门只需 HOT 联赛：并行拉其 ESPN 记分板（今明两日），5 秒超时，失败回退空态。 */
 async function hotEspnFast() {
+  if (typeof fetchEspnBoard === "function") {
+    try { const b = await fetchEspnBoard(false); if (b && b.length) return b; } catch (e) {}
+  }
   const ids = (typeof HOT !== "undefined" ? HOT : []).filter(id => typeof ESPN_BY_ID !== "undefined" && ESPN_BY_ID[id]);
   const ds = off => { const d = new Date(Date.now() + off * 864e5); return `${d.getUTCFullYear()}${String(d.getUTCMonth() + 1).padStart(2, "0")}${String(d.getUTCDate()).padStart(2, "0")}`; };
-  const parts = await Promise.all(ids.map(async id => {
+  const parts = await Promise.all(ids.slice(0, 12).map(async id => {
     const slug = ESPN_BY_ID[id];
     try {
-      const r = await fetchT(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${ds(-1)}-${ds(1)}&limit=200`, {}, 5000);
+      const r = await fetchT(`https://site.api.espn.com/apis/site/v2/sports/soccer/${slug}/scoreboard?dates=${ds(0)}`, {}, 3500);
       if (!r || !r.ok) return [];
       const j = await r.json();
       const lg = (typeof ESPN_SLUGS !== "undefined" && ESPN_SLUGS.find(x => x.slug === slug)) || { id, slug, cn: (LG[id] && LG[id].cn) || slug };
@@ -2194,8 +2197,8 @@ function dualStageCardHtml(m, idx, rec) {
     <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px">
       <b style="font-size:13px">🔬 双阶段模拟对照与交叉核对</b>
       <span style="display:flex;gap:6px">
-        <button class="btn ghost sm" onclick="resetDualT1(${idx})">重设T1基准</button>
-        <button class="btn sm" onclick="triggerDualT2(${idx})">⚡ 执行T2(赛前1h+阵容)</button>
+        <button type="button" class="btn ghost sm" onclick="event.stopPropagation();resetDualT1(${idx})">重设T1基准</button>
+        <button type="button" class="btn sm" onclick="event.stopPropagation();triggerDualT2(${idx})">⚡ 执行T2(赛前1h+阵容)</button>
       </span>
     </div>
     <div class="tblwrap"><table class="edgetbl">
@@ -2220,6 +2223,7 @@ function triggerDualT2(idx) {
     const el = document.getElementById("jcpDual");
     if (el) el.innerHTML = dualStageCardHtml(m, idx, rec);
   } else {
+    window._forceT2Idx = idx;
     jcpOpen = -1; predictJC(idx, true);
   }
 }
@@ -2503,7 +2507,7 @@ async function predictJC(i, forceOpen) {
       if (scDone) setSlot("jcpSc", scorerHtml(scH, scA, p.lh, p.la, m.home, m.away));
       try { const store = JSON.parse(localStorage.getItem("fp3_jcpred") || "{}"); const probs = [p.r.hw, p.r.dr, p.r.aw]; store[`${m._sd || jcData.salesDate}|${m.code}`] = { pick: ["H", "D", "A"][probs.indexOf(Math.max(...probs))], probs: probs.map(x => Math.round(x * 1000) / 10) }; localStorage.setItem("fp3_jcpred", JSON.stringify(store)); } catch (e) {}
       try { savePredSnapshot(m, p); } catch (e) {}
-      try { p._av = av; const dRec = dualStageUpdate(m, p, av, false); setSlot("jcpDual", dualStageCardHtml(m, i, dRec)); } catch (e) {}
+      try { p._av = av; const fT2 = window._forceT2Idx === i; if (fT2) window._forceT2Idx = -1; const dRec = dualStageUpdate(m, p, av, fT2); setSlot("jcpDual", dualStageCardHtml(m, i, dRec)); } catch (e) {}
       try { JC_PRED_CACHE[jcPredKey(m)] = p; } catch (e) {} /* v102：与详情页共用同一缓存对象 */
       setSlot("jcpFoot", footHtml());
     };
