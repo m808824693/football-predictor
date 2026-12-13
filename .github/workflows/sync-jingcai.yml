@@ -44,12 +44,12 @@ jobs:
 
       - name: Commit if changed
         run: |
-          if git diff --quiet -- matches.json live_now.json jc_history_cache.json predictions_log.json predictions_live_log.json; then
+          if git diff --quiet -- matches.json live_now.json jc_history_cache.json jc_odds_history.json predictions_log.json predictions_live_log.json; then
             echo "No sync changes, skipping commit"
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add matches.json live_now.json jc_history_cache.json predictions_log.json predictions_live_log.json
+            git add matches.json live_now.json jc_history_cache.json jc_odds_history.json predictions_log.json predictions_live_log.json
             git commit -m "matches.json, live_now.json & predictions fast-score auto-sync"
             git pull --rebase --autostash origin main
             git push

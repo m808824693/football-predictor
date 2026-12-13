@@ -651,24 +651,43 @@ async function loadJC() {
   return jcData;
 }
 function jcRow(m) {
-  const od = (lb, v) => `<span class="od">${lb}<b>${v != null ? Number(v).toFixed(2) : "--"}</b></span>`;
-  const grid = (obj, keys) => `<div class="odgrid">${keys.map(k => `<span>${k} <b>${obj && obj[k] != null ? Number(obj[k]).toFixed(2) : "--"}</b></span>`).join("")}</div>`;
+  const p30 = m.prev30 || {};
+  const arr = (cur, prev) => {
+    if (cur == null || prev == null || isNaN(Number(cur)) || isNaN(Number(prev))) return "";
+    const d = Number(cur) - Number(prev);
+    if (d >= 0.005) return `<span class="ds-up" title="较${esc(p30.at || "30分钟前")} ${Number(prev).toFixed(2)} 升">▲</span>`;
+    if (d <= -0.005) return `<span class="ds-dn" title="较${esc(p30.at || "30分钟前")} ${Number(prev).toFixed(2)} 降">▼</span>`;
+    return "";
+  };
+  const od = (lb, v, pv) => `<span class="od">${lb}<b>${v != null ? Number(v).toFixed(2) : "--"}</b>${arr(v, pv)}</span>`;
+  const grid = (obj, pobj, keys) => `<div class="odgrid">${keys.map(k => {
+    const cv = obj && obj[k] != null ? obj[k] : null;
+    const pv = pobj && pobj[k] != null ? pobj[k] : null;
+    return `<span>${k} <b>${cv != null ? Number(cv).toFixed(2) : "--"}</b>${arr(cv, pv)}</span>`;
+  }).join("")}</div>`;
+  const pSpf = p30.spf || [], pRq = p30.rqspf || [];
   return `<div class="jcrow">
-    <div class="top"><span class="code">${esc(m.code)}</span><span>${esc(lgCnCanon(m.league))}</span><span>${esc(m.kickoff)} 开赛</span><span class="xchk77" data-xh="${esc(m.home)}" data-xa="${esc(m.away)}" style="color:var(--grn);font-weight:600"></span><span style="margin-left:auto">${esc(String(m.deadline || "").replace(/\s*截止$/, ""))} 截止</span></div>
+    <div class="top"><span class="code">${esc(m.code)}</span><span>${esc(lgCnCanon(m.league))}</span><span>${esc(m.kickoff)} 开赛</span><span class="xchk77" data-xh="${esc(m.home)}" data-xa="${esc(m.away)}" style="color:var(--grn);font-weight:600"></span><span style="margin-left:auto">${p30.at ? `对比${esc(p30.at)}赔率 · ` : ""}${esc(String(m.deadline || "").replace(/\s*截止$/, ""))} 截止</span></div>
     <div class="teams" onclick="predictJCByCode('${esc(m.code)}')" title="点此查看预测" style="cursor:pointer"><span>${jcLogo(m.home)}${jcName(m.home)}${m.hr ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.hr}]</span>` : ""}</span><span style="color:var(--mut);font-weight:400;font-size:13px">vs</span><span>${jcLogo(m.away)}${jcName(m.away)}${m.ar ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.ar}]</span>` : ""}</span><span class="rq">让球 ${m.rq > 0 ? "+" + m.rq : m.rq}</span><span class="predgo">预测 ›</span></div>
-    <div class="odrow">${od("胜", m.spf[0])}${od("平", m.spf[1])}${od("负", m.spf[2])}</div>
+    <div class="odrow">${od("胜", m.spf[0], pSpf[0])}${od("平", m.spf[1], pSpf[1])}${od("负", m.spf[2], pSpf[2])}</div>
     ${(() => { const mv = devigOdds(m.spf); return mv ? `<div class="impbar"><span>去水隐含</span><span>胜 <b>${(mv.probs[0]*100).toFixed(1)}%</b></span><span>平 <b>${(mv.probs[1]*100).toFixed(1)}%</b></span><span>负 <b>${(mv.probs[2]*100).toFixed(1)}%</b></span><span style="margin-left:auto">返还率 ${mv.payout.toFixed(1)}%</span></div>` : ""; })()}
-    <div class="odrow">${od("让胜", m.rqspf[0])}${od("让平", m.rqspf[1])}${od("让负", m.rqspf[2])}</div>
-    <details class="jcall"><summary>全部赔率：比分 / 总进球 / 半全场</summary>
-      <p class="note" style="margin-top:6px">比分</p>${grid(m.score, Object.keys(m.score || {}))}
-      <p class="note" style="margin-top:6px">总进球</p>${grid(m.tg, Object.keys(m.tg || {}))}
-      <p class="note" style="margin-top:6px">半全场</p>${grid(m.htft, Object.keys(m.htft || {}))}
+    <div class="odrow">${od("让胜", m.rqspf[0], pRq[0])}${od("让平", m.rqspf[1], pRq[1])}${od("让负", m.rqspf[2], pRq[2])}</div>
+    <details class="jcall"><summary>全部赔率：比分 / 总进球 / 半全场（含半小时升降）</summary>
+      <p class="note" style="margin-top:6px">比分</p>${grid(m.score, p30.score, Object.keys(m.score || {}))}
+      <p class="note" style="margin-top:6px">总进球</p>${grid(m.tg, p30.tg, Object.keys(m.tg || {}))}
+      <p class="note" style="margin-top:6px">半全场</p>${grid(m.htft, p30.htft, Object.keys(m.htft || {}))}
     </details>
     <div style="margin-top:8px"><button class="btn ghost sm" onclick="loadJCBg(this,'${esc(m.code)}')">📊 两队背景（近10场）</button><div class="jcbg"></div></div>
   </div>`;
 }
 const JC_BY_CODE = {};
+let _jcRefreshTimer = 0;
 async function loadJingcai() {
+  if (!_jcRefreshTimer) {
+    _jcRefreshTimer = setInterval(() => {
+      try { if (typeof curView !== "undefined" && curView === "jingcai") loadJingcai(); } catch (e) {}
+    }, 300000);
+  }
   const box = $("jcBody");
   try {
     const d = await loadJC();

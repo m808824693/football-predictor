@@ -647,6 +647,54 @@ def main():
     except Exception as e:  # noqa: BLE001
         print(f"[warn] 北京单场页抓取失败，保留旧 beidan: {e}", file=sys.stderr)
 
+    # 5.5) 固化半小时（30分钟）赔率快照对比（胜平负/让球/比分/总进球/半全场）
+    try:
+        hist_path = path.parent / "jc_odds_history.json"
+        hist = json.loads(hist_path.read_text(encoding="utf-8")) if hist_path.exists() else {}
+        now_ts = int(datetime.now(timezone.utc).timestamp())
+        cutoff_ts = now_ts - 45 * 60
+        target_ts = now_ts - 30 * 60
+        active_keys = set()
+
+        def process_list(sd, lst):
+            for m in lst:
+                if not m or not m.get("code"):
+                    continue
+                k = f"{sd}|{m['code']}"
+                active_keys.add(k)
+                snaps = [s for s in (hist.get(k) or []) if s.get("ts", 0) >= cutoff_ts]
+                cur_snap = {
+                    "ts": now_ts,
+                    "at": datetime.now(BJ).strftime("%H:%M"),
+                    "spf": m.get("spf"),
+                    "rqspf": m.get("rqspf"),
+                    "score": m.get("score"),
+                    "tg": m.get("tg"),
+                    "htft": m.get("htft"),
+                }
+                if not snaps or (now_ts - snaps[-1].get("ts", 0)) >= 240:
+                    snaps.append(cur_snap)
+                hist[k] = snaps[-10:]
+                # 取最接近 30 分钟前的快照作为对比基准
+                best = min(snaps, key=lambda s: abs(s.get("ts", 0) - target_ts)) if snaps else None
+                if best and best.get("ts", 0) < now_ts:
+                    m["prev30"] = {
+                        "at": best.get("at", ""),
+                        "spf": best.get("spf"),
+                        "rqspf": best.get("rqspf"),
+                        "score": best.get("score"),
+                        "tg": best.get("tg"),
+                        "htft": best.get("htft"),
+                    }
+
+        process_list(top_sd, new["matches"])
+        for ud in new["upcomingDays"]:
+            process_list(ud["salesDate"], ud["matches"])
+        hist = {k: v for k, v in hist.items() if k in active_keys}
+        hist_path.write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    except Exception as e:
+        print(f"[warn] jc_odds_history 处理异常: {e}", file=sys.stderr)
+
     # 6) 无变化（忽略 updatedAt）→ 不改写文件
     if old:
         a = dict(old); b = dict(new)
