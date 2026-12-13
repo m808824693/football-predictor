@@ -1,0 +1,47 @@
+name: Post-Match Score Cross-Verify (30m)
+
+# 每 30 分钟后台自动检索雷速体育、DS足球与站内源数据，交叉比对已完赛实际比分并更新复盘
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: score-cross-verify
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Playwright Chromium
+        run: |
+          pip install playwright
+          playwright install chromium
+
+      - name: Run 30-min score cross-verification
+        run: python3 scripts/cross_verify_scores.py
+
+      - name: Commit verified scores if changed
+        run: |
+          if git diff --quiet -- matches.json predictions_log.json predictions_live_log.json; then
+            echo "No verified score updates"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add matches.json predictions_log.json predictions_live_log.json
+            git commit -m "chore: 30-min Leisu/DS post-match score cross-verify"
+            git pull --rebase --autostash origin main
+            git push
+          fi

@@ -104,19 +104,46 @@ def build_result_index():
     return by_code, by_pair
 
 
+def kickoff_elapsed(snap, now_utc):
+    ko = str(snap.get("kickoff") or "")
+    sd = str(snap.get("salesDate") or "")
+    m = re.match(r"(\d{1,2})-(\d{1,2})\s+(\d{1,2}):(\d{2})", ko)
+    if m and len(sd) >= 4 and sd[:4].isdigit():
+        try:
+            yr = int(sd[:4])
+            # kickoff is CST (UTC+8)
+            from datetime import timedelta
+            ko_bj = datetime(yr, int(m.group(1)), int(m.group(2)), int(m.group(3)), int(m.group(4)), tzinfo=timezone(timedelta(hours=8)))
+            return now_utc.timestamp() >= ko_bj.timestamp() + 95 * 60
+        except Exception:
+            pass
+    if len(sd) == 10:
+        try:
+            dt = datetime.strptime(sd + " 00:00", "%Y-%m-%d %H:%M").replace(tzinfo=timezone(timedelta(hours=8)))
+            return now_utc.timestamp() >= dt.timestamp()
+        except Exception:
+            pass
+    return True
+
+
 def process_log(path, by_code, by_pair):
     if not path.exists():
         return 0
     data = json.loads(path.read_text(encoding="utf-8"))
     entries = data.get("entries") or []
     updated = 0
-    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    now_utc = datetime.now(timezone.utc)
+    now_iso = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
     for e in entries:
         if e.get("scored"):
             continue
+        if not kickoff_elapsed(e, now_utc):
+            continue
         res = by_code.get((e.get("salesDate"), e.get("code")))
         if not res:
-            res = by_pair.get((norm(e.get("home")), norm(e.get("away"))))
+            nh, na = norm(e.get("home")), norm(e.get("away"))
+            if nh and na:
+                res = by_pair.get((nh, na))
         if not res:
             continue
         hg, ag = res

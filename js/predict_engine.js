@@ -1973,16 +1973,42 @@ function scoreDualAgainstResults(results) {
 function scorePending(results) {
   try { scoreDualAgainstResults(results); } catch (e) {}
   const arch = archLoad(), learn = learnLoad();
+  const pairK = (h, a) => {
+    const clean = s => deacc(String(s || "")).toLowerCase().replace(/[^a-z0-9\u4e00-\u9fa5]+/g, "");
+    const nh = clean(h), na = clean(a);
+    return (nh && na) ? (nh + "|" + na) : "";
+  };
   const byKey = {}, byPair = {};
-  const pairK = (h, a) => (typeof ssNorm === "function" ? ssNorm(h) : String(h || "").toLowerCase()) + "|" + (typeof ssNorm === "function" ? ssNorm(a) : String(a || "").toLowerCase());
   (results || []).forEach(r => {
     if (r && r.salesDate && r.code) byKey[`${r.salesDate}|${r.code}`] = r;
-    if (r && r.home && r.away && r.score) byPair[pairK(r.home, r.away)] = r;
+    if (r && r.home && r.away && r.score) {
+      const pk = pairK(r.home, r.away);
+      if (pk) byPair[pk] = r;
+    }
   });
-  let changed = false;
+  // 自愈：清理未开赛或尚未完赛却被历史误标为已完赛的快照（如 future 12-13/12-14/12-15 误判 2:0）
+  const nowMs = Date.now();
+  const snapKoMs = sn => {
+    if (!sn) return 0;
+    const km = String(sn.kickoff || "").match(/(\d{1,2})-(\d{1,2})\s+(\d{1,2}):(\d{2})/);
+    const yr = Number(String(sn.salesDate || "").slice(0, 4)) || new Date().getFullYear();
+    if (km) return Date.UTC(yr, +km[1] - 1, +km[2], +km[3] - 8, +km[4]);
+    if (sn.salesDate) return new Date(sn.salesDate + "T12:00:00+08:00").getTime();
+    return 0;
+  };
+  let changed = false, healed = false;
   Object.values(arch).forEach(snap => {
-    if (!snap || snap.scored) return;
-    const res = byKey[snapKeyOf(snap)] || byPair[pairK(snap.home, snap.away)];
+    if (!snap) return;
+    const ko = snapKoMs(snap);
+    if (snap.scored && snap.src !== "syslog" && ko && nowMs < ko + 95 * 60 * 1000) {
+      snap.scored = false; delete snap.actualScore; delete snap.hits; delete snap.learnDelta; delete snap.scoredAt;
+      changed = true; healed = true;
+      return;
+    }
+    if (snap.scored) return;
+    if (ko && nowMs < ko + 95 * 60 * 1000) return;
+    const pk = pairK(snap.home, snap.away);
+    const res = byKey[snapKeyOf(snap)] || (pk ? byPair[pk] : null);
     if (!res) return;
     const sc = scoreSnapshotCalc(snap, res.score);
     if (!sc) return;
@@ -2006,6 +2032,18 @@ function scorePending(results) {
     if (sc.hits.score) st.score++;
     changed = true;
   });
+  if (healed) {
+    const st = { n: 0, wdl: 0, rq: 0, rqN: 0, ou: 0, score: 0 };
+    Object.values(arch).forEach(sn => {
+      if (!sn || !sn.scored || !sn.hits) return;
+      st.n++;
+      if (sn.hits.wdl) st.wdl++;
+      if (sn.hits.rq != null) { st.rqN++; if (sn.hits.rq) st.rq++; }
+      if (sn.hits.ou) st.ou++;
+      if (sn.hits.score) st.score++;
+    });
+    learn.stats = st;
+  }
   if (changed) { archStore(arch); learnStore(learn); }
   return changed;
 }

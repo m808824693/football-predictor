@@ -2,15 +2,15 @@
    - HTML 外壳与拆分后的 CSS/JS、crests.json、zh_dict.json 走 stale-while-revalidate：缓存秒开、后台静默更新
    - matches.json / version.json 网络优先保新鲜
    - 其余同源静态资源网络优先、失败回退缓存 */
-const CACHE = 'football-predictor-v186';
+const CACHE = 'football-predictor-v187';
 const CORE = [
   './',
   './index.html',
-  './css/app.css?v=20261213-186',
-  './js/zh_translator.js?v=20261213-186',
-  './js/cn_dict.js?v=20261213-186',
-  './js/app_core.js?v=20261213-186',
-  './js/views_detail.js?v=20261213-186',
+  './css/app.css?v=20261213-187',
+  './js/zh_translator.js?v=20261213-187',
+  './js/cn_dict.js?v=20261213-187',
+  './js/app_core.js?v=20261213-187',
+  './js/views_detail.js?v=20261213-187',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
