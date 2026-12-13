@@ -522,6 +522,87 @@ def main():
                     old_m = fallback.get((m["_sales"], m["code"]), {})
                     m[key] = old_m.get(key, {})
 
+    # 2.5) 与中国体彩竞彩网官方接口 (webapi.sporttery.cn) 交叉核验并对齐最新赔率
+    try:
+        sp_url = "https://webapi.sporttery.cn/gateway/uniform/football/getMatchCalculatorV1.qry?channel=c&clientCode=3001"
+        sp_raw = fetch(sp_url, timeout=15, encoding="utf-8")
+        sp_json = json.loads(sp_raw)
+        sp_map = {}
+        for grp in (sp_json.get("value", {}).get("matchInfoList") or []):
+            for sm in (grp.get("subMatchList") or []):
+                code = sm.get("matchNumStr")
+                if code:
+                    sp_map[code] = sm
+        if sp_map:
+            def _f(v):
+                try:
+                    return float(v) if v not in (None, "") else None
+                except Exception:
+                    return None
+            def _sp_crs(crs):
+                out = {}
+                if not isinstance(crs, dict):
+                    return out
+                for k, v in crs.items():
+                    if not k.startswith("s") or k.endswith("f"):
+                        continue
+                    fv = _f(v)
+                    if fv is None:
+                        continue
+                    if k == "s1sh":
+                        out["胜其他"] = fv
+                    elif k == "s1sd":
+                        out["平其他"] = fv
+                    elif k == "s1sa":
+                        out["负其他"] = fv
+                    elif len(k) == 6 and k[3] == "s":
+                        out[f"{int(k[1:3])}:{int(k[4:6])}"] = fv
+                return out
+            def _sp_ttg(ttg):
+                out = {}
+                if not isinstance(ttg, dict):
+                    return out
+                for i in range(8):
+                    fv = _f(ttg.get(f"s{i}"))
+                    if fv is not None:
+                        out["7+" if i == 7 else str(i)] = fv
+                return out
+            _HAFU_KEYS = [("hh","胜胜"),("hd","胜平"),("ha","胜负"),("dh","平胜"),("dd","平平"),("da","平负"),("ah","负胜"),("ad","负平"),("aa","负负")]
+            def _sp_hafu(hafu):
+                out = {}
+                if not isinstance(hafu, dict):
+                    return out
+                for sk, ck in _HAFU_KEYS:
+                    fv = _f(hafu.get(sk))
+                    if fv is not None:
+                        out[ck] = fv
+                return out
+            aligned = 0
+            for m in matches.values():
+                sm = sp_map.get(m.get("code"))
+                if not sm:
+                    continue
+                had = sm.get("had") or {}
+                if all(_f(had.get(x)) for x in ("h", "d", "a")):
+                    m["spf"] = [_f(had["h"]), _f(had["d"]), _f(had["a"])]
+                hhad = sm.get("hhad") or {}
+                if all(_f(hhad.get(x)) for x in ("h", "d", "a")):
+                    m["rqspf"] = [_f(hhad["h"]), _f(hhad["d"]), _f(hhad["a"])]
+                crs = _sp_crs(sm.get("crs"))
+                if crs:
+                    m["score"] = crs
+                ttg = _sp_ttg(sm.get("ttg"))
+                if ttg:
+                    m["tg"] = ttg
+                hafu = _sp_hafu(sm.get("hafu"))
+                if hafu:
+                    m["htft"] = hafu
+                aligned += 1
+            if aligned:
+                print(f"[sporttery] 官方体彩接口交叉核验对齐 {aligned} 场", file=sys.stderr)
+    except Exception as e:
+        print(f"[warn] sporttery 官方接口核验跳过: {e}", file=sys.stderr)
+
     # 3) 按销售日分组
     by_day = {}
     for m in matches.values():

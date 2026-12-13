@@ -59,7 +59,7 @@
     .meta .code { color: var(--txt); font-size: 12.5px; font-weight: 700; }
     .meta .anabtn { cursor: pointer; color: var(--red); font-weight: 700; text-decoration: underline; }
     .grid { flex: 1; min-width: 0; display: grid; grid-template-columns: 38px repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-    .cell { padding: 9px 2px; text-align: center; font-size: 13.5px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--panel); color: var(--txt); cursor: pointer; user-select: none; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .cell { height: 40px; box-sizing: border-box; overflow: hidden; padding: 0 2px; display: flex; align-items: center; justify-content: center; gap: 2px; text-align: center; font-size: 13px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--panel); color: var(--txt); cursor: pointer; user-select: none; font-variant-numeric: tabular-nums; white-space: nowrap; }
     .cell:nth-child(4n) { border-right: none; }
     .grid .cell:nth-last-child(-n+4) { border-bottom: none; }
     .cell .odd { font-weight: 700; }
@@ -75,7 +75,7 @@
     .score-groups { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
     .optgrid { flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
     .optgrid.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .opt { border: 1px solid var(--line); border-radius: 8px; padding: 6px 2px; text-align: center; font-size: 12.5px; cursor: pointer; background: var(--panel2); color: var(--txt); user-select: none; line-height: 1.35; font-variant-numeric: tabular-nums; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+    .opt { height: 54px; box-sizing: border-box; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; padding: 4px 2px; text-align: center; font-size: 12.5px; cursor: pointer; background: var(--panel2); color: var(--txt); user-select: none; line-height: 1.3; font-variant-numeric: tabular-nums; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
     .opt-lbl { font-size: 12px; opacity: 0.92; }
     .opt-val { display: flex; align-items: center; justify-content: center; gap: 2px; white-space: nowrap; }
     .opt .o { display: inline; font-weight: 700; font-size: 12.5px; }
@@ -426,7 +426,7 @@
       const mKind = kind === 'rq' ? 'rqspf' : 'spf';
       if (editMode) return `<div class="cell${sel}">${label} <input type="number" step="0.01" min="1" value="${odd == null ? '' : odd}" onchange="setMixOdd(${idx},'${kind}',${pos},this.value)"></div>`;
       if (odd == null) return `<div class="cell" style="color:#9ca3af;cursor:default">${label} <span class="odd">--</span></div>`;
-      return `<div class="cell${sel}" role="button" tabindex="0" onclick="togglePick(${idx},'${key}')">${label} ${isSel ? initHtml(m.code, mKind, pos) : ''}<span class="odd">${Number(odd).toFixed(2)}</span>${arrowHtml(m.code, mKind, pos)}</div>`;
+      return `<div class="cell${sel}" role="button" tabindex="0" onclick="togglePick(${idx},'${key}',this)">${label} ${isSel ? initHtml(m.code, mKind, pos) : ''}<span class="odd">${Number(odd).toFixed(2)}</span>${arrowHtml(m.code, mKind, pos)}</div>`;
     }
     function optCell(m, idx, label) {
       const odd = m.oddsX[play][label];
@@ -434,7 +434,7 @@
       const sel = isSel ? ' sel' : '';
       const empty = !(parseFloat(odd) > 1) ? ' empty' : '';
       if (editMode) return `<div class="opt${sel}"><div class="opt-lbl">${label}</div><div class="opt-val"><span class="o"><input type="number" step="0.01" min="1" value="${odd || ''}" placeholder="赔率" onchange="setXOdd(${idx},'${label}',this.value)"></span></div></div>`;
-      return `<div class="opt${sel}${empty}" role="button" tabindex="0" onclick="toggleX(${idx},'${label}')"><div class="opt-lbl">${label}</div><div class="opt-val">${isSel ? initHtml(m.code, play, label) : ''}<span class="o">${parseFloat(odd) > 1 ? Number(odd).toFixed(2) : '填赔率'}</span>${arrowHtml(m.code, play, label)}</div></div>`;
+      return `<div class="opt${sel}${empty}" role="button" tabindex="0" onclick="toggleX(${idx},'${label}',this)"><div class="opt-lbl">${label}</div><div class="opt-val">${isSel ? initHtml(m.code, play, label) : ''}<span class="o">${parseFloat(odd) > 1 ? Number(odd).toFixed(2) : '填赔率'}</span>${arrowHtml(m.code, play, label)}</div></div>`;
     }
     function render() {
       document.getElementById('datebar').innerHTML = DAYS > 1
@@ -475,6 +475,9 @@
           </div>`;
         wrap.appendChild(div);
       });
+      updateSummaryBar();
+    }
+    function updateSummaryBar() {
       const n = selectedMatches().length;
       document.getElementById('selCount').textContent = n;
       document.getElementById('selHint').textContent = n === 0 ? '至少选 1 场单关或任意 2 场比赛' : (n === 1 ? '已选 1 场，可单关' : `已选 ${n} 场，可串关`);
@@ -482,16 +485,27 @@
       buildPassChips();
       calc();
     }
-    function togglePick(idx, key) {
+    function togglePick(idx, key, el) {
       const m = matches[idx];
       m.picks = m.picks.includes(key) ? m.picks.filter(x => x !== key) : [...m.picks, key];
-      save(); render();
+      save();
+      if (el) {
+        const kind = key.startsWith('r') ? 'rq' : 'spf';
+        const pos = 'hda'.indexOf(kind === 'rq' ? key[1] : key[0]);
+        const label = (kind === 'rq' ? ['让胜', '让平', '让负'] : ['胜', '平', '负'])[pos];
+        el.outerHTML = mixCell(m, idx, kind, pos, label);
+        updateSummaryBar();
+      } else render();
     }
-    function toggleX(idx, label) {
+    function toggleX(idx, label, el) {
       const m = matches[idx];
       if (!(parseFloat(m.oddsX[play][label]) > 1)) { editMode = true; document.getElementById('editBtn').textContent = '完成编辑'; render(); return; }
       m.sel[play][label] = !m.sel[play][label];
-      save(); render();
+      save();
+      if (el) {
+        el.outerHTML = optCell(m, idx, label);
+        updateSummaryBar();
+      } else render();
     }
     function setMixOdd(idx, kind, pos, val) {
       const v = parseFloat(val); if (!(v > 1)) return;
