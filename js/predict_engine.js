@@ -650,15 +650,22 @@ async function loadJC() {
   try { buildJcLgOv(jcData); } catch (e) {} /* v94：F28 竞彩联赛覆盖图谱（当日+未来日+赛果） */
   return jcData;
 }
-let JC_ODDS_30M = null;
+let JC_ODDS_30M = null, JC_ODDS_INIT = null;
 function jcRow(m) {
   const p30 = m.prev30 || ((JC_ODDS_30M && JC_ODDS_30M.matches && JC_ODDS_30M.matches[m.code]) ? { at: JC_ODDS_30M.at, ...JC_ODDS_30M.matches[m.code] } : {});
+  const initRec = (JC_ODDS_INIT && JC_ODDS_INIT.byCode && JC_ODDS_INIT.byCode[m.code]) || null;
+  const initSpan = (kind, key) => {
+    if (!initRec) return "";
+    const iv = Array.isArray(initRec[kind]) ? initRec[kind][key] : (initRec[kind] && initRec[kind][key]);
+    if (iv == null || isNaN(Number(iv))) return "";
+    return `<span class="jc-init" title="初始开盘赔率(${esc(initRec.at || "开盘")})">初${Number(iv).toFixed(2)}</span>`;
+  };
   const arr = (cur, prev) => {
     if (cur == null || prev == null || isNaN(Number(cur)) || isNaN(Number(prev))) return "";
     const d = Number(cur) - Number(prev);
     if (d >= 0.005) return `<span class="ds-up" title="较${esc(p30.at || "30分钟前")} ${Number(prev).toFixed(2)} 升">▲</span>`;
     if (d <= -0.005) return `<span class="ds-dn" title="较${esc(p30.at || "30分钟前")} ${Number(prev).toFixed(2)} 降">▼</span>`;
-    return `<span class="ds-flat" title="较${esc(p30.at || "30分钟前")} ${Number(prev).toFixed(2)} 持平">—</span>`;
+    return `<span class="ds-flat" title="较${esc(p30.at || "30分钟前")} ${Number(prev).toFixed(2)} 持平"></span>`;
   };
   const secMeta = (cur, prev) => {
     if (!cur || !prev) return "";
@@ -674,25 +681,47 @@ function jcRow(m) {
     const ref = esc(p30.at || "30分钟前");
     return chg > 0 ? `<span class="jcall-diff">较${ref} · ${chg}项变动</span>` : `<span class="jcall-diff flat">较${ref} · 暂无变动（持平）</span>`;
   };
-  const od = (lb, v, pv) => `<span class="od">${lb}<b>${v != null ? Number(v).toFixed(2) : "--"}</b>${arr(v, pv)}</span>`;
-  const grid = (obj, pobj, keys, cls) => `<div class="odgrid ${cls || ""}">${keys.map(k => {
+  const od = (lb, v, pv, kind, key) => `<span class="od" onclick="this.classList.toggle('show-init')" title="点击显示/隐藏初始开盘赔率"><span class="od-lb">${lb}</span><span class="od-val">${initSpan(kind, key)}<b>${v != null ? Number(v).toFixed(2) : "--"}</b>${arr(v, pv)}</span></span>`;
+  const grid = (obj, pobj, keys, cls, kind) => `<div class="odgrid ${cls || ""}">${keys.map(k => {
     const cv = obj && obj[k] != null ? obj[k] : null;
     const pv = pobj && pobj[k] != null ? pobj[k] : null;
-    return `<span><span>${k}</span><b>${cv != null ? Number(cv).toFixed(2) : "--"}${arr(cv, pv)}</b></span>`;
+    return `<span onclick="this.classList.toggle('show-init')" title="点击显示/隐藏初始开盘赔率"><span class="od-lb">${k}</span><span class="od-val">${initSpan(kind, k)}<b>${cv != null ? Number(cv).toFixed(2) : "--"}</b>${arr(cv, pv)}</span></span>`;
   }).join("")}</div>`;
+  const scoreGroups = (obj, pobj) => {
+    const ks = Object.keys(obj || {});
+    if (!ks.length) return "";
+    const winK = [], drawK = [], loseK = [];
+    for (const k of ks) {
+      if (k === "胜其他") winK.push(k);
+      else if (k === "平其他") drawK.push(k);
+      else if (k === "负其他") loseK.push(k);
+      else {
+        const ps = k.split(":");
+        const h = Number(ps[0]), a = Number(ps[1]);
+        if (h > a) winK.push(k);
+        else if (h === a) drawK.push(k);
+        else loseK.push(k);
+      }
+    }
+    return [
+      winK.length ? `<div class="jcall-sub">胜比分</div>${grid(obj, pobj, winK, "odgrid-score", "score")}` : "",
+      drawK.length ? `<div class="jcall-sub">平比分</div>${grid(obj, pobj, drawK, "odgrid-score", "score")}` : "",
+      loseK.length ? `<div class="jcall-sub">负比分</div>${grid(obj, pobj, loseK, "odgrid-score", "score")}` : ""
+    ].join("");
+  };
   const pSpf = p30.spf || [], pRq = p30.rqspf || [];
   return `<div class="jcrow">
     <div class="top"><span class="code">${esc(m.code)}</span><span>${esc(lgCnCanon(m.league))}</span><span>${esc(m.kickoff)} 开赛</span><span class="xchk77" data-xh="${esc(m.home)}" data-xa="${esc(m.away)}" style="color:var(--grn);font-weight:600"></span><span style="margin-left:auto">${p30.at ? `对比${esc(p30.at)}赔率 · ` : ""}${esc(String(m.deadline || "").replace(/\s*截止$/, ""))} 截止</span></div>
     <div class="teams" onclick="const d=this.closest('.jcrow').querySelector('details.jcall');if(d)d.open=!d.open;" title="点此展开/收起全部玩法赔率" style="cursor:pointer"><span>${jcLogo(m.home)}${jcName(m.home)}${m.hr ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.hr}]</span>` : ""}</span><span style="color:var(--mut);font-weight:400;font-size:13px">vs</span><span>${jcLogo(m.away)}${jcName(m.away)}${m.ar ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.ar}]</span>` : ""}</span><span class="rq">让球 ${m.rq > 0 ? "+" + m.rq : m.rq}</span><button type="button" class="predgo" style="border:none;cursor:pointer;position:relative;z-index:2" onclick="event.stopPropagation();predictJCByCode('${esc(m.code)}')">预测 ›</button></div>
-    <div class="odrow">${od("胜", m.spf[0], pSpf[0])}${od("平", m.spf[1], pSpf[1])}${od("负", m.spf[2], pSpf[2])}</div>
+    <div class="odrow">${od("胜", m.spf[0], pSpf[0], "spf", 0)}${od("平", m.spf[1], pSpf[1], "spf", 1)}${od("负", m.spf[2], pSpf[2], "spf", 2)}</div>
     ${(() => { const mv = devigOdds(m.spf); return mv ? `<div class="impbar"><span>去水隐含</span><span>胜 <b>${(mv.probs[0]*100).toFixed(1)}%</b></span><span>平 <b>${(mv.probs[1]*100).toFixed(1)}%</b></span><span>负 <b>${(mv.probs[2]*100).toFixed(1)}%</b></span><span style="margin-left:auto">返还率 ${mv.payout.toFixed(1)}%</span></div>` : ""; })()}
-    <div class="odrow">${od("让胜", m.rqspf[0], pRq[0])}${od("让平", m.rqspf[1], pRq[1])}${od("让负", m.rqspf[2], pRq[2])}</div>
-    <details class="jcall"><summary>展开全部玩法：胜平负 / 让球 / 比分 / 总进球 / 半全场（含半小时升降）</summary>
-      <div class="jcall-sec"><div class="jcall-hd"><span>胜平负</span>${secMeta(m.spf, pSpf)}</div><div class="odrow">${od("胜", m.spf[0], pSpf[0])}${od("平", m.spf[1], pSpf[1])}${od("负", m.spf[2], pSpf[2])}</div></div>
-      <div class="jcall-sec"><div class="jcall-hd"><span>让球胜平负 (${m.rq > 0 ? "+" + m.rq : m.rq})</span>${secMeta(m.rqspf, pRq)}</div><div class="odrow">${od("让胜", m.rqspf[0], pRq[0])}${od("让平", m.rqspf[1], pRq[1])}${od("让负", m.rqspf[2], pRq[2])}</div></div>
-      <div class="jcall-sec"><div class="jcall-hd"><span>比分</span>${secMeta(m.score, p30.score)}</div>${grid(m.score, p30.score, Object.keys(m.score || {}), "odgrid-score")}</div>
-      <div class="jcall-sec"><div class="jcall-hd"><span>总进球数</span>${secMeta(m.tg, p30.tg)}</div>${grid(m.tg, p30.tg, Object.keys(m.tg || {}), "odgrid-tg")}</div>
-      <div class="jcall-sec"><div class="jcall-hd"><span>半全场</span>${secMeta(m.htft, p30.htft)}</div>${grid(m.htft, p30.htft, Object.keys(m.htft || {}), "odgrid-htft")}</div>
+    <div class="odrow">${od("让胜", m.rqspf[0], pRq[0], "rqspf", 0)}${od("让平", m.rqspf[1], pRq[1], "rqspf", 1)}${od("让负", m.rqspf[2], pRq[2], "rqspf", 2)}</div>
+    <details class="jcall"><summary>展开全部玩法：胜平负 / 让球 / 比分 / 总进球 / 半全场（含半小时升降，点赔率看初盘）</summary>
+      <div class="jcall-sec"><div class="jcall-hd"><span>胜平负</span>${secMeta(m.spf, pSpf)}</div><div class="odrow">${od("胜", m.spf[0], pSpf[0], "spf", 0)}${od("平", m.spf[1], pSpf[1], "spf", 1)}${od("负", m.spf[2], pSpf[2], "spf", 2)}</div></div>
+      <div class="jcall-sec"><div class="jcall-hd"><span>让球胜平负 (${m.rq > 0 ? "+" + m.rq : m.rq})</span>${secMeta(m.rqspf, pRq)}</div><div class="odrow">${od("让胜", m.rqspf[0], pRq[0], "rqspf", 0)}${od("让平", m.rqspf[1], pRq[1], "rqspf", 1)}${od("让负", m.rqspf[2], pRq[2], "rqspf", 2)}</div></div>
+      <div class="jcall-sec"><div class="jcall-hd"><span>比分</span>${secMeta(m.score, p30.score)}</div>${scoreGroups(m.score, p30.score)}</div>
+      <div class="jcall-sec"><div class="jcall-hd"><span>总进球数</span>${secMeta(m.tg, p30.tg)}</div>${grid(m.tg, p30.tg, Object.keys(m.tg || {}), "odgrid-tg", "tg")}</div>
+      <div class="jcall-sec"><div class="jcall-hd"><span>半全场</span>${secMeta(m.htft, p30.htft)}</div>${grid(m.htft, p30.htft, Object.keys(m.htft || {}), "odgrid-htft", "htft")}</div>
     </details>
     <div style="margin-top:8px"><button class="btn ghost sm" onclick="loadJCBg(this,'${esc(m.code)}')">📊 两队背景（近10场）</button><div class="jcbg"></div></div>
   </div>`;
@@ -703,15 +732,17 @@ async function loadJingcai() {
   if (!_jcRefreshTimer) {
     _jcRefreshTimer = setInterval(() => {
       try { if (typeof curView !== "undefined" && curView === "jingcai") loadJingcai(); } catch (e) {}
-    }, 300000);
+    }, 60000);
   }
   const box = $("jcBody");
   try {
-    const [d, o30] = await Promise.all([
+    const [d, o30, oinit] = await Promise.all([
       loadJC(),
-      fetch(dynUrl("jc_odds_30m.json?t=" + Math.floor(Date.now() / 60000))).then(r => r && r.ok ? r.json() : null).catch(() => null)
+      fetch(dynUrl("jc_odds_30m.json?t=" + Math.floor(Date.now() / 60000))).then(r => r && r.ok ? r.json() : null).catch(() => null),
+      fetch(dynUrl("jc_odds_init.json?t=" + Math.floor(Date.now() / 60000))).then(r => r && r.ok ? r.json() : null).catch(() => null)
     ]);
     if (o30 && o30.matches) JC_ODDS_30M = o30;
+    if (oinit && oinit.byCode) JC_ODDS_INIT = oinit;
     Object.keys(JC_BY_CODE).forEach(k => delete JC_BY_CODE[k]);
     (d.matches || []).forEach(m => JC_BY_CODE[m.code] = m);
     (d.upcomingDays || []).forEach(day => (day.matches || []).forEach(m => JC_BY_CODE[m.code] = m));
