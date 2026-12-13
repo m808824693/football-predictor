@@ -28,6 +28,10 @@ jobs:
       - name: Sync matches.json
         run: python3 scripts/sync_jingcai.py
 
+      - name: Build 30m & initial odds snapshots
+        continue-on-error: true
+        run: python3 scripts/build_jc_30m.py
+
       - name: Sync live_now.json
         continue-on-error: true
         env:
@@ -44,12 +48,12 @@ jobs:
 
       - name: Commit if changed
         run: |
-          if git diff --quiet -- matches.json live_now.json jc_history_cache.json jc_odds_history.json predictions_log.json predictions_live_log.json; then
+          if git diff --quiet -- matches.json live_now.json jc_history_cache.json jc_odds_history.json jc_odds_30m.json jc_odds_init.json predictions_log.json predictions_live_log.json; then
             echo "No sync changes, skipping commit"
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add matches.json live_now.json jc_history_cache.json jc_odds_history.json predictions_log.json predictions_live_log.json
+            git add matches.json live_now.json jc_history_cache.json jc_odds_history.json jc_odds_30m.json jc_odds_init.json predictions_log.json predictions_live_log.json
             git commit -m "matches.json, live_now.json & predictions fast-score auto-sync"
             git pull --rebase --autostash origin main
             git push

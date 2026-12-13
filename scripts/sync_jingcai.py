@@ -692,6 +692,55 @@ def main():
             process_list(ud["salesDate"], ud["matches"])
         hist = {k: v for k, v in hist.items() if k in active_keys}
         hist_path.write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+        # 5.6) 持久化五项玩法初始开盘赔率（只首次写入/补缺，永不覆盖已记录的初盘）
+        init_path = path.parent / "jc_odds_init.json"
+        init_doc = json.loads(init_path.read_text(encoding="utf-8")) if init_path.exists() else {}
+        init_map = init_doc.get("matches") if isinstance(init_doc, dict) and isinstance(init_doc.get("matches"), dict) else {}
+        by_code = {}
+        now_hm = datetime.now(BJ).strftime("%H:%M")
+
+        def save_init(sd, lst):
+            for m in lst:
+                if not m or not m.get("code"):
+                    continue
+                k = f"{sd}|{m['code']}"
+                rec = init_map.get(k)
+                if not rec:
+                    rec = {
+                        "code": m["code"],
+                        "at": now_hm,
+                        "spf": m.get("spf"),
+                        "rqspf": m.get("rqspf"),
+                        "score": m.get("score") or {},
+                        "tg": m.get("tg") or {},
+                        "htft": m.get("htft") or {},
+                    }
+                    init_map[k] = rec
+                else:
+                    for mk in ("spf", "rqspf"):
+                        if not rec.get(mk) and m.get(mk):
+                            rec[mk] = m.get(mk)
+                    for mk in ("score", "tg", "htft"):
+                        cur_d = m.get(mk) or {}
+                        old_d = rec.get(mk) or {}
+                        if isinstance(cur_d, dict) and isinstance(old_d, dict):
+                            for ok, ov in cur_d.items():
+                                if ok not in old_d or old_d[ok] is None:
+                                    old_d[ok] = ov
+                            rec[mk] = old_d
+                by_code[m["code"]] = rec
+
+        save_init(top_sd, new["matches"])
+        for ud in new["upcomingDays"]:
+            save_init(ud["salesDate"], ud["matches"])
+        init_map = {k: v for k, v in init_map.items() if k in active_keys}
+        init_payload = {
+            "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+            "matches": init_map,
+            "byCode": by_code,
+        }
+        init_path.write_text(json.dumps(init_payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     except Exception as e:
         print(f"[warn] jc_odds_history 处理异常: {e}", file=sys.stderr)
 
