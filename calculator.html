@@ -272,6 +272,22 @@
         BASE_ODDS = snap; LAST_UPD = data.updatedAt;
         try { localStorage.setItem('jc-odds-base-v1', JSON.stringify(BASE_ODDS)); localStorage.setItem('jc-odds-arrows-v1', JSON.stringify({ at: LAST_UPD, arrows: ARROWS })); } catch (e) {}
       }
+      // 优先以 matches.json 服务端 30 分钟快照 (m.prev30) 计算五项玩法赔率升降箭头
+      rawAll.forEach(m => {
+        if (!m || !m.code || !m.prev30) return;
+        const p30 = m.prev30;
+        const cmp = (kind, key, cur, pv) => {
+          const c = parseFloat(cur), p = parseFloat(pv);
+          if (isNaN(c) || isNaN(p)) return;
+          if (c - p >= 0.005) ARROWS[m.code + '|' + kind + '|' + key] = 'up';
+          else if (c - p <= -0.005) ARROWS[m.code + '|' + kind + '|' + key] = 'dn';
+        };
+        (m.spf || []).forEach((v, i) => cmp('spf', i, v, (p30.spf || [])[i]));
+        (m.rqspf || []).forEach((v, i) => cmp('rqspf', i, v, (p30.rqspf || [])[i]));
+        Object.entries(m.score || {}).forEach(([k, v]) => cmp('score', k, v, (p30.score || {})[k]));
+        Object.entries(m.tg || {}).forEach(([k, v]) => cmp('tg', k, v, (p30.tg || {})[k]));
+        Object.entries(m.htft || {}).forEach(([k, v]) => cmp('htft', k, v, (p30.htft || {})[k]));
+      });
       META = { dateLabel: data.dateLabel || '', updatedAt: data.updatedAt || '', source: data.source || '' };
       const manual = matches.filter(m => (m.code || '').indexOf('手动') === 0);
       let all = buildMatches(data.matches || [], data.dateLabel || '');

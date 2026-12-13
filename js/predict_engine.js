@@ -668,13 +668,15 @@ function jcRow(m) {
   const pSpf = p30.spf || [], pRq = p30.rqspf || [];
   return `<div class="jcrow">
     <div class="top"><span class="code">${esc(m.code)}</span><span>${esc(lgCnCanon(m.league))}</span><span>${esc(m.kickoff)} 开赛</span><span class="xchk77" data-xh="${esc(m.home)}" data-xa="${esc(m.away)}" style="color:var(--grn);font-weight:600"></span><span style="margin-left:auto">${p30.at ? `对比${esc(p30.at)}赔率 · ` : ""}${esc(String(m.deadline || "").replace(/\s*截止$/, ""))} 截止</span></div>
-    <div class="teams" onclick="predictJCByCode('${esc(m.code)}')" title="点此查看预测" style="cursor:pointer"><span>${jcLogo(m.home)}${jcName(m.home)}${m.hr ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.hr}]</span>` : ""}</span><span style="color:var(--mut);font-weight:400;font-size:13px">vs</span><span>${jcLogo(m.away)}${jcName(m.away)}${m.ar ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.ar}]</span>` : ""}</span><span class="rq">让球 ${m.rq > 0 ? "+" + m.rq : m.rq}</span><span class="predgo">预测 ›</span></div>
+    <div class="teams" onclick="const d=this.closest('.jcrow').querySelector('details.jcall');if(d)d.open=!d.open;" title="点此展开/收起全部玩法赔率" style="cursor:pointer"><span>${jcLogo(m.home)}${jcName(m.home)}${m.hr ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.hr}]</span>` : ""}</span><span style="color:var(--mut);font-weight:400;font-size:13px">vs</span><span>${jcLogo(m.away)}${jcName(m.away)}${m.ar ? `<span style="color:var(--mut);font-size:11.5px;font-weight:400"> [${m.ar}]</span>` : ""}</span><span class="rq">让球 ${m.rq > 0 ? "+" + m.rq : m.rq}</span><span class="predgo" onclick="event.stopPropagation();predictJCByCode('${esc(m.code)}')">预测 ›</span></div>
     <div class="odrow">${od("胜", m.spf[0], pSpf[0])}${od("平", m.spf[1], pSpf[1])}${od("负", m.spf[2], pSpf[2])}</div>
     ${(() => { const mv = devigOdds(m.spf); return mv ? `<div class="impbar"><span>去水隐含</span><span>胜 <b>${(mv.probs[0]*100).toFixed(1)}%</b></span><span>平 <b>${(mv.probs[1]*100).toFixed(1)}%</b></span><span>负 <b>${(mv.probs[2]*100).toFixed(1)}%</b></span><span style="margin-left:auto">返还率 ${mv.payout.toFixed(1)}%</span></div>` : ""; })()}
     <div class="odrow">${od("让胜", m.rqspf[0], pRq[0])}${od("让平", m.rqspf[1], pRq[1])}${od("让负", m.rqspf[2], pRq[2])}</div>
-    <details class="jcall"><summary>全部赔率：比分 / 总进球 / 半全场（含半小时升降）</summary>
+    <details class="jcall"><summary>展开全部玩法：胜平负 / 让球 / 比分 / 总进球 / 半全场（含半小时升降）</summary>
+      <p class="note" style="margin-top:6px">胜平负</p><div class="odrow">${od("胜", m.spf[0], pSpf[0])}${od("平", m.spf[1], pSpf[1])}${od("负", m.spf[2], pSpf[2])}</div>
+      <p class="note" style="margin-top:6px">让球胜平负 (${m.rq > 0 ? "+" + m.rq : m.rq})</p><div class="odrow">${od("让胜", m.rqspf[0], pRq[0])}${od("让平", m.rqspf[1], pRq[1])}${od("让负", m.rqspf[2], pRq[2])}</div>
       <p class="note" style="margin-top:6px">比分</p>${grid(m.score, p30.score, Object.keys(m.score || {}))}
-      <p class="note" style="margin-top:6px">总进球</p>${grid(m.tg, p30.tg, Object.keys(m.tg || {}))}
+      <p class="note" style="margin-top:6px">总进球数</p>${grid(m.tg, p30.tg, Object.keys(m.tg || {}))}
       <p class="note" style="margin-top:6px">半全场</p>${grid(m.htft, p30.htft, Object.keys(m.htft || {}))}
     </details>
     <div style="margin-top:8px"><button class="btn ghost sm" onclick="loadJCBg(this,'${esc(m.code)}')">📊 两队背景（近10场）</button><div class="jcbg"></div></div>
