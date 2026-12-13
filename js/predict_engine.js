@@ -169,6 +169,58 @@ function valueEdgeHtml(r, spf, hn, an) {
       return `<tr><td style="text-align:left;font-weight:600">${esc(lb)}</td><td>${Number(sp).toFixed(2)}</td><td>${(kp*100).toFixed(1)}%</td><td>${(mp*100).toFixed(1)}%</td><td><b>${(bp*100).toFixed(1)}%</b></td><td><span class="${cls}">${diff >= 0 ? "+" : ""}${diff.toFixed(1)}%</span></td></tr>`;
     }).join("") + `</table></div>${steamHtml}</div>`;
 }
+function sixCorePredictionsHtml(r, lh, la, hn, an, rq) {
+  if (!r || !r.mat) return "";
+  const wdlIdx = [r.hw, r.dr, r.aw].indexOf(Math.max(r.hw, r.dr, r.aw));
+  const wdlTxt = `${["主胜", "平局", "客胜"][wdlIdx]} (${(Math.max(r.hw, r.dr, r.aw) * 100).toFixed(1)}%)`;
+  const rqObj = r.rq || (rq != null && !isNaN(Number(rq)) ? rqProbsFromMat(r.mat, Number(rq)) : null);
+  let rqTxt = "无让球盘";
+  if (rqObj) {
+    const ri = [rqObj.hw, rqObj.dr, rqObj.aw].indexOf(Math.max(rqObj.hw, rqObj.dr, rqObj.aw));
+    rqTxt = `${["让胜", "让平", "让负"][ri]} (${(Math.max(rqObj.hw, rqObj.dr, rqObj.aw) * 100).toFixed(1)}%)`;
+  }
+  const top4 = (r.top || []).slice(0, 4).map(([s, p]) => `${s}(${(p * 100).toFixed(1)}%)`).join(" · ");
+  const tg = new Array(8).fill(0);
+  for (let i = 0; i < r.mat.length; i++) for (let j = 0; j < r.mat[i].length; j++) tg[Math.min(7, i + j)] += r.mat[i][j];
+  const tgTop = tg.map((p, k) => [k === 7 ? "7+" : String(k), p]).sort((a, b) => b[1] - a[1]).slice(0, 3)
+    .map(([k, p]) => `${k}球(${(p * 100).toFixed(0)}%)`).join(" / ");
+  const lh1 = Math.max(0.05, lh * 0.44), la1 = Math.max(0.05, la * 0.44);
+  const lh2 = Math.max(0.05, lh * 0.56), la2 = Math.max(0.05, la * 0.56);
+  const wdlOf = (a, b) => {
+    let w = 0, d = 0, l = 0;
+    for (let i = 0; i <= 5; i++) for (let j = 0; j <= 5; j++) {
+      const p = pois(i, a) * pois(j, b);
+      if (i > j) w += p; else if (i === j) d += p; else l += p;
+    }
+    const s = (w + d + l) || 1;
+    return [w / s, d / s, l / s];
+  };
+  const htP = wdlOf(lh1, la1), shP = wdlOf(lh2, la2);
+  const htftMap = [];
+  const L1 = ["胜", "平", "负"];
+  for (let h = 0; h < 3; h++) {
+    for (let s2 = 0; s2 < 3; s2++) {
+      const fullIdx = h === 1 ? s2 : (h === 0 ? (s2 === 2 ? 1 : 0) : (s2 === 0 ? 1 : 2));
+      const nm = L1[h] + L1[fullIdx];
+      const hit = htftMap.find(x => x[0] === nm);
+      const pr = htP[h] * shP[s2];
+      if (hit) hit[1] += pr; else htftMap.push([nm, pr]);
+    }
+  }
+  const htftTop = htftMap.sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, p]) => `${k}(${(p * 100).toFixed(0)}%)`).join(" / ");
+  const expCor = Math.max(6.5, Math.min(13.5, 7.2 + (lh + la) * 1.15));
+  const corOver95 = 1 / (1 + Math.exp(-(expCor - 9.5) * 0.85));
+  const corTxt = `约 ${expCor.toFixed(1)} 个（${corOver95 >= 0.5 ? `大9.5 ${(corOver95 * 100).toFixed(0)}%` : `小9.5 ${((1 - corOver95) * 100).toFixed(0)}%`}）`;
+  return `<div style="margin:10px 0;padding:10px 12px;border-radius:12px;background:var(--panel2);border:1px solid var(--line)">
+    <div style="font-weight:700;font-size:13px;margin-bottom:6px">🎯 六项核心模拟预测</div>
+    <div class="kv"><span>① 胜平负</span><b>${esc(wdlTxt)}</b></div>
+    <div class="kv"><span>② 让球胜平负</span><b>${esc(rqTxt)}</b></div>
+    <div class="kv"><span>③ 最可能4个比分</span><b>${esc(top4)}</b></div>
+    <div class="kv"><span>④ 具体进球数</span><b>${esc(tgTop)}</b></div>
+    <div class="kv"><span>⑤ 半全场 Top3</span><b>${esc(htftTop)}</b></div>
+    <div class="kv"><span>⑥ 全场角球</span><b>${esc(corTxt)}</b></div>
+  </div>`;
+}
 function probRows(r, hn, an) {
   const mx = Math.max(r.hw, r.dr, r.aw);
   const row = (lb, v, color) => `<div class="prow"><span class="lb">${esc(lb)}</span><div class="bar"><i style="width:${(v*100).toFixed(1)}%;background:${color}"></i></div><span class="pc">${(v*100).toFixed(1)}%</span>${v === mx ? `<span class="pk">首选</span>` : ""}</div>`;
@@ -1900,12 +1952,16 @@ function scoreDualAgainstResults(results) {
 function scorePending(results) {
   try { scoreDualAgainstResults(results); } catch (e) {}
   const arch = archLoad(), learn = learnLoad();
-  const byKey = {};
-  (results || []).forEach(r => { if (r && r.salesDate && r.code) byKey[`${r.salesDate}|${r.code}`] = r; });
+  const byKey = {}, byPair = {};
+  const pairK = (h, a) => (typeof ssNorm === "function" ? ssNorm(h) : String(h || "").toLowerCase()) + "|" + (typeof ssNorm === "function" ? ssNorm(a) : String(a || "").toLowerCase());
+  (results || []).forEach(r => {
+    if (r && r.salesDate && r.code) byKey[`${r.salesDate}|${r.code}`] = r;
+    if (r && r.home && r.away && r.score) byPair[pairK(r.home, r.away)] = r;
+  });
   let changed = false;
   Object.values(arch).forEach(snap => {
     if (!snap || snap.scored) return;
-    const res = byKey[snapKeyOf(snap)];
+    const res = byKey[snapKeyOf(snap)] || byPair[pairK(snap.home, snap.away)];
     if (!res) return;
     const sc = scoreSnapshotCalc(snap, res.score);
     if (!sc) return;
@@ -2123,7 +2179,7 @@ function savePredSnapshot(m, p) {
     rqPD: p.r.rq ? r1(p.r.rq.dr * 100) : null,
     rqPA: p.r.rq ? r1(p.r.rq.aw * 100) : null,
     rqPick: p.r.rq ? pickLetterOf([p.r.rq.hw, p.r.rq.dr, p.r.rq.aw]) : null,
-    topScores: (p.r.top || []).slice(0, 3).map(t => t[0]),
+    topScores: (p.r.top || []).slice(0, 4).map(t => t[0]),
     ou25: r1(p.r.o25 * 100), btts: r1(p.r.btts * 100),
     lamH: r2(p.lh), lamA: r2(p.la),
     modelVer: (typeof APP_VER !== "undefined" ? APP_VER : "v51"),
@@ -2353,9 +2409,9 @@ async function predictJC(i, forceOpen) {
        λ 调整（伤停/战术）到达后重算概率并刷新动态区。两项调整均为 λ 乘法、顺序无关，最终数值与旧版整卡等待完全一致 */
     let av = null, ct = null, scH = null, scA = null, rBase = null;
     let avDone = false, ctDone = false, scDone = false, finalized = false;
-    const avP = loadAvailability(hid, aid, m).catch(() => null);
-    const ctP = loadCoachTac(hid, aid, p.hf, p.af, m.home, m.away).catch(() => null);
-    const scP = Promise.all([teamScorerShare(hid, p.hf), teamScorerShare(aid, p.af)]).catch(() => [null, null]);
+    const avP = withTimeout(loadAvailability(hid, aid, m).catch(() => null), 2200, null);
+    const ctP = withTimeout(loadCoachTac(hid, aid, p.hf, p.af, m.home, m.away).catch(() => null), 2200, null);
+    const scP = withTimeout(Promise.all([teamScorerShare(hid, p.hf), teamScorerShare(aid, p.af)]).catch(() => [null, null]), 2200, [null, null]);
     const pctS = v => (v >= 0 ? "+" : "") + v.toFixed(1) + "%";
     const rqLineHtml = () => rqSectionFor(p.r, m.rq);
     const adjLinesHtml = () => {
@@ -2371,6 +2427,7 @@ async function predictJC(i, forceOpen) {
       if (gen !== jcpGen) return;
       const conf = document.getElementById("jcpConf");
       if (conf) { conf.className = "conf " + p.r.conf.cls; conf.textContent = p.r.conf.txt; }
+      setSlot("jcpSixCore", sixCorePredictionsHtml(p.r, p.lh, p.la, m.home, m.away, m.rq));
       setSlot("jcpProbs", probRows(p.r, m.home, m.away));
       setSlot("jcpUpset", upsetRadarHtml(p.r, m.spf, p.intl));
       setSlot("jcpAdj", adjLinesHtml());
@@ -2381,8 +2438,8 @@ async function predictJC(i, forceOpen) {
     const maybeFinal = () => {
       if (finalized || !avDone || !ctDone || gen !== jcpGen) return;
       finalized = true;
-      const mc = p.r.mat ? mcFromMatrix(p.r.mat, 10000, mcRng(mcSeedStr(mcSeedMat(p.r.mat)))) : null;
-      const mm = mcMinuteSim(p.lh, p.la, ct && ct.home.metrics ? ct.home.metrics.shShare : null, ct && ct.away.metrics ? ct.away.metrics.shShare : null, 6000, mcRng(mcSeedStr(mcSeedMin(p.lh, p.la, ct && ct.home.metrics ? ct.home.metrics.shShare : null, ct && ct.away.metrics ? ct.away.metrics.shShare : null))));
+      const mc = p.r.mat ? mcFromMatrix(p.r.mat, 2500, mcRng(mcSeedStr(mcSeedMat(p.r.mat)))) : null;
+      const mm = mcMinuteSim(p.lh, p.la, ct && ct.home.metrics ? ct.home.metrics.shShare : null, ct && ct.away.metrics ? ct.away.metrics.shShare : null, 1500, mcRng(mcSeedStr(mcSeedMin(p.lh, p.la, ct && ct.home.metrics ? ct.home.metrics.shShare : null, ct && ct.away.metrics ? ct.away.metrics.shShare : null))));
       setSlot("jcpMc", mcHtml(mc, mm, m.home, m.away));
       if (scDone) setSlot("jcpSc", scorerHtml(scH, scA, p.lh, p.la, m.home, m.away));
       try { const store = JSON.parse(localStorage.getItem("fp3_jcpred") || "{}"); const probs = [p.r.hw, p.r.dr, p.r.aw]; store[`${m._sd || jcData.salesDate}|${m.code}`] = { pick: ["H", "D", "A"][probs.indexOf(Math.max(...probs))], probs: probs.map(x => Math.round(x * 1000) / 10) }; localStorage.setItem("fp3_jcpred", JSON.stringify(store)); } catch (e) {}
@@ -2392,7 +2449,7 @@ async function predictJC(i, forceOpen) {
       setSlot("jcpFoot", footHtml());
     };
     const waitBox = t => `<p class="note" style="margin-top:10px">${t}</p>`;
-    out.innerHTML = `<div class="card"><h3><span>🔮 ${esc(m.home)} vs ${esc(m.away)}（${esc(m.code)} · ${esc(lgCnCanon(m.league))}）</span><span id="jcpConf" class="conf ${p.r.conf.cls}">${p.r.conf.txt}</span><span style="font-size:11px;color:var(--mut);font-weight:400">${p.srcAf ? "API-Football/BSD 真实数据预测" : p.srcXs ? "跨源数据预测" : p.srcEspn ? "ESPN 真实数据预测" : "三模型融合预测"}</span></h3><div id="jcpProbs">${probRows(p.r, m.home, m.away)}</div><div id="jcpMc">${waitBox("🎲 蒙特卡洛模拟计算中…")}</div><div id="jcpUpset">${upsetRadarHtml(p.r, m.spf, p.intl)}</div><div id="jcpAdj">${adjLinesHtml()}</div><div id="jcpCt">${waitBox("🧠 教练与战术加载中…")}</div><div id="jcpAv">${waitBox("🩹 伤停与阵容加载中…")}</div><div id="jcpSc">${waitBox("🎯 射手份额加载中…")}</div><div id="jcpRq">${rqLineHtml()}</div>${eloLineHtml(p.elo, m.home, m.away)}${piLineHtml(p.pi, m.home, m.away)}${restLineHtml(p.rest, m.home, m.away)}${intlOddsLineHtml(p.intl)}${fivedollarLineHtml(p.fd5)}${fcLineHtml(p.fc)}${bbLineHtml(p.bb)}${sgoLineHtml(p.sgo)}${playereloLineHtml(p.pe, m.home, m.away)}<div id="jcpVE">${valueEdgeHtml(p.r, m.spf, m.home, m.away)}${modelBreakdownHtml(p.r, m.home, m.away)}</div><div id="jcpDual"></div><div id="jcpFoot">${footHtml()}</div></div>`;
+    out.innerHTML = `<div class="card"><h3><span>🔮 ${esc(m.home)} vs ${esc(m.away)}（${esc(m.code)} · ${esc(lgCnCanon(m.league))}）</span><span id="jcpConf" class="conf ${p.r.conf.cls}">${p.r.conf.txt}</span><span style="font-size:11px;color:var(--mut);font-weight:400">${p.srcAf ? "API-Football/BSD 真实数据预测" : p.srcXs ? "跨源数据预测" : p.srcEspn ? "ESPN 真实数据预测" : "三模型融合预测"}</span></h3><div id="jcpSixCore">${sixCorePredictionsHtml(p.r, p.lh, p.la, m.home, m.away, m.rq)}</div><div id="jcpProbs">${probRows(p.r, m.home, m.away)}</div><div id="jcpMc">${waitBox("🎲 蒙特卡洛模拟计算中…")}</div><div id="jcpUpset">${upsetRadarHtml(p.r, m.spf, p.intl)}</div><div id="jcpAdj">${adjLinesHtml()}</div><div id="jcpCt">${waitBox("🧠 教练与战术加载中…")}</div><div id="jcpAv">${waitBox("🩹 伤停与阵容加载中…")}</div><div id="jcpSc">${waitBox("🎯 射手份额加载中…")}</div><div id="jcpRq">${rqLineHtml()}</div>${eloLineHtml(p.elo, m.home, m.away)}${piLineHtml(p.pi, m.home, m.away)}${restLineHtml(p.rest, m.home, m.away)}${intlOddsLineHtml(p.intl)}${fivedollarLineHtml(p.fd5)}${fcLineHtml(p.fc)}${bbLineHtml(p.bb)}${sgoLineHtml(p.sgo)}${playereloLineHtml(p.pe, m.home, m.away)}<div id="jcpVE">${valueEdgeHtml(p.r, m.spf, m.home, m.away)}${modelBreakdownHtml(p.r, m.home, m.away)}</div><div id="jcpDual"></div><div id="jcpFoot">${footHtml()}</div></div>`;
     avP.then(v => {
       if (gen !== jcpGen) return;
       av = v;
