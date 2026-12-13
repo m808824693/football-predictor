@@ -107,7 +107,7 @@ main{padding:10px 14px 18px;max-width:860px;margin:0 auto}
 .match{padding:13px 14px;margin-bottom:10px;display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:6px 10px;align-items:center;cursor:pointer;position:relative;overflow:hidden;transition:transform .22s var(--ease),border-color .2s ease,box-shadow .22s ease}
 @media(hover:hover){.match:hover,.lgcard:hover,.teamrow:hover,.jcrow:hover{transform:translateY(-2px);border-color:var(--acc);box-shadow:var(--shadow-h),var(--inset)}}
 .match.sel{outline:2px solid var(--acc);outline-offset:-2px}
-.match:active,.lgcard:active,.teamrow:active,.jcrow:active{transform:scale(.982)}
+.match:active,.lgcard:active,.teamrow:active{transform:scale(.982)}
 .mtime{font-size:12px;color:var(--mut);text-align:center;line-height:1.45;font-variant-numeric:tabular-nums;word-break:keep-all}
 .mtime .live{color:var(--red-solid);font-weight:800;display:inline-flex;align-items:center;gap:4px;background:var(--red-bg);padding:3px 8px;border-radius:999px;font-size:11.5px}
 .mtime .live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red-solid);box-shadow:0 0 0 0 rgba(225,29,72,.65);animation:livePulse 1.8s ease-out infinite}
@@ -266,7 +266,8 @@ input:focus,select:focus{outline:none;border-color:var(--acc)}
 .jcrow .teams .rq{background:var(--amb-bg);color:var(--amb);font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
 .jcrow .teams .predgo{margin-left:auto;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;font-size:11.5px;font-weight:700;padding:3.5px 11px;border-radius:999px;white-space:nowrap}
 .odrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:6px}
-.od{min-width:0;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:8px 6px;height:62px;box-sizing:border-box;font-size:12px;color:var(--mut);position:relative;overflow:hidden;cursor:pointer;user-select:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.od{min-width:0;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:8px 6px;height:62px;box-sizing:border-box;font-size:12px;color:var(--mut);position:relative;overflow:hidden;cursor:pointer;user-select:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;transition:transform .18s cubic-bezier(.34,1.56,.64,1),border-color .15s ease}
+.od:active{transform:scale(.93)}
 .od .od-lb{display:block;font-size:11.5px;color:var(--mut);line-height:1.2}
 .od .od-val,.jcall .odgrid .od-val{display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;min-height:20px;line-height:1.2;max-width:100%}
 .od b{display:inline;color:var(--txt);font-size:15px;font-variant-numeric:tabular-nums;line-height:1.2}
@@ -540,7 +541,8 @@ body:not(.ds-mode) .ls-card{border-radius:16px;padding:12px 14px;margin-bottom:1
 .jcall .odgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:0}
 .jcall .odgrid.odgrid-tg{grid-template-columns:repeat(4,minmax(0,1fr))}
 .jcall .odgrid.odgrid-htft{grid-template-columns:repeat(3,minmax(0,1fr))}
-.jcall .odgrid>span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px 6px;height:64px;box-sizing:border-box;min-width:0;overflow:hidden;border-radius:14px;background:var(--panel2);border:1px solid var(--line);font-size:12px;color:var(--mut);text-align:center;cursor:pointer;user-select:none}
+.jcall .odgrid>span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px 6px;height:64px;box-sizing:border-box;min-width:0;overflow:hidden;border-radius:14px;background:var(--panel2);border:1px solid var(--line);font-size:12px;color:var(--mut);text-align:center;cursor:pointer;user-select:none;transition:transform .18s cubic-bezier(.34,1.56,.64,1),border-color .15s ease}
+.jcall .odgrid>span:active{transform:scale(.93)}
 .jcall .odgrid>span b{font-size:15px;color:var(--txt);line-height:1.2}
 @media (max-width:520px){
   .jcall .odgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}

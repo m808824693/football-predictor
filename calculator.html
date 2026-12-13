@@ -59,7 +59,8 @@
     .meta .code { color: var(--txt); font-size: 12.5px; font-weight: 700; }
     .meta .anabtn { cursor: pointer; color: var(--red); font-weight: 700; text-decoration: underline; }
     .grid { flex: 1; min-width: 0; display: grid; grid-template-columns: 38px repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-    .cell { height: 40px; box-sizing: border-box; overflow: hidden; padding: 0 2px; display: flex; align-items: center; justify-content: center; gap: 2px; text-align: center; font-size: 13px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--panel); color: var(--txt); cursor: pointer; user-select: none; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .cell { height: 40px; box-sizing: border-box; overflow: hidden; padding: 0 2px; display: flex; align-items: center; justify-content: center; gap: 2px; text-align: center; font-size: 13px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--panel); color: var(--txt); cursor: pointer; user-select: none; font-variant-numeric: tabular-nums; white-space: nowrap; transition: transform .16s cubic-bezier(.34,1.56,.64,1), background-color .15s ease; }
+    .cell:active { transform: scale(.93); }
     .cell:nth-child(4n) { border-right: none; }
     .grid .cell:nth-last-child(-n+4) { border-bottom: none; }
     .cell .odd { font-weight: 700; }
@@ -75,7 +76,8 @@
     .score-groups { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
     .optgrid { flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
     .optgrid.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .opt { height: 54px; box-sizing: border-box; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; padding: 4px 2px; text-align: center; font-size: 12.5px; cursor: pointer; background: var(--panel2); color: var(--txt); user-select: none; line-height: 1.3; font-variant-numeric: tabular-nums; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+    .opt { height: 54px; box-sizing: border-box; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; padding: 4px 2px; text-align: center; font-size: 12.5px; cursor: pointer; background: var(--panel2); color: var(--txt); user-select: none; line-height: 1.3; font-variant-numeric: tabular-nums; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; transition: transform .16s cubic-bezier(.34,1.56,.64,1), border-color .15s ease; }
+    .opt:active { transform: scale(.93); }
     .opt-lbl { font-size: 12px; opacity: 0.92; }
     .opt-val { display: flex; align-items: center; justify-content: center; gap: 2px; white-space: nowrap; }
     .opt .o { display: inline; font-weight: 700; font-size: 12.5px; }
