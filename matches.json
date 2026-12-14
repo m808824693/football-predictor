@@ -292,6 +292,56 @@
    }
   },
   {
+   "salesDate": "2026-12-14",
+   "dateLabel": "2026-12-14 周一",
+   "code": "周一004",
+   "league": "英超",
+   "home": "赫尔城",
+   "away": "托特纳姆热刺",
+   "kickoff": "12-15 04:00",
+   "score": "2:0",
+   "htScore": "2:0",
+   "win": {
+    "spf": {
+     "label": "胜",
+     "sp": 3.95
+    },
+    "rqspf": {
+     "label": "胜",
+     "sp": 1.8
+    },
+    "score": {
+     "label": "2:0",
+     "sp": 22.0
+    }
+   }
+  },
+  {
+   "salesDate": "2026-12-14",
+   "dateLabel": "2026-12-14 周一",
+   "code": "周一005",
+   "league": "西甲",
+   "home": "西班牙人",
+   "away": "维戈塞尔塔",
+   "kickoff": "12-15 04:00",
+   "score": "1:1",
+   "htScore": "1:0",
+   "win": {
+    "spf": {
+     "label": "平",
+     "sp": 2.65
+    },
+    "rqspf": {
+     "label": "胜",
+     "sp": 1.3
+    },
+    "score": {
+     "label": "1:1",
+     "sp": 5.0
+    }
+   }
+  },
+  {
    "away": "鹿岛鹿角",
    "code": "周日001",
    "dateLabel": "2026-12-13 周日",
