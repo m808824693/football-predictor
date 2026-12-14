@@ -244,6 +244,31 @@
   {
    "salesDate": "2026-12-14",
    "dateLabel": "2026-12-14 周一",
+   "code": "周一002",
+   "league": "意甲",
+   "home": "尤文图斯",
+   "away": "蒙扎",
+   "kickoff": "12-15 03:45",
+   "score": "1:2",
+   "htScore": "1:0",
+   "win": {
+    "spf": {
+     "label": "负",
+     "sp": 8.2
+    },
+    "rqspf": {
+     "label": "负",
+     "sp": 3.25
+    },
+    "score": {
+     "label": "1:2",
+     "sp": 22.0
+    }
+   }
+  },
+  {
+   "salesDate": "2026-12-14",
+   "dateLabel": "2026-12-14 周一",
    "code": "周一003",
    "league": "法乙",
    "home": "索肖",
@@ -1161,5 +1186,5 @@
  "salesDate": "2026-12-15",
  "source": "500彩票网",
  "upcomingDays": [],
- "updatedAt": "2026-12-15 05:44"
+ "updatedAt": "2026-12-15 05:52"
 }
