@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-16 20:13",
+  "updatedAt": "2026-12-17 05:37",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -201,10 +201,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Odisha FC": {
-      "attBias": 1.18,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.062,
+      "defBias": 1.1021,
+      "n": 2,
+      "lastUpdate": "2026-12-17"
     },
     "FC GOA": {
       "attBias": 1.0012,
@@ -519,10 +519,10 @@
       "lastUpdate": "2026-12-15"
     },
     "Sporting Club Delhi": {
-      "attBias": 1.0947,
+      "attBias": 1.0225,
       "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "n": 2,
+      "lastUpdate": "2026-12-17"
     },
     "Abha": {
       "attBias": 0.9,
@@ -537,10 +537,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Chennaiyin FC": {
-      "attBias": 1.0316,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.9776,
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-17"
     },
     "Churchill Brothers": {
       "attBias": 1.1121,
@@ -1167,10 +1167,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Machida Zelvia": {
-      "attBias": 0.9837,
+      "attBias": 0.85,
       "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "n": 2,
+      "lastUpdate": "2026-12-17"
     },
     "Shimizu S-Pulse": {
       "attBias": 1.18,
@@ -1197,10 +1197,10 @@
       "lastUpdate": "2026-12-16"
     },
     "大阪钢巴": {
-      "attBias": 0.9835,
+      "attBias": 1.18,
       "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-12"
+      "n": 3,
+      "lastUpdate": "2026-12-17"
     },
     "Tokyo Verdy 1969": {
       "attBias": 0.9,
@@ -1653,10 +1653,10 @@
       "lastUpdate": "2026-12-13"
     },
     "Neom SC": {
-      "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 1.1698,
+      "defBias": 1.0741,
+      "n": 2,
+      "lastUpdate": "2026-12-17"
     },
     "Al Taawoun": {
       "attBias": 0.85,
@@ -1767,10 +1767,10 @@
       "lastUpdate": "2026-12-13"
     },
     "Inter Kashi": {
-      "attBias": 0.9,
-      "defBias": 1.1564,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 0.85,
+      "defBias": 1.0958,
+      "n": 2,
+      "lastUpdate": "2026-12-17"
     },
     "NorthEast United FC": {
       "attBias": 1.1564,
@@ -2055,16 +2055,16 @@
       "lastUpdate": "2026-12-13"
     },
     "Al Nassr": {
-      "attBias": 1.0572,
-      "defBias": 1.0444,
-      "n": 2,
-      "lastUpdate": "2026-12-13"
+      "attBias": 1.18,
+      "defBias": 0.9589,
+      "n": 3,
+      "lastUpdate": "2026-12-17"
     },
     "Al Shabab": {
-      "attBias": 1.0444,
-      "defBias": 1.0572,
-      "n": 2,
-      "lastUpdate": "2026-12-13"
+      "attBias": 1.18,
+      "defBias": 1.18,
+      "n": 3,
+      "lastUpdate": "2026-12-17"
     },
     "Levadiakos": {
       "attBias": 0.8786,
@@ -2357,8 +2357,8 @@
     "鹿岛鹿角": {
       "attBias": 1.18,
       "defBias": 0.85,
-      "n": 7,
-      "lastUpdate": "2026-12-16"
+      "n": 8,
+      "lastUpdate": "2026-12-17"
     },
     "磐田喜悦": {
       "attBias": 0.85,
@@ -2554,9 +2554,9 @@
     },
     "Kashiwa Reysol": {
       "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "defBias": 1.18,
+      "n": 2,
+      "lastUpdate": "2026-12-17"
     },
     "Kyoto Sanga": {
       "attBias": 0.85,
@@ -2787,10 +2787,10 @@
       "lastUpdate": "2026-12-14"
     },
     "Atromitos": {
-      "attBias": 1.0754,
-      "defBias": 0.9763,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.9679,
+      "defBias": 1.0956,
+      "n": 2,
+      "lastUpdate": "2026-12-17"
     },
     "菲尔特": {
       "attBias": 0.85,
@@ -3117,10 +3117,10 @@
       "lastUpdate": "2026-12-14"
     },
     "雅典AEK": {
-      "attBias": 0.9952,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.1168,
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-17"
     },
     "Volos NFC": {
       "attBias": 0.9,
@@ -3373,6 +3373,24 @@
       "defBias": 1.18,
       "n": 3,
       "lastUpdate": "2026-12-16"
+    },
+    "费特赫": {
+      "attBias": 0.9585,
+      "defBias": 0.9699,
+      "n": 1,
+      "lastUpdate": "2026-12-17"
+    },
+    "霍洛德": {
+      "attBias": 0.9699,
+      "defBias": 0.9585,
+      "n": 1,
+      "lastUpdate": "2026-12-17"
+    },
+    "费哈": {
+      "attBias": 0.9182,
+      "defBias": 1.18,
+      "n": 1,
+      "lastUpdate": "2026-12-17"
     }
   },
   "scoredKeys": [
@@ -3823,14 +3841,22 @@
     "pll:2026-12-16T01:30:00+08:00|吉达国民|Al Ettifaq",
     "pll:2026-12-16T03:45:00+08:00|Barnsley|Milton Keynes Dons",
     "pll:2026-12-16T03:45:00+08:00|Doncaster Rovers|牛津联",
-    "pll:2026-12-16T03:45:00+08:00|彼得堡联|Notts County"
+    "pll:2026-12-16T03:45:00+08:00|彼得堡联|Notts County",
+    "pll:2026-12-16T18:00:00+08:00|大阪钢巴|Kashiwa Reysol",
+    "pll:2026-12-16T18:00:00+08:00|鹿岛鹿角|Machida Zelvia",
+    "pll:2026-12-16T19:30:00+08:00|Chennaiyin FC|Inter Kashi",
+    "pll:2026-12-16T22:00:00+08:00|Odisha FC|Sporting Club Delhi",
+    "pll:2026-12-16T22:30:00+08:00|费特赫|霍洛德",
+    "pll:2026-12-16T22:45:00+08:00|Al Shabab|Neom SC",
+    "pll:2026-12-17T00:00:00+08:00|费哈|Al Nassr",
+    "pll:2026-12-17T01:00:00+08:00|Atromitos|雅典AEK"
   ],
   "stats": {
-    "totalScored": 448,
-    "wdlHits": 221,
-    "wdlHitRate": 49.33,
-    "avgBrier": 0.6725,
-    "teamsLearned": 561
+    "totalScored": 456,
+    "wdlHits": 226,
+    "wdlHitRate": 49.56,
+    "avgBrier": 0.6692,
+    "teamsLearned": 564
   },
   "publicModelsRef": [
     "Hicruben/world-cup-2026-prediction-model",
