@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-15 12:51",
+  "updatedAt": "2026-12-16 09:00",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -117,10 +117,10 @@
       "lastUpdate": "2026-12-12"
     },
     "阿德莱德联": {
-      "attBias": 0.9,
-      "defBias": 0.9364,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.85,
+      "defBias": 0.855,
+      "n": 3,
+      "lastUpdate": "2026-12-16"
     },
     "麦克阿瑟FC": {
       "attBias": 0.9364,
@@ -777,10 +777,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Adelaide United FC": {
-      "attBias": 0.9,
-      "defBias": 0.9364,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.85,
+      "defBias": 0.9116,
+      "n": 2,
+      "lastUpdate": "2026-12-16"
     },
     "Macarthur FC": {
       "attBias": 0.9364,
@@ -801,10 +801,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Al Qadsiah": {
-      "attBias": 0.9476,
-      "defBias": 0.9806,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.1089,
+      "defBias": 1.18,
+      "n": 2,
+      "lastUpdate": "2026-12-16"
     },
     "Al Fateh": {
       "attBias": 0.9806,
@@ -1191,10 +1191,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Brisbane Roar FC": {
-      "attBias": 0.9787,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.9528,
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-16"
     },
     "大阪钢巴": {
       "attBias": 0.9835,
@@ -1467,10 +1467,10 @@
       "lastUpdate": "2026-12-13"
     },
     "布里斯班狮吼": {
-      "attBias": 0.9787,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 0.8936,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-16"
     },
     "墨尔本胜利": {
       "attBias": 1.1263,
@@ -1779,16 +1779,16 @@
       "lastUpdate": "2026-12-13"
     },
     "Al Ettifaq": {
-      "attBias": 1.1286,
-      "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 1.1179,
+      "defBias": 0.9371,
+      "n": 3,
+      "lastUpdate": "2026-12-16"
     },
     "Al Hazem": {
-      "attBias": 0.85,
-      "defBias": 1.1286,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 1.0483,
+      "defBias": 1.18,
+      "n": 2,
+      "lastUpdate": "2026-12-16"
     },
     "FC Cologne": {
       "attBias": 1.097,
@@ -1888,9 +1888,9 @@
     },
     "Doncaster Rovers": {
       "attBias": 0.85,
-      "defBias": 0.9419,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-16"
     },
     "Bromley": {
       "attBias": 0.9419,
@@ -1935,10 +1935,10 @@
       "lastUpdate": "2026-12-13"
     },
     "Milton Keynes Dons": {
-      "attBias": 1.0235,
-      "defBias": 0.987,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 1.0694,
+      "defBias": 1.0274,
+      "n": 2,
+      "lastUpdate": "2026-12-16"
     },
     "Cambridge United": {
       "attBias": 0.987,
@@ -1947,10 +1947,10 @@
       "lastUpdate": "2026-12-13"
     },
     "Notts County": {
-      "attBias": 0.9758,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 1.18,
+      "defBias": 1.18,
+      "n": 2,
+      "lastUpdate": "2026-12-16"
     },
     "普利茅斯": {
       "attBias": 0.9,
@@ -1959,10 +1959,10 @@
       "lastUpdate": "2026-12-13"
     },
     "牛津联": {
-      "attBias": 1.0948,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 0.9853,
+      "defBias": 1.1521,
+      "n": 2,
+      "lastUpdate": "2026-12-16"
     },
     "Blackpool": {
       "attBias": 1.18,
@@ -1971,16 +1971,16 @@
       "lastUpdate": "2026-12-13"
     },
     "彼得堡联": {
-      "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 1.18,
+      "defBias": 1.18,
+      "n": 2,
+      "lastUpdate": "2026-12-16"
     },
     "Barnsley": {
-      "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 0.8848,
+      "defBias": 0.8881,
+      "n": 2,
+      "lastUpdate": "2026-12-16"
     },
     "Villarreal": {
       "attBias": 1.0869,
@@ -3349,6 +3349,24 @@
       "defBias": 1.0667,
       "n": 1,
       "lastUpdate": "2026-12-15"
+    },
+    "亚特兰大": {
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-16"
+    },
+    "热那亚": {
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 3,
+      "lastUpdate": "2026-12-16"
+    },
+    "吉达国民": {
+      "attBias": 1.1025,
+      "defBias": 0.9905,
+      "n": 2,
+      "lastUpdate": "2026-12-16"
     }
   },
   "scoredKeys": [
@@ -3418,6 +3436,7 @@
     "pl:2026-12-12|BD255",
     "pl:2026-12-12|BD257",
     "pl:2026-12-12|BD259",
+    "pl:2026-12-12|BD262",
     "pl:2026-12-12|BD273",
     "pl:2026-12-12|BD276",
     "pl:2026-12-12|BD58",
@@ -3485,6 +3504,7 @@
     "pl:2026-12-13|BD255",
     "pl:2026-12-13|BD257",
     "pl:2026-12-13|BD259",
+    "pl:2026-12-13|BD262",
     "pl:2026-12-13|BD273",
     "pl:2026-12-13|BD276",
     "pl:2026-12-13|周日001",
@@ -3510,6 +3530,7 @@
     "pl:2026-12-14|BD251",
     "pl:2026-12-14|BD254",
     "pl:2026-12-14|BD257",
+    "pl:2026-12-14|BD262",
     "pl:2026-12-14|BD273",
     "pl:2026-12-14|BD276",
     "pl:2026-12-14|周一002",
@@ -3517,7 +3538,9 @@
     "pl:2026-12-14|周一004",
     "pl:2026-12-14|周一005",
     "pl:2026-12-14|周一006",
+    "pl:2026-12-15|BD1",
     "pl:2026-12-15|BD272",
+    "pl:2026-12-15|周二001",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -3784,14 +3807,21 @@
     "pll:2026-12-15T03:45:00+08:00|索肖|蒙彼利埃",
     "pll:2026-12-15T04:00:00+08:00|Espanyol|维戈塞尔塔",
     "pll:2026-12-15T04:00:00+08:00|赫尔城|托特纳姆热刺",
-    "pll:2026-12-15T04:15:00+08:00|本菲卡|Braga"
+    "pll:2026-12-15T04:15:00+08:00|本菲卡|Braga",
+    "pll:2026-12-15T16:30:00+08:00|Adelaide United FC|Brisbane Roar FC",
+    "pll:2026-12-15T22:50:00+08:00|Al Hazem|Al Qadsiah",
+    "pll:2026-12-16T01:00:00+08:00|吉达国民|Al Ettifaq",
+    "pll:2026-12-16T01:30:00+08:00|吉达国民|Al Ettifaq",
+    "pll:2026-12-16T03:45:00+08:00|Barnsley|Milton Keynes Dons",
+    "pll:2026-12-16T03:45:00+08:00|Doncaster Rovers|牛津联",
+    "pll:2026-12-16T03:45:00+08:00|彼得堡联|Notts County"
   ],
   "stats": {
-    "totalScored": 433,
-    "wdlHits": 211,
-    "wdlHitRate": 48.73,
-    "avgBrier": 0.6792,
-    "teamsLearned": 557
+    "totalScored": 445,
+    "wdlHits": 221,
+    "wdlHitRate": 49.66,
+    "avgBrier": 0.6707,
+    "teamsLearned": 560
   },
   "publicModelsRef": [
     "Hicruben/world-cup-2026-prediction-model",
