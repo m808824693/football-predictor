@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-16 09:00",
+  "updatedAt": "2026-12-16 20:13",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -2355,10 +2355,10 @@
       "lastUpdate": "2026-12-14"
     },
     "鹿岛鹿角": {
-      "attBias": 1.0229,
-      "defBias": 0.909,
-      "n": 4,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 7,
+      "lastUpdate": "2026-12-16"
     },
     "磐田喜悦": {
       "attBias": 0.85,
@@ -3367,6 +3367,12 @@
       "defBias": 0.9905,
       "n": 2,
       "lastUpdate": "2026-12-16"
+    },
+    "町田泽维亚": {
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 3,
+      "lastUpdate": "2026-12-16"
     }
   },
   "scoredKeys": [
@@ -3540,7 +3546,10 @@
     "pl:2026-12-14|周一006",
     "pl:2026-12-15|BD1",
     "pl:2026-12-15|BD272",
+    "pl:2026-12-15|BD9",
     "pl:2026-12-15|周二001",
+    "pl:2026-12-16|BD9",
+    "pl:2026-12-16|周三002",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -3817,11 +3826,11 @@
     "pll:2026-12-16T03:45:00+08:00|彼得堡联|Notts County"
   ],
   "stats": {
-    "totalScored": 445,
+    "totalScored": 448,
     "wdlHits": 221,
-    "wdlHitRate": 49.66,
-    "avgBrier": 0.6707,
-    "teamsLearned": 560
+    "wdlHitRate": 49.33,
+    "avgBrier": 0.6725,
+    "teamsLearned": 561
   },
   "publicModelsRef": [
     "Hicruben/world-cup-2026-prediction-model",
