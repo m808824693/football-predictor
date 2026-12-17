@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-18 00:25",
+  "updatedAt": "2026-12-18 05:04",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -219,10 +219,10 @@
       "lastUpdate": "2026-12-18"
     },
     "Bengaluru FC": {
-      "attBias": 0.9542,
-      "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.0655,
+      "defBias": 1.18,
+      "n": 2,
+      "lastUpdate": "2026-12-18"
     },
     "贝蒂斯": {
       "attBias": 0.85,
@@ -525,16 +525,16 @@
       "lastUpdate": "2026-12-17"
     },
     "Abha": {
-      "attBias": 0.9,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-18"
     },
     "Al Riyadh": {
-      "attBias": 0.9,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.85,
+      "defBias": 0.862,
+      "n": 2,
+      "lastUpdate": "2026-12-18"
     },
     "Chennaiyin FC": {
       "attBias": 0.9776,
@@ -862,9 +862,9 @@
     },
     "Al Ittihad": {
       "attBias": 0.85,
-      "defBias": 1.1545,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "defBias": 1.0391,
+      "n": 2,
+      "lastUpdate": "2026-12-18"
     },
     "Al Ahli": {
       "attBias": 1.1545,
@@ -2631,10 +2631,10 @@
       "lastUpdate": "2026-12-18"
     },
     "East Bengal FC": {
-      "attBias": 0.9476,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.18,
+      "defBias": 1.005,
+      "n": 2,
+      "lastUpdate": "2026-12-18"
     },
     "SpVgg Greuther Fürth": {
       "attBias": 0.85,
@@ -3391,6 +3391,12 @@
       "defBias": 1.18,
       "n": 1,
       "lastUpdate": "2026-12-17"
+    },
+    "利雅得新月": {
+      "attBias": 0.9407,
+      "defBias": 0.9,
+      "n": 1,
+      "lastUpdate": "2026-12-18"
     }
   },
   "scoredKeys": [
@@ -3851,14 +3857,17 @@
     "pll:2026-12-17T00:00:00+08:00|费哈|Al Nassr",
     "pll:2026-12-17T01:00:00+08:00|Atromitos|雅典AEK",
     "pll:2026-12-17T08:30:00+08:00|Atlético Bucaramanga|Independiente Santa Fe",
-    "pll:2026-12-17T19:30:00+08:00|Mumbai City FC|Mohun Bagan Super Giant"
+    "pll:2026-12-17T19:30:00+08:00|Mumbai City FC|Mohun Bagan Super Giant",
+    "pll:2026-12-17T22:00:00+08:00|Bengaluru FC|East Bengal FC",
+    "pll:2026-12-17T22:45:00+08:00|Al Riyadh|Al Ittihad",
+    "pll:2026-12-18T00:00:00+08:00|利雅得新月|Abha"
   ],
   "stats": {
-    "totalScored": 458,
-    "wdlHits": 226,
-    "wdlHitRate": 49.34,
-    "avgBrier": 0.6711,
-    "teamsLearned": 564
+    "totalScored": 461,
+    "wdlHits": 228,
+    "wdlHitRate": 49.46,
+    "avgBrier": 0.6697,
+    "teamsLearned": 565
   },
   "publicModelsRef": [
     "Hicruben/world-cup-2026-prediction-model",
