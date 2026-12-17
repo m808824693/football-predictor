@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-17 17:31",
+  "updatedAt": "2026-12-18 00:25",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -214,9 +214,9 @@
     },
     "Mohun Bagan Super Giant": {
       "attBias": 0.85,
-      "defBias": 0.9542,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "defBias": 1.18,
+      "n": 2,
+      "lastUpdate": "2026-12-18"
     },
     "Bengaluru FC": {
       "attBias": 0.9542,
@@ -2625,10 +2625,10 @@
       "lastUpdate": "2026-12-14"
     },
     "Mumbai City FC": {
-      "attBias": 0.9,
-      "defBias": 0.9476,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.18,
+      "defBias": 0.9084,
+      "n": 2,
+      "lastUpdate": "2026-12-18"
     },
     "East Bengal FC": {
       "attBias": 0.9476,
@@ -3850,13 +3850,14 @@
     "pll:2026-12-16T22:45:00+08:00|Al Shabab|Neom SC",
     "pll:2026-12-17T00:00:00+08:00|费哈|Al Nassr",
     "pll:2026-12-17T01:00:00+08:00|Atromitos|雅典AEK",
-    "pll:2026-12-17T08:30:00+08:00|Atlético Bucaramanga|Independiente Santa Fe"
+    "pll:2026-12-17T08:30:00+08:00|Atlético Bucaramanga|Independiente Santa Fe",
+    "pll:2026-12-17T19:30:00+08:00|Mumbai City FC|Mohun Bagan Super Giant"
   ],
   "stats": {
-    "totalScored": 457,
+    "totalScored": 458,
     "wdlHits": 226,
-    "wdlHitRate": 49.45,
-    "avgBrier": 0.6699,
+    "wdlHitRate": 49.34,
+    "avgBrier": 0.6711,
     "teamsLearned": 564
   },
   "publicModelsRef": [

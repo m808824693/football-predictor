@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 17:31",
+  "updatedAt": "2026-12-18 00:25",
   "repositories": [
     {
       "repo": "Hicruben/world-cup-2026-prediction-model",
@@ -29,7 +29,7 @@
       "repo": "qnicondavid/world-cup-predictor",
       "stars": 3,
       "language": "Java",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "url": "https://github.com/qnicondavid/world-cup-predictor",
       "summary": "Held-out FIFA World Cup prediction model: Dixon-Coles goals, market-value prior, Elo baseline, daily-locked picks, Monte Carlo title odds."
     },
@@ -74,14 +74,6 @@
       "summary": "FIFA World Cup 2026 predictions — Elo + Poisson + Monte-Carlo, updated after every match   day"
     },
     {
-      "repo": "marccvg/rondo",
-      "stars": 0,
-      "language": "Python",
-      "updated": "2026-11-28",
-      "url": "https://github.com/marccvg/rondo",
-      "summary": "Football match prediction system — ELO cross-league calibrated with UEFA coefficient + bivariate Poisson + Monte Carlo. 23K+ matches, 9 comp"
-    },
-    {
       "repo": "Arnol-P-S/wc2026-prediction-engine",
       "stars": 0,
       "language": "Python",
@@ -96,6 +88,14 @@
       "updated": "2026-10-26",
       "url": "https://github.com/flipiflopi/club-kelly-football-match-prediction",
       "summary": "Football match prediction & value-betting engine: Dixon-Coles + Elo ensemble, edge detection vs bookmaker odds, fractional Kelly staking and"
+    },
+    {
+      "repo": "jabolos10/European_Football_Match_and_BTTS_Predictions",
+      "stars": 0,
+      "language": "Jupyter Notebook",
+      "updated": "2026-12-17",
+      "url": "https://github.com/jabolos10/European_Football_Match_and_BTTS_Predictions",
+      "summary": "Predicting Champions League, Premier League and La Liga matches: win/draw/loss and both-teams-to-score probabilities. Elo + form features, c"
     }
   ],
   "activeEnsemble": {
