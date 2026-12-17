@@ -796,6 +796,44 @@
    }
   },
   {
+   "salesDate": "2026-12-17",
+   "dateLabel": "2026-12-17 周四",
+   "code": "周四004",
+   "league": "欧协联",
+   "home": "亚特兰大",
+   "away": "米亚尔比",
+   "kickoff": "12-18 04:00",
+   "score": "4:0",
+   "htScore": "3:0",
+   "win": {
+    "rqspf": {
+     "label": "胜",
+     "sp": 2.08
+    }
+   }
+  },
+  {
+   "salesDate": "2026-12-17",
+   "dateLabel": "2026-12-17 周四",
+   "code": "周四007",
+   "league": "欧协联",
+   "home": "根特",
+   "away": "布兰",
+   "kickoff": "12-18 04:00",
+   "score": "2:0",
+   "htScore": "1:0",
+   "win": {
+    "spf": {
+     "label": "胜",
+     "sp": 1.92
+    },
+    "rqspf": {
+     "label": "胜",
+     "sp": 3.7
+    }
+   }
+  },
+  {
    "away": "町田泽维亚",
    "code": "周三002",
    "dateLabel": "2026-12-16 周三",
