@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17 05:37",
+ "generatedAt": "2026-12-17 17:30",
  "source": "系统预测日志：2026-12-09 十场为 v54·VM整合模型（ESPN 近10场复刻网站核心 + v52 归一化 + v54 温度校准），见 goals/github-500/files/校准层_v54重预测_20261209.md；后续销售日由 scripts/gen_predictions.py 每日生成（同口径，伤停调整 0）",
  "modelVer": "20261213-198",
  "entries": [
@@ -17102,6 +17102,294 @@
    "scored": false
   },
   {
+   "salesDate": "2026-12-17",
+   "code": "周四001",
+   "type": "jingcai",
+   "league": "欧协联",
+   "home": "贝尔格莱德红星",
+   "away": "特拉布宗体育",
+   "kickoff": "12-18 04:00",
+   "probs": [
+    44.5,
+    21.2,
+    34.4
+   ],
+   "rqPick": {
+    "v": -1,
+    "pick": "A",
+    "probs": [
+     26.8,
+     17.6,
+     55.5
+    ]
+   },
+   "topScores": [
+    "1:1",
+    "1:0",
+    "2:1"
+   ],
+   "ou25": 64.0,
+   "btts": 59.3,
+   "lamH": 1.52,
+   "lamA": 1.24,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499848052,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-17",
+   "code": "周四002",
+   "type": "jingcai",
+   "league": "欧协联",
+   "home": "特温特",
+   "away": "阿拉木图凯拉特",
+   "kickoff": "12-18 04:00",
+   "probs": [
+    67.2,
+    20.9,
+    12.0
+   ],
+   "rqPick": {
+    "v": -2,
+    "pick": "A",
+    "probs": [
+     26.4,
+     18.4,
+     55.1
+    ]
+   },
+   "topScores": [
+    "1:0",
+    "2:0",
+    "0:0"
+   ],
+   "ou25": 49.0,
+   "btts": 36.3,
+   "lamH": 1.71,
+   "lamA": 0.35,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499848228,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-17",
+   "code": "周四003",
+   "type": "jingcai",
+   "league": "欧协联",
+   "home": "中日德兰",
+   "away": "斯普利特海杜克",
+   "kickoff": "12-18 04:00",
+   "probs": [
+    44.5,
+    21.2,
+    34.4
+   ],
+   "rqPick": {
+    "v": -1,
+    "pick": "A",
+    "probs": [
+     26.8,
+     17.6,
+     55.5
+    ]
+   },
+   "topScores": [
+    "1:1",
+    "1:0",
+    "2:1"
+   ],
+   "ou25": 64.0,
+   "btts": 59.3,
+   "lamH": 1.52,
+   "lamA": 1.24,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499848229,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-17",
+   "code": "周四004",
+   "type": "jingcai",
+   "league": "欧协联",
+   "home": "亚特兰大",
+   "away": "米亚尔比",
+   "kickoff": "12-18 04:00",
+   "probs": [
+    70.8,
+    19.8,
+    9.4
+   ],
+   "rqPick": {
+    "v": -2,
+    "pick": "A",
+    "probs": [
+     29.3,
+     19.2,
+     51.5
+    ]
+   },
+   "topScores": [
+    "1:0",
+    "2:0",
+    "0:0"
+   ],
+   "ou25": 48.4,
+   "btts": 32.2,
+   "lamH": 1.79,
+   "lamA": 0.26,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499848465,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-17",
+   "code": "周四005",
+   "type": "jingcai",
+   "league": "欧协联",
+   "home": "北西兰",
+   "away": "库奥皮奥",
+   "kickoff": "12-18 04:00",
+   "probs": [
+    92.6,
+    5.8,
+    1.7
+   ],
+   "rqPick": {
+    "v": -2,
+    "pick": "H",
+    "probs": [
+     68.2,
+     14.1,
+     17.7
+    ]
+   },
+   "topScores": [
+    "4:0",
+    "3:0",
+    "5:0"
+   ],
+   "ou25": 78.2,
+   "btts": 27.6,
+   "lamH": 4.2,
+   "lamA": 0.15,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499848630,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-17",
+   "code": "周四006",
+   "type": "jingcai",
+   "league": "欧协联",
+   "home": "摩纳哥",
+   "away": "林肯红色小鬼",
+   "kickoff": "12-18 04:00",
+   "probs": [
+    46.4,
+    20.0,
+    33.6
+   ],
+   "rqPick": {
+    "v": -3,
+    "pick": "A",
+    "probs": [
+     8.2,
+     8.0,
+     83.8
+    ]
+   },
+   "topScores": [
+    "1:1",
+    "2:1",
+    "1:0"
+   ],
+   "ou25": 68.0,
+   "btts": 62.4,
+   "lamH": 1.7,
+   "lamA": 1.32,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499848631,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-17",
+   "code": "周四007",
+   "type": "jingcai",
+   "league": "欧协联",
+   "home": "根特",
+   "away": "布兰",
+   "kickoff": "12-18 04:00",
+   "probs": [
+    36.4,
+    26.9,
+    36.7
+   ],
+   "rqPick": {
+    "v": -1,
+    "pick": "A",
+    "probs": [
+     17.9,
+     18.6,
+     63.6
+    ]
+   },
+   "topScores": [
+    "0:0",
+    "0:1",
+    "1:0"
+   ],
+   "ou25": 45.0,
+   "btts": 44.9,
+   "lamH": 0.9,
+   "lamA": 0.9,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499848813,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-17",
+   "code": "周四008",
+   "type": "jingcai",
+   "league": "欧协联",
+   "home": "阿贾克斯",
+   "away": "赫塔费",
+   "kickoff": "12-18 04:00",
+   "probs": [
+    47.1,
+    20.8,
+    32.1
+   ],
+   "rqPick": {
+    "v": -1,
+    "pick": "A",
+    "probs": [
+     29.2,
+     17.9,
+     52.9
+    ]
+   },
+   "topScores": [
+    "1:1",
+    "1:0",
+    "2:1"
+   ],
+   "ou25": 64.8,
+   "btts": 59.6,
+   "lamH": 1.62,
+   "lamA": 1.19,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499848813,
+   "scored": false
+  },
+  {
    "salesDate": "2026-12-18",
    "code": "BD24",
    "type": "beidan",
@@ -17183,6 +17471,294 @@
    "modelVer": "20261213-198",
    "note": "系统预测（beidan · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797382786205,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-18",
+   "code": "周五001",
+   "type": "jingcai",
+   "league": "澳超",
+   "home": "悉尼FC",
+   "away": "珀斯光荣",
+   "kickoff": "12-18 16:40",
+   "probs": [
+    47.3,
+    19.0,
+    33.7
+   ],
+   "rqPick": {
+    "v": -1,
+    "pick": "A",
+    "probs": [
+     30.5,
+     16.8,
+     52.7
+    ]
+   },
+   "topScores": [
+    "1:1",
+    "2:1",
+    "1:2"
+   ],
+   "ou25": 71.9,
+   "btts": 65.5,
+   "lamH": 1.86,
+   "lamA": 1.44,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499848816,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-18",
+   "code": "周五002",
+   "type": "jingcai",
+   "league": "法国杯",
+   "home": "尼斯",
+   "away": "图卢兹",
+   "kickoff": "12-19 01:00",
+   "probs": [
+    41.5,
+    21.3,
+    37.2
+   ],
+   "rqPick": {
+    "v": -1,
+    "pick": "A",
+    "probs": [
+     24.3,
+     17.1,
+     58.5
+    ]
+   },
+   "topScores": [
+    "1:1",
+    "1:0",
+    "2:1"
+   ],
+   "ou25": 63.9,
+   "btts": 59.5,
+   "lamH": 1.43,
+   "lamA": 1.31,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499849019,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-18",
+   "code": "周五003",
+   "type": "jingcai",
+   "league": "德乙",
+   "home": "纽伦堡",
+   "away": "奥斯纳布吕克",
+   "kickoff": "12-19 01:30",
+   "probs": [
+    48.4,
+    20.5,
+    31.1
+   ],
+   "rqPick": {
+    "v": -1,
+    "pick": "A",
+    "probs": [
+     30.4,
+     18.0,
+     51.6
+    ]
+   },
+   "topScores": [
+    "1:1",
+    "2:1",
+    "1:0"
+   ],
+   "ou25": 65.4,
+   "btts": 59.9,
+   "lamH": 1.67,
+   "lamA": 1.18,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499849019,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-18",
+   "code": "周五004",
+   "type": "jingcai",
+   "league": "意甲",
+   "home": "弗洛西诺内",
+   "away": "拉齐奥",
+   "kickoff": "12-19 01:30",
+   "probs": [
+    45.8,
+    15.8,
+    38.4
+   ],
+   "rqPick": {
+    "v": 1,
+    "pick": "H",
+    "probs": [
+     61.6,
+     13.4,
+     25.0
+    ]
+   },
+   "topScores": [
+    "2:2",
+    "2:1",
+    "1:2"
+   ],
+   "ou25": 85.2,
+   "btts": 77.7,
+   "lamH": 2.48,
+   "lamA": 2.19,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499849188,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-18",
+   "code": "周五005",
+   "type": "jingcai",
+   "league": "荷乙",
+   "home": "格拉夫夏普",
+   "away": "赫拉克勒斯",
+   "kickoff": "12-19 03:00",
+   "probs": [
+    44.5,
+    21.2,
+    34.4
+   ],
+   "rqPick": {
+    "v": 1,
+    "pick": "H",
+    "probs": [
+     65.6,
+     15.5,
+     18.9
+    ]
+   },
+   "topScores": [
+    "1:1",
+    "1:0",
+    "2:1"
+   ],
+   "ou25": 64.0,
+   "btts": 59.3,
+   "lamH": 1.52,
+   "lamA": 1.24,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499849188,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-18",
+   "code": "周五006",
+   "type": "jingcai",
+   "league": "德甲",
+   "home": "拜仁慕尼黑",
+   "away": "云达不来梅",
+   "kickoff": "12-19 03:30",
+   "probs": [
+    39.2,
+    19.6,
+    41.2
+   ],
+   "rqPick": {
+    "v": -1,
+    "pick": "A",
+    "probs": [
+     23.5,
+     15.7,
+     60.8
+    ]
+   },
+   "topScores": [
+    "1:1",
+    "1:2",
+    "2:1"
+   ],
+   "ou25": 70.4,
+   "btts": 64.9,
+   "lamH": 1.56,
+   "lamA": 1.62,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499849191,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-18",
+   "code": "周五007",
+   "type": "jingcai",
+   "league": "英冠",
+   "home": "西布罗姆维奇",
+   "away": "谢菲尔德联",
+   "kickoff": "12-19 04:00",
+   "probs": [
+    62.1,
+    21.0,
+    16.9
+   ],
+   "rqPick": {
+    "v": -1,
+    "pick": "H",
+    "probs": [
+     41.0,
+     21.1,
+     37.9
+    ]
+   },
+   "topScores": [
+    "1:0",
+    "2:0",
+    "0:0"
+   ],
+   "ou25": 54.4,
+   "btts": 45.1,
+   "lamH": 1.72,
+   "lamA": 0.55,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499849370,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-18",
+   "code": "周五008",
+   "type": "jingcai",
+   "league": "美职足",
+   "home": "温哥华白帽",
+   "away": "新英格兰革命",
+   "kickoff": "12-19 10:00",
+   "probs": [
+    39.5,
+    21.8,
+    38.7
+   ],
+   "rqPick": {
+    "v": -1,
+    "pick": "A",
+    "probs": [
+     22.5,
+     17.0,
+     60.5
+    ]
+   },
+   "topScores": [
+    "1:1",
+    "1:0",
+    "0:1"
+   ],
+   "ou25": 62.3,
+   "btts": 58.3,
+   "lamH": 1.34,
+   "lamA": 1.32,
+   "modelVer": "20261213-198",
+   "note": "系统预测（jingcai · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1797499849370,
    "scored": false
   }
  ],

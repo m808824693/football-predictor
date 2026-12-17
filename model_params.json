@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-17 10:09",
+  "updatedAt": "2026-12-17 17:31",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -501,10 +501,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Independiente Santa Fe": {
-      "attBias": 0.85,
+      "attBias": 1.18,
       "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "n": 3,
+      "lastUpdate": "2026-12-17"
     },
     "Independiente Medellín": {
       "attBias": 0.9,
@@ -3244,9 +3244,9 @@
     },
     "Atlético Bucaramanga": {
       "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "defBias": 1.18,
+      "n": 2,
+      "lastUpdate": "2026-12-17"
     },
     "Guadalajara": {
       "attBias": 0.9862,
@@ -3849,13 +3849,14 @@
     "pll:2026-12-16T22:30:00+08:00|费特赫|霍洛德",
     "pll:2026-12-16T22:45:00+08:00|Al Shabab|Neom SC",
     "pll:2026-12-17T00:00:00+08:00|费哈|Al Nassr",
-    "pll:2026-12-17T01:00:00+08:00|Atromitos|雅典AEK"
+    "pll:2026-12-17T01:00:00+08:00|Atromitos|雅典AEK",
+    "pll:2026-12-17T08:30:00+08:00|Atlético Bucaramanga|Independiente Santa Fe"
   ],
   "stats": {
-    "totalScored": 456,
+    "totalScored": 457,
     "wdlHits": 226,
-    "wdlHitRate": 49.56,
-    "avgBrier": 0.6692,
+    "wdlHitRate": 49.45,
+    "avgBrier": 0.6699,
     "teamsLearned": 564
   },
   "publicModelsRef": [
