@@ -684,6 +684,7 @@
    }
   }
  ],
+ "recentBd": [],
  "recentJc": [
   {
    "away": "马姆洛迪日落",
@@ -796,15 +797,15 @@
    }
   },
   {
-   "salesDate": "2026-12-17",
-   "dateLabel": "2026-12-17 周四",
-   "code": "周四004",
-   "league": "欧协联",
-   "home": "亚特兰大",
    "away": "米亚尔比",
-   "kickoff": "12-18 04:00",
-   "score": "4:0",
+   "code": "周四004",
+   "dateLabel": "2026-12-17 周四",
+   "home": "亚特兰大",
    "htScore": "3:0",
+   "kickoff": "12-18 04:00",
+   "league": "欧协联",
+   "salesDate": "2026-12-17",
+   "score": "4:0",
    "win": {
     "rqspf": {
      "label": "胜",
@@ -813,23 +814,23 @@
    }
   },
   {
-   "salesDate": "2026-12-17",
-   "dateLabel": "2026-12-17 周四",
-   "code": "周四007",
-   "league": "欧协联",
-   "home": "根特",
    "away": "布兰",
-   "kickoff": "12-18 04:00",
-   "score": "2:0",
+   "code": "周四007",
+   "dateLabel": "2026-12-17 周四",
+   "home": "根特",
    "htScore": "1:0",
+   "kickoff": "12-18 04:00",
+   "league": "欧协联",
+   "salesDate": "2026-12-17",
+   "score": "2:0",
    "win": {
-    "spf": {
-     "label": "胜",
-     "sp": 1.92
-    },
     "rqspf": {
      "label": "胜",
      "sp": 3.7
+    },
+    "spf": {
+     "label": "胜",
+     "sp": 1.92
     }
    }
   },
@@ -995,5 +996,5 @@
  "salesDate": "2026-12-18",
  "source": "500彩票网",
  "upcomingDays": [],
- "updatedAt": "2026-12-18 06:00"
+ "updatedAt": "2026-12-18 07:58"
 }
