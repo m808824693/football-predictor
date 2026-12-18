@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-18 14:26",
+  "updatedAt": "2026-12-19 02:44",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -549,22 +549,22 @@
       "lastUpdate": "2026-12-14"
     },
     "Al Faisaly": {
-      "attBias": 1.0045,
-      "defBias": 0.9568,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.9041,
+      "defBias": 1.0383,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Al Khaleej": {
-      "attBias": 0.9568,
-      "defBias": 1.0045,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Al Diriyah": {
-      "attBias": 1.0371,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.18,
+      "defBias": 0.9113,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Al Fayha": {
       "attBias": 1.18,
@@ -789,10 +789,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Perth Glory FC": {
-      "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.0483,
+      "defBias": 1.1669,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Melbourne City FC": {
       "attBias": 1.18,
@@ -1155,10 +1155,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Sydney FC": {
-      "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.1669,
+      "defBias": 1.0483,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Cerezo Osaka": {
       "attBias": 1.18,
@@ -1659,10 +1659,10 @@
       "lastUpdate": "2026-12-17"
     },
     "Al Taawoun": {
-      "attBias": 0.85,
+      "attBias": 0.9224,
       "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Levante": {
       "attBias": 1.18,
@@ -2823,16 +2823,16 @@
       "lastUpdate": "2026-12-14"
     },
     "卢加诺": {
-      "attBias": 1.1215,
+      "attBias": 1.1413,
       "defBias": 0.85,
-      "n": 5,
-      "lastUpdate": "2026-12-18"
+      "n": 6,
+      "lastUpdate": "2026-12-19"
     },
     "图恩": {
-      "attBias": 0.9303,
+      "attBias": 0.9203,
       "defBias": 1.18,
-      "n": 5,
-      "lastUpdate": "2026-12-18"
+      "n": 6,
+      "lastUpdate": "2026-12-19"
     },
     "布兰": {
       "attBias": 0.85,
@@ -2903,8 +2903,8 @@
     "赫塔菲": {
       "attBias": 1.18,
       "defBias": 0.85,
-      "n": 5,
-      "lastUpdate": "2026-12-18"
+      "n": 6,
+      "lastUpdate": "2026-12-19"
     },
     "根特": {
       "attBias": 1.18,
@@ -2913,10 +2913,10 @@
       "lastUpdate": "2026-12-18"
     },
     "圣图尔登": {
-      "attBias": 0.8602,
+      "attBias": 0.85,
       "defBias": 1.18,
-      "n": 5,
-      "lastUpdate": "2026-12-18"
+      "n": 6,
+      "lastUpdate": "2026-12-19"
     },
     "云达不莱梅": {
       "attBias": 0.85,
@@ -2927,8 +2927,8 @@
     "阿贾克斯": {
       "attBias": 0.85,
       "defBias": 1.18,
-      "n": 5,
-      "lastUpdate": "2026-12-18"
+      "n": 6,
+      "lastUpdate": "2026-12-19"
     },
     "坎布尔": {
       "attBias": 0.9616,
@@ -3405,22 +3405,22 @@
       "lastUpdate": "2026-12-18"
     },
     "特温特": {
-      "attBias": 0.8635,
+      "attBias": 0.85,
       "defBias": 0.85,
-      "n": 4,
-      "lastUpdate": "2026-12-18"
+      "n": 5,
+      "lastUpdate": "2026-12-19"
     },
     "凯拉特": {
       "attBias": 0.85,
-      "defBias": 0.9009,
-      "n": 3,
-      "lastUpdate": "2026-12-18"
+      "defBias": 0.8701,
+      "n": 4,
+      "lastUpdate": "2026-12-19"
     },
     "索非亚中央陆军": {
       "attBias": 1.18,
-      "defBias": 0.9674,
-      "n": 3,
-      "lastUpdate": "2026-12-18"
+      "defBias": 0.957,
+      "n": 4,
+      "lastUpdate": "2026-12-19"
     },
     "阿拉木图凯拉特": {
       "attBias": 0.9,
@@ -3445,6 +3445,18 @@
       "defBias": 0.85,
       "n": 1,
       "lastUpdate": "2026-12-18"
+    },
+    "Pyramids FC": {
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 1,
+      "lastUpdate": "2026-12-19"
+    },
+    "Al Hilal Omdurman": {
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 1,
+      "lastUpdate": "2026-12-19"
     }
   },
   "scoredKeys": [
@@ -3644,9 +3656,13 @@
     "pl:2026-12-17|周四004",
     "pl:2026-12-17|周四007",
     "pl:2026-12-18|BD22",
+    "pl:2026-12-18|BD23",
     "pl:2026-12-18|BD24",
     "pl:2026-12-18|BD25",
     "pl:2026-12-18|BD27",
+    "pl:2026-12-18|BD29",
+    "pl:2026-12-18|BD30",
+    "pl:2026-12-18|BD35",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -3933,14 +3949,18 @@
     "pll:2026-12-17T19:30:00+08:00|Mumbai City FC|Mohun Bagan Super Giant",
     "pll:2026-12-17T22:00:00+08:00|Bengaluru FC|East Bengal FC",
     "pll:2026-12-17T22:45:00+08:00|Al Riyadh|Al Ittihad",
-    "pll:2026-12-18T00:00:00+08:00|利雅得新月|Abha"
+    "pll:2026-12-18T00:00:00+08:00|利雅得新月|Abha",
+    "pll:2026-12-18T16:40:00+08:00|Sydney FC|Perth Glory FC",
+    "pll:2026-12-18T21:00:00+08:00|Al Khaleej|Al Diriyah",
+    "pll:2026-12-18T22:45:00+08:00|Al Taawoun|Al Faisaly",
+    "pll:2026-12-19T00:00:00+08:00|Pyramids FC|Al Hilal Omdurman"
   ],
   "stats": {
-    "totalScored": 486,
-    "wdlHits": 248,
-    "wdlHitRate": 51.03,
-    "avgBrier": 0.6596,
-    "teamsLearned": 573
+    "totalScored": 494,
+    "wdlHits": 253,
+    "wdlHitRate": 51.21,
+    "avgBrier": 0.6605,
+    "teamsLearned": 575
   },
   "publicModelsRef": [
     "Hicruben/world-cup-2026-prediction-model",
