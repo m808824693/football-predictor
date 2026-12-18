@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-18 05:04",
+  "updatedAt": "2026-12-18 08:25",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -2823,22 +2823,22 @@
       "lastUpdate": "2026-12-14"
     },
     "卢加诺": {
-      "attBias": 1.0642,
-      "defBias": 0.9616,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.1215,
+      "defBias": 0.85,
+      "n": 5,
+      "lastUpdate": "2026-12-18"
     },
     "图恩": {
-      "attBias": 0.9616,
-      "defBias": 1.0642,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.9303,
+      "defBias": 1.18,
+      "n": 5,
+      "lastUpdate": "2026-12-18"
     },
     "布兰": {
       "attBias": 0.85,
       "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "n": 7,
+      "lastUpdate": "2026-12-18"
     },
     "奥勒松": {
       "attBias": 1.18,
@@ -2901,22 +2901,22 @@
       "lastUpdate": "2026-12-14"
     },
     "赫塔菲": {
-      "attBias": 0.85,
-      "defBias": 1.0457,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 5,
+      "lastUpdate": "2026-12-18"
     },
     "根特": {
       "attBias": 1.18,
-      "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "defBias": 0.85,
+      "n": 7,
+      "lastUpdate": "2026-12-18"
     },
     "圣图尔登": {
-      "attBias": 1.18,
+      "attBias": 0.8602,
       "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "n": 5,
+      "lastUpdate": "2026-12-18"
     },
     "云达不莱梅": {
       "attBias": 0.85,
@@ -2925,10 +2925,10 @@
       "lastUpdate": "2026-12-14"
     },
     "阿贾克斯": {
-      "attBias": 1.0642,
-      "defBias": 0.9616,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 5,
+      "lastUpdate": "2026-12-18"
     },
     "坎布尔": {
       "attBias": 0.9616,
@@ -2973,10 +2973,10 @@
       "lastUpdate": "2026-12-14"
     },
     "摩纳哥": {
-      "attBias": 1.1173,
-      "defBias": 1.0667,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.18,
+      "defBias": 0.96,
+      "n": 3,
+      "lastUpdate": "2026-12-18"
     },
     "塞萨洛尼基": {
       "attBias": 1.0815,
@@ -3353,8 +3353,8 @@
     "亚特兰大": {
       "attBias": 1.18,
       "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-16"
+      "n": 8,
+      "lastUpdate": "2026-12-18"
     },
     "热那亚": {
       "attBias": 0.85,
@@ -3395,6 +3395,54 @@
     "利雅得新月": {
       "attBias": 0.9407,
       "defBias": 0.9,
+      "n": 1,
+      "lastUpdate": "2026-12-18"
+    },
+    "米亚尔比": {
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 5,
+      "lastUpdate": "2026-12-18"
+    },
+    "特温特": {
+      "attBias": 0.8635,
+      "defBias": 0.85,
+      "n": 4,
+      "lastUpdate": "2026-12-18"
+    },
+    "凯拉特": {
+      "attBias": 0.85,
+      "defBias": 0.9009,
+      "n": 3,
+      "lastUpdate": "2026-12-18"
+    },
+    "索非亚中央陆军": {
+      "attBias": 1.18,
+      "defBias": 0.9674,
+      "n": 3,
+      "lastUpdate": "2026-12-18"
+    },
+    "阿拉木图凯拉特": {
+      "attBias": 0.9,
+      "defBias": 0.9585,
+      "n": 1,
+      "lastUpdate": "2026-12-18"
+    },
+    "林肯红魔": {
+      "attBias": 0.9,
+      "defBias": 1.18,
+      "n": 1,
+      "lastUpdate": "2026-12-18"
+    },
+    "中日德兰": {
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 1,
+      "lastUpdate": "2026-12-18"
+    },
+    "哈伊杜克": {
+      "attBias": 0.85,
+      "defBias": 0.85,
       "n": 1,
       "lastUpdate": "2026-12-18"
     }
@@ -3569,11 +3617,36 @@
     "pl:2026-12-14|周一005",
     "pl:2026-12-14|周一006",
     "pl:2026-12-15|BD1",
+    "pl:2026-12-15|BD22",
+    "pl:2026-12-15|BD23",
+    "pl:2026-12-15|BD27",
     "pl:2026-12-15|BD272",
+    "pl:2026-12-15|BD29",
+    "pl:2026-12-15|BD30",
+    "pl:2026-12-15|BD35",
     "pl:2026-12-15|BD9",
     "pl:2026-12-15|周二001",
+    "pl:2026-12-16|BD22",
+    "pl:2026-12-16|BD23",
+    "pl:2026-12-16|BD27",
+    "pl:2026-12-16|BD29",
+    "pl:2026-12-16|BD30",
+    "pl:2026-12-16|BD35",
     "pl:2026-12-16|BD9",
     "pl:2026-12-16|周三002",
+    "pl:2026-12-17|BD22",
+    "pl:2026-12-17|BD23",
+    "pl:2026-12-17|BD27",
+    "pl:2026-12-17|BD29",
+    "pl:2026-12-17|BD30",
+    "pl:2026-12-17|BD35",
+    "pl:2026-12-17|周四002",
+    "pl:2026-12-17|周四004",
+    "pl:2026-12-17|周四007",
+    "pl:2026-12-18|BD22",
+    "pl:2026-12-18|BD24",
+    "pl:2026-12-18|BD25",
+    "pl:2026-12-18|BD27",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -3863,11 +3936,11 @@
     "pll:2026-12-18T00:00:00+08:00|利雅得新月|Abha"
   ],
   "stats": {
-    "totalScored": 461,
-    "wdlHits": 228,
-    "wdlHitRate": 49.46,
-    "avgBrier": 0.6697,
-    "teamsLearned": 565
+    "totalScored": 486,
+    "wdlHits": 248,
+    "wdlHitRate": 51.03,
+    "avgBrier": 0.6596,
+    "teamsLearned": 573
   },
   "publicModelsRef": [
     "Hicruben/world-cup-2026-prediction-model",
