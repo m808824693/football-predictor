@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-19 09:59",
+  "updatedAt": "2026-12-19 15:40",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -1149,10 +1149,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Auckland FC": {
-      "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.1414,
+      "defBias": 0.9227,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Sydney FC": {
       "attBias": 1.1669,
@@ -1161,10 +1161,10 @@
       "lastUpdate": "2026-12-19"
     },
     "Cerezo Osaka": {
-      "attBias": 1.18,
-      "defBias": 0.9837,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.062,
+      "defBias": 0.9088,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Machida Zelvia": {
       "attBias": 0.85,
@@ -2313,10 +2313,10 @@
       "lastUpdate": "2026-12-13"
     },
     "New England Revolution": {
-      "attBias": 0.9599,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 0.8639,
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Charlotte FC": {
       "attBias": 0.9,
@@ -2349,10 +2349,10 @@
       "lastUpdate": "2026-12-14"
     },
     "广岛三箭": {
-      "attBias": 0.909,
-      "defBias": 1.0229,
-      "n": 4,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 5,
+      "lastUpdate": "2026-12-19"
     },
     "鹿岛鹿角": {
       "attBias": 1.18,
@@ -2457,16 +2457,16 @@
       "lastUpdate": "2026-12-14"
     },
     "京都不死鸟": {
-      "attBias": 0.85,
+      "attBias": 1.0845,
       "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "千叶市原": {
-      "attBias": 1.18,
+      "attBias": 1.0901,
       "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "诺维奇": {
       "attBias": 1.18,
@@ -2493,10 +2493,10 @@
       "lastUpdate": "2026-12-14"
     },
     "惠灵顿凤凰": {
-      "attBias": 1.18,
+      "attBias": 0.9227,
       "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "n": 3,
+      "lastUpdate": "2026-12-19"
     },
     "马德里竞技": {
       "attBias": 1.18,
@@ -2523,10 +2523,10 @@
       "lastUpdate": "2026-12-14"
     },
     "Vancouver Whitecaps": {
-      "attBias": 0.9476,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.895,
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "St. Louis CITY SC": {
       "attBias": 0.9,
@@ -2547,10 +2547,10 @@
       "lastUpdate": "2026-12-14"
     },
     "Fagiano Okayama": {
-      "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.8554,
+      "defBias": 1.0845,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Kashiwa Reysol": {
       "attBias": 0.85,
@@ -2577,22 +2577,22 @@
       "lastUpdate": "2026-12-14"
     },
     "FC Tokyo": {
-      "attBias": 0.9917,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Nagoya Grampus": {
-      "attBias": 0.9804,
+      "attBias": 0.85,
       "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Mito Hollyhock": {
-      "attBias": 1.18,
-      "defBias": 0.9804,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Western Sydney Wanderers FC": {
       "attBias": 1.18,
@@ -4036,13 +4036,19 @@
     "pll:2026-12-19T03:45:00+08:00|Cambridge United|Stevenage",
     "pll:2026-12-19T03:45:00+08:00|Lecce|Internazionale",
     "pll:2026-12-19T03:45:00+08:00|安特卫普|旧海弗莱鲁汶",
-    "pll:2026-12-19T04:00:00+08:00|西布朗|谢菲尔德联"
+    "pll:2026-12-19T04:00:00+08:00|西布朗|谢菲尔德联",
+    "pll:2026-12-19T10:00:00+08:00|Vancouver Whitecaps|New England Revolution",
+    "pll:2026-12-19T12:00:00+08:00|京都不死鸟|Fagiano Okayama",
+    "pll:2026-12-19T12:00:00+08:00|千叶市原|Cerezo Osaka",
+    "pll:2026-12-19T12:00:00+08:00|惠灵顿凤凰|Auckland FC",
+    "pll:2026-12-19T13:00:00+08:00|Mito Hollyhock|FC Tokyo",
+    "pll:2026-12-19T13:00:00+08:00|Nagoya Grampus|广岛三箭"
   ],
   "stats": {
-    "totalScored": 523,
-    "wdlHits": 268,
-    "wdlHitRate": 51.24,
-    "avgBrier": 0.6571,
+    "totalScored": 529,
+    "wdlHits": 271,
+    "wdlHitRate": 51.23,
+    "avgBrier": 0.6565,
     "teamsLearned": 584
   },
   "publicModelsRef": [
