@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-19 06:43",
+  "updatedAt": "2026-12-19 09:59",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -3499,6 +3499,18 @@
       "defBias": 1.1299,
       "n": 1,
       "lastUpdate": "2026-12-19"
+    },
+    "马斯特里赫特": {
+      "attBias": 0.8974,
+      "defBias": 1.18,
+      "n": 1,
+      "lastUpdate": "2026-12-19"
+    },
+    "奥斯": {
+      "attBias": 1.18,
+      "defBias": 0.8974,
+      "n": 1,
+      "lastUpdate": "2026-12-19"
     }
   },
   "scoredKeys": [
@@ -3697,6 +3709,7 @@
     "pl:2026-12-17|周四002",
     "pl:2026-12-17|周四004",
     "pl:2026-12-17|周四007",
+    "pl:2026-12-18|BD15",
     "pl:2026-12-18|BD22",
     "pl:2026-12-18|BD23",
     "pl:2026-12-18|BD24",
@@ -4026,11 +4039,11 @@
     "pll:2026-12-19T04:00:00+08:00|西布朗|谢菲尔德联"
   ],
   "stats": {
-    "totalScored": 522,
+    "totalScored": 523,
     "wdlHits": 268,
-    "wdlHitRate": 51.34,
+    "wdlHitRate": 51.24,
     "avgBrier": 0.6571,
-    "teamsLearned": 582
+    "teamsLearned": 584
   },
   "publicModelsRef": [
     "Hicruben/world-cup-2026-prediction-model",
