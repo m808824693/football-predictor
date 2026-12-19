@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-19 15:40",
+  "updatedAt": "2026-12-19 21:59",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -135,10 +135,10 @@
       "lastUpdate": "2026-12-12"
     },
     "墨尔本城": {
-      "attBias": 1.18,
+      "attBias": 0.85,
       "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "n": 4,
+      "lastUpdate": "2026-12-19"
     },
     "马格德堡": {
       "attBias": 0.85,
@@ -795,10 +795,10 @@
       "lastUpdate": "2026-12-19"
     },
     "Melbourne City FC": {
-      "attBias": 1.18,
+      "attBias": 0.85,
       "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Al Qadsiah": {
       "attBias": 1.1089,
@@ -1169,8 +1169,8 @@
     "Machida Zelvia": {
       "attBias": 0.85,
       "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-17"
+      "n": 3,
+      "lastUpdate": "2026-12-19"
     },
     "Shimizu S-Pulse": {
       "attBias": 1.18,
@@ -1191,40 +1191,40 @@
       "lastUpdate": "2026-12-12"
     },
     "Brisbane Roar FC": {
-      "attBias": 0.9528,
-      "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-16"
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 3,
+      "lastUpdate": "2026-12-19"
     },
     "大阪钢巴": {
       "attBias": 1.18,
       "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-17"
+      "n": 4,
+      "lastUpdate": "2026-12-19"
     },
     "Tokyo Verdy 1969": {
-      "attBias": 0.9,
-      "defBias": 0.9917,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.99,
+      "defBias": 0.9815,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "清水鼓动": {
-      "attBias": 1.18,
-      "defBias": 1.0509,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.1478,
+      "defBias": 0.9042,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "神户胜利船": {
-      "attBias": 1.0509,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.18,
+      "defBias": 0.9565,
+      "n": 5,
+      "lastUpdate": "2026-12-19"
     },
     "东京绿茵": {
-      "attBias": 0.9,
-      "defBias": 0.9917,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.9321,
+      "defBias": 0.9841,
+      "n": 3,
+      "lastUpdate": "2026-12-19"
     },
     "邓迪联": {
       "attBias": 0.85,
@@ -1473,10 +1473,10 @@
       "lastUpdate": "2026-12-16"
     },
     "墨尔本胜利": {
-      "attBias": 1.1263,
-      "defBias": 1.0328,
-      "n": 2,
-      "lastUpdate": "2026-12-13"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 6,
+      "lastUpdate": "2026-12-19"
     },
     "纽卡斯尔喷气机": {
       "attBias": 1.0328,
@@ -2031,10 +2031,10 @@
       "lastUpdate": "2026-12-13"
     },
     "Eyupspor": {
-      "attBias": 0.9,
-      "defBias": 1.0342,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 0.85,
+      "defBias": 0.9739,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "加拉塔萨雷": {
       "attBias": 1.0342,
@@ -2325,16 +2325,16 @@
       "lastUpdate": "2026-12-13"
     },
     "横滨水手": {
-      "attBias": 0.9328,
-      "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 5,
+      "lastUpdate": "2026-12-19"
     },
     "长崎航海": {
       "attBias": 0.85,
-      "defBias": 0.9328,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "defBias": 0.9009,
+      "n": 5,
+      "lastUpdate": "2026-12-19"
     },
     "冈山绿雉": {
       "attBias": 0.85,
@@ -2344,9 +2344,9 @@
     },
     "柏太阳神": {
       "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "defBias": 1.18,
+      "n": 5,
+      "lastUpdate": "2026-12-19"
     },
     "广岛三箭": {
       "attBias": 1.18,
@@ -2355,10 +2355,10 @@
       "lastUpdate": "2026-12-19"
     },
     "鹿岛鹿角": {
-      "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 8,
-      "lastUpdate": "2026-12-17"
+      "attBias": 1.1589,
+      "defBias": 0.9683,
+      "n": 11,
+      "lastUpdate": "2026-12-19"
     },
     "磐田喜悦": {
       "attBias": 0.85,
@@ -2373,16 +2373,16 @@
       "lastUpdate": "2026-12-14"
     },
     "浦和红钻": {
-      "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 4,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.9443,
+      "defBias": 0.85,
+      "n": 8,
+      "lastUpdate": "2026-12-19"
     },
     "川崎前锋": {
       "attBias": 1.18,
       "defBias": 0.85,
-      "n": 4,
-      "lastUpdate": "2026-12-14"
+      "n": 8,
+      "lastUpdate": "2026-12-19"
     },
     "名古屋鲸鱼": {
       "attBias": 0.85,
@@ -2398,9 +2398,9 @@
     },
     "福冈黄蜂": {
       "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "defBias": 1.0825,
+      "n": 3,
+      "lastUpdate": "2026-12-19"
     },
     "FC东京": {
       "attBias": 1.18,
@@ -2535,16 +2535,16 @@
       "lastUpdate": "2026-12-14"
     },
     "Yokohama F. Marinos": {
-      "attBias": 0.9641,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.9692,
+      "defBias": 0.9693,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "V-Varen Nagasaki": {
-      "attBias": 0.9,
-      "defBias": 0.9641,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.85,
+      "defBias": 1.0711,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Fagiano Okayama": {
       "attBias": 0.8554,
@@ -2555,8 +2555,8 @@
     "Kashiwa Reysol": {
       "attBias": 0.85,
       "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-17"
+      "n": 3,
+      "lastUpdate": "2026-12-19"
     },
     "Kyoto Sanga": {
       "attBias": 0.85,
@@ -2571,10 +2571,10 @@
       "lastUpdate": "2026-12-14"
     },
     "Avispa Fukuoka": {
-      "attBias": 1.18,
-      "defBias": 0.9917,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.0153,
+      "defBias": 0.9647,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "FC Tokyo": {
       "attBias": 0.85,
@@ -2596,9 +2596,9 @@
     },
     "Western Sydney Wanderers FC": {
       "attBias": 1.18,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "Kocaelispor": {
       "attBias": 0.9662,
@@ -2703,10 +2703,10 @@
       "lastUpdate": "2026-12-19"
     },
     "Konyaspor": {
-      "attBias": 1.1083,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.0436,
+      "defBias": 1.062,
+      "n": 2,
+      "lastUpdate": "2026-12-19"
     },
     "FC Groningen": {
       "attBias": 1.18,
@@ -3511,6 +3511,12 @@
       "defBias": 0.8974,
       "n": 1,
       "lastUpdate": "2026-12-19"
+    },
+    "清水心跳": {
+      "attBias": 0.9174,
+      "defBias": 0.9239,
+      "n": 1,
+      "lastUpdate": "2026-12-19"
     }
   },
   "scoredKeys": [
@@ -3719,12 +3725,27 @@
     "pl:2026-12-18|BD3",
     "pl:2026-12-18|BD30",
     "pl:2026-12-18|BD35",
+    "pl:2026-12-18|BD38",
+    "pl:2026-12-18|BD39",
+    "pl:2026-12-18|BD40",
+    "pl:2026-12-18|BD41",
+    "pl:2026-12-18|BD43",
+    "pl:2026-12-18|BD45",
     "pl:2026-12-18|BD5",
     "pl:2026-12-18|周五002",
     "pl:2026-12-18|周五003",
     "pl:2026-12-18|周五004",
     "pl:2026-12-19|BD11",
     "pl:2026-12-19|BD29",
+    "pl:2026-12-19|BD39",
+    "pl:2026-12-19|BD40",
+    "pl:2026-12-19|BD41",
+    "pl:2026-12-19|BD43",
+    "pl:2026-12-19|BD45",
+    "pl:2026-12-19|周六002",
+    "pl:2026-12-19|周六003",
+    "pl:2026-12-19|周六004",
+    "pl:2026-12-19|周六005",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4042,14 +4063,23 @@
     "pll:2026-12-19T12:00:00+08:00|千叶市原|Cerezo Osaka",
     "pll:2026-12-19T12:00:00+08:00|惠灵顿凤凰|Auckland FC",
     "pll:2026-12-19T13:00:00+08:00|Mito Hollyhock|FC Tokyo",
-    "pll:2026-12-19T13:00:00+08:00|Nagoya Grampus|广岛三箭"
+    "pll:2026-12-19T13:00:00+08:00|Nagoya Grampus|广岛三箭",
+    "pll:2026-12-19T13:30:00+08:00|Avispa Fukuoka|清水鼓动",
+    "pll:2026-12-19T13:30:00+08:00|V-Varen Nagasaki|浦和红钻",
+    "pll:2026-12-19T14:00:00+08:00|Brisbane Roar FC|Western Sydney Wanderers FC",
+    "pll:2026-12-19T14:00:00+08:00|神户胜利船|Yokohama F. Marinos",
+    "pll:2026-12-19T14:00:00+08:00|鹿岛鹿角|Tokyo Verdy 1969",
+    "pll:2026-12-19T15:00:00+08:00|大阪钢巴|Machida Zelvia",
+    "pll:2026-12-19T15:00:00+08:00|川崎前锋|Kashiwa Reysol",
+    "pll:2026-12-19T16:40:00+08:00|Melbourne City FC|墨尔本胜利",
+    "pll:2026-12-19T18:30:00+08:00|Konyaspor|Eyupspor"
   ],
   "stats": {
-    "totalScored": 529,
-    "wdlHits": 271,
-    "wdlHitRate": 51.23,
-    "avgBrier": 0.6565,
-    "teamsLearned": 584
+    "totalScored": 553,
+    "wdlHits": 280,
+    "wdlHitRate": 50.63,
+    "avgBrier": 0.66,
+    "teamsLearned": 585
   },
   "publicModelsRef": [
     "Hicruben/world-cup-2026-prediction-model",
