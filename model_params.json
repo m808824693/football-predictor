@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-20 19:54",
+  "updatedAt": "2026-12-21 01:07",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -27,10 +27,10 @@
       "lastUpdate": "2026-12-12"
     },
     "水晶宫": {
-      "attBias": 0.9176,
-      "defBias": 0.8797,
-      "n": 5,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.18,
+      "defBias": 1.0372,
+      "n": 10,
+      "lastUpdate": "2026-12-21"
     },
     "安德莱赫特": {
       "attBias": 0.884,
@@ -57,10 +57,10 @@
       "lastUpdate": "2026-12-12"
     },
     "弗赖堡": {
-      "attBias": 1.18,
+      "attBias": 1.1097,
       "defBias": 0.85,
-      "n": 5,
-      "lastUpdate": "2026-12-14"
+      "n": 9,
+      "lastUpdate": "2026-12-21"
     },
     "帕纳辛纳科斯": {
       "attBias": 1.1685,
@@ -77,8 +77,8 @@
     "桑德兰": {
       "attBias": 1.18,
       "defBias": 1.18,
-      "n": 6,
-      "lastUpdate": "2026-12-14"
+      "n": 11,
+      "lastUpdate": "2026-12-21"
     },
     "里昂": {
       "attBias": 0.9543,
@@ -143,8 +143,8 @@
     "马格德堡": {
       "attBias": 1.18,
       "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-20"
+      "n": 4,
+      "lastUpdate": "2026-12-21"
     },
     "纽伦堡": {
       "attBias": 1.18,
@@ -201,10 +201,10 @@
       "lastUpdate": "2026-12-20"
     },
     "Odisha FC": {
-      "attBias": 1.062,
-      "defBias": 1.1021,
-      "n": 2,
-      "lastUpdate": "2026-12-17"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-21"
     },
     "FC GOA": {
       "attBias": 1.0012,
@@ -261,10 +261,10 @@
       "lastUpdate": "2026-12-20"
     },
     "巴列卡诺": {
-      "attBias": 0.85,
+      "attBias": 1.18,
       "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-13"
+      "n": 8,
+      "lastUpdate": "2026-12-21"
     },
     "Athletic Club": {
       "attBias": 1.18,
@@ -275,8 +275,8 @@
     "Arezzo": {
       "attBias": 1.18,
       "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "n": 3,
+      "lastUpdate": "2026-12-21"
     },
     "Cesena": {
       "attBias": 0.85,
@@ -285,10 +285,10 @@
       "lastUpdate": "2026-12-20"
     },
     "卡坦扎罗": {
-      "attBias": 0.9184,
-      "defBias": 1.0502,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 3,
+      "lastUpdate": "2026-12-21"
     },
     "Virtus Entella": {
       "attBias": 0.85,
@@ -430,9 +430,9 @@
     },
     "斯图加特": {
       "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-13"
+      "defBias": 1.1097,
+      "n": 7,
+      "lastUpdate": "2026-12-21"
     },
     "Lille": {
       "attBias": 1.062,
@@ -471,10 +471,10 @@
       "lastUpdate": "2026-12-15"
     },
     "Mallorca": {
-      "attBias": 0.85,
-      "defBias": 1.062,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.18,
+      "defBias": 1.0229,
+      "n": 3,
+      "lastUpdate": "2026-12-21"
     },
     "Granada": {
       "attBias": 0.85,
@@ -515,14 +515,14 @@
     "Kerala Blasters FC": {
       "attBias": 0.85,
       "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-15"
+      "n": 3,
+      "lastUpdate": "2026-12-21"
     },
     "Sporting Club Delhi": {
-      "attBias": 1.0225,
-      "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-17"
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 3,
+      "lastUpdate": "2026-12-21"
     },
     "Abha": {
       "attBias": 0.85,
@@ -543,10 +543,10 @@
       "lastUpdate": "2026-12-17"
     },
     "Churchill Brothers": {
-      "attBias": 1.1121,
-      "defBias": 0.8753,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-21"
     },
     "Al Faisaly": {
       "attBias": 0.9041,
@@ -573,10 +573,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Anderlecht": {
-      "attBias": 0.9554,
-      "defBias": 1.062,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-21"
     },
     "TSG Hoffenheim": {
       "attBias": 1.18,
@@ -591,10 +591,10 @@
       "lastUpdate": "2026-12-12"
     },
     "奈梅亨": {
-      "attBias": 0.9094,
+      "attBias": 1.0403,
       "defBias": 0.85,
-      "n": 4,
-      "lastUpdate": "2026-12-14"
+      "n": 5,
+      "lastUpdate": "2026-12-21"
     },
     "AZ Alkmaar": {
       "attBias": 0.9091,
@@ -645,10 +645,10 @@
       "lastUpdate": "2026-12-12"
     },
     "凯尔特人": {
-      "attBias": 1.0648,
-      "defBias": 1.022,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-21"
     },
     "雷恩": {
       "attBias": 1.18,
@@ -825,10 +825,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Çorum FK": {
-      "attBias": 0.9,
-      "defBias": 1.0351,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.0193,
+      "defBias": 1.0171,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "Amed SFK": {
       "attBias": 1.0351,
@@ -1246,9 +1246,9 @@
     },
     "阿伯丁": {
       "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-13"
+      "defBias": 1.18,
+      "n": 4,
+      "lastUpdate": "2026-12-21"
     },
     "比利亚雷亚尔": {
       "attBias": 1.18,
@@ -1312,9 +1312,9 @@
     },
     "博洛尼亚": {
       "attBias": 1.18,
-      "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-13"
+      "defBias": 1.0161,
+      "n": 6,
+      "lastUpdate": "2026-12-21"
     },
     "昂热": {
       "attBias": 0.9658,
@@ -1379,14 +1379,14 @@
     "卡利亚里": {
       "attBias": 0.85,
       "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-13"
+      "n": 6,
+      "lastUpdate": "2026-12-21"
     },
     "威尼斯": {
       "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-13"
+      "defBias": 1.18,
+      "n": 8,
+      "lastUpdate": "2026-12-21"
     },
     "奥格斯堡": {
       "attBias": 1.0248,
@@ -1415,8 +1415,8 @@
     "伊普斯维奇": {
       "attBias": 0.85,
       "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-13"
+      "n": 4,
+      "lastUpdate": "2026-12-21"
     },
     "纽卡斯尔联": {
       "attBias": 1.18,
@@ -1503,10 +1503,10 @@
       "lastUpdate": "2026-12-13"
     },
     "巴黎FC": {
-      "attBias": 0.85,
-      "defBias": 1.0964,
-      "n": 3,
-      "lastUpdate": "2026-12-13"
+      "attBias": 0.9756,
+      "defBias": 1.18,
+      "n": 4,
+      "lastUpdate": "2026-12-21"
     },
     "曼彻斯特城": {
       "attBias": 1.18,
@@ -1581,10 +1581,10 @@
       "lastUpdate": "2026-12-20"
     },
     "SV Darmstadt 98": {
-      "attBias": 1.18,
+      "attBias": 1.1225,
       "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "Holstein Kiel": {
       "attBias": 0.9839,
@@ -1593,16 +1593,16 @@
       "lastUpdate": "2026-12-19"
     },
     "Hannover 96": {
-      "attBias": 0.9,
-      "defBias": 1.0932,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 0.96,
+      "defBias": 1.0966,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "TSV Eintracht Braunschweig": {
-      "attBias": 1.0444,
+      "attBias": 1.18,
       "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "Karlsruher SC": {
       "attBias": 1.18,
@@ -1719,16 +1719,16 @@
       "lastUpdate": "2026-12-20"
     },
     "Samsunspor": {
-      "attBias": 1.1286,
-      "defBias": 0.8622,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 0.9335,
+      "defBias": 1.18,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "Cagliari": {
       "attBias": 0.85,
       "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "Juve Stabia": {
       "attBias": 0.8951,
@@ -2109,10 +2109,10 @@
       "lastUpdate": "2026-12-20"
     },
     "Málaga": {
-      "attBias": 0.9,
-      "defBias": 1.0429,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 1.035,
+      "defBias": 1.1605,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "巴塞罗那": {
       "attBias": 1.0131,
@@ -2200,9 +2200,9 @@
     },
     "Bologna": {
       "attBias": 1.18,
-      "defBias": 1.0818,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "defBias": 1.0417,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "Angers": {
       "attBias": 0.9513,
@@ -2253,10 +2253,10 @@
       "lastUpdate": "2026-12-20"
     },
     "标准列日": {
-      "attBias": 0.949,
+      "attBias": 0.85,
       "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "Racing Santander": {
       "attBias": 0.85,
@@ -2427,10 +2427,10 @@
       "lastUpdate": "2026-12-14"
     },
     "费耶诺德": {
-      "attBias": 1.18,
+      "attBias": 1.1417,
       "defBias": 1.18,
-      "n": 4,
-      "lastUpdate": "2026-12-14"
+      "n": 5,
+      "lastUpdate": "2026-12-21"
     },
     "诺丁汉森林": {
       "attBias": 1.18,
@@ -2475,10 +2475,10 @@
       "lastUpdate": "2026-12-20"
     },
     "哈茨": {
-      "attBias": 0.9462,
-      "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.9142,
+      "defBias": 0.9723,
+      "n": 3,
+      "lastUpdate": "2026-12-21"
     },
     "马瑟韦尔": {
       "attBias": 0.8644,
@@ -2638,9 +2638,9 @@
     },
     "SpVgg Greuther Fürth": {
       "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "defBias": 1.1225,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "沃尔夫斯堡": {
       "attBias": 1.18,
@@ -2656,9 +2656,9 @@
     },
     "1. FC Heidenheim 1846": {
       "attBias": 1.18,
-      "defBias": 1.0423,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "defBias": 1.18,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "VfL Osnabruck": {
       "attBias": 1.18,
@@ -2709,10 +2709,10 @@
       "lastUpdate": "2026-12-19"
     },
     "FC Groningen": {
-      "attBias": 1.18,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.026,
+      "defBias": 0.9103,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "威廉二世": {
       "attBias": 0.85,
@@ -2722,9 +2722,9 @@
     },
     "ADO Den Haag": {
       "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "defBias": 0.9723,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "Grazer AK": {
       "attBias": 1.0316,
@@ -2739,22 +2739,22 @@
       "lastUpdate": "2026-12-14"
     },
     "布莱顿": {
-      "attBias": 0.9641,
-      "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.9692,
+      "defBias": 1.062,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "埃弗顿": {
       "attBias": 1.18,
-      "defBias": 0.9641,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "defBias": 0.948,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "Torino": {
-      "attBias": 1.18,
-      "defBias": 0.9821,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.0948,
+      "defBias": 0.8839,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "Lorient": {
       "attBias": 1.0852,
@@ -2890,9 +2890,9 @@
     },
     "佛罗伦萨": {
       "attBias": 0.85,
-      "defBias": 0.8727,
-      "n": 3,
-      "lastUpdate": "2026-12-14"
+      "defBias": 1.0166,
+      "n": 7,
+      "lastUpdate": "2026-12-21"
     },
     "皇家社会": {
       "attBias": 1.0457,
@@ -3112,9 +3112,9 @@
     },
     "Fiorentina": {
       "attBias": 0.85,
-      "defBias": 0.9362,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "defBias": 0.9611,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "雅典AEK": {
       "attBias": 1.1168,
@@ -3195,10 +3195,10 @@
       "lastUpdate": "2026-12-14"
     },
     "SC Cambuur": {
-      "attBias": 1.0695,
-      "defBias": 0.9794,
-      "n": 1,
-      "lastUpdate": "2026-12-14"
+      "attBias": 0.85,
+      "defBias": 0.8516,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "那不勒斯": {
       "attBias": 1.18,
@@ -3255,10 +3255,10 @@
       "lastUpdate": "2026-12-14"
     },
     "索肖": {
-      "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 5,
-      "lastUpdate": "2026-12-15"
+      "attBias": 1.18,
+      "defBias": 0.9756,
+      "n": 6,
+      "lastUpdate": "2026-12-21"
     },
     "蒙彼利埃": {
       "attBias": 0.85,
@@ -3275,8 +3275,8 @@
     "蒙扎": {
       "attBias": 1.18,
       "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-15"
+      "n": 8,
+      "lastUpdate": "2026-12-21"
     },
     "赫尔城": {
       "attBias": 0.9326,
@@ -3309,10 +3309,10 @@
       "lastUpdate": "2026-12-15"
     },
     "Gaziantep FK": {
-      "attBias": 1.0176,
-      "defBias": 1.0095,
-      "n": 1,
-      "lastUpdate": "2026-12-15"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-21"
     },
     "Kifisia": {
       "attBias": 0.9235,
@@ -3627,16 +3627,64 @@
       "lastUpdate": "2026-12-20"
     },
     "波鸿": {
-      "attBias": 1.0804,
+      "attBias": 1.1105,
       "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-20"
+      "n": 4,
+      "lastUpdate": "2026-12-21"
     },
     "亨克": {
       "attBias": 1.18,
       "defBias": 0.9308,
       "n": 1,
       "lastUpdate": "2026-12-20"
+    },
+    "马拉加": {
+      "attBias": 1.18,
+      "defBias": 1.18,
+      "n": 4,
+      "lastUpdate": "2026-12-21"
+    },
+    "都灵": {
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 4,
+      "lastUpdate": "2026-12-21"
+    },
+    "根克勒比利吉": {
+      "attBias": 0.9826,
+      "defBias": 1.1326,
+      "n": 1,
+      "lastUpdate": "2026-12-21"
+    },
+    "凯泽斯劳滕": {
+      "attBias": 1.0031,
+      "defBias": 1.0667,
+      "n": 1,
+      "lastUpdate": "2026-12-21"
+    },
+    "阿尔巴塞特": {
+      "attBias": 0.9632,
+      "defBias": 1.18,
+      "n": 1,
+      "lastUpdate": "2026-12-21"
+    },
+    "FC Twente": {
+      "attBias": 1.1326,
+      "defBias": 0.9676,
+      "n": 1,
+      "lastUpdate": "2026-12-21"
+    },
+    "Nottingham Forest": {
+      "attBias": 0.9833,
+      "defBias": 1.0724,
+      "n": 1,
+      "lastUpdate": "2026-12-21"
+    },
+    "Rangers": {
+      "attBias": 1.1439,
+      "defBias": 0.9662,
+      "n": 1,
+      "lastUpdate": "2026-12-21"
     }
   },
   "scoredKeys": [
@@ -3840,7 +3888,12 @@
     "pl:2026-12-18|BD123",
     "pl:2026-12-18|BD132",
     "pl:2026-12-18|BD141",
+    "pl:2026-12-18|BD144",
     "pl:2026-12-18|BD15",
+    "pl:2026-12-18|BD150",
+    "pl:2026-12-18|BD159",
+    "pl:2026-12-18|BD160",
+    "pl:2026-12-18|BD161",
     "pl:2026-12-18|BD22",
     "pl:2026-12-18|BD23",
     "pl:2026-12-18|BD24",
@@ -3874,7 +3927,13 @@
     "pl:2026-12-19|BD123",
     "pl:2026-12-19|BD132",
     "pl:2026-12-19|BD141",
+    "pl:2026-12-19|BD144",
     "pl:2026-12-19|BD15",
+    "pl:2026-12-19|BD150",
+    "pl:2026-12-19|BD159",
+    "pl:2026-12-19|BD160",
+    "pl:2026-12-19|BD161",
+    "pl:2026-12-19|BD164",
     "pl:2026-12-19|BD29",
     "pl:2026-12-19|BD33",
     "pl:2026-12-19|BD34",
@@ -3914,9 +3973,24 @@
     "pl:2026-12-19|周六016",
     "pl:2026-12-19|周六018",
     "pl:2026-12-19|周六019",
+    "pl:2026-12-20|BD132",
     "pl:2026-12-20|BD134",
     "pl:2026-12-20|BD141",
+    "pl:2026-12-20|BD144",
+    "pl:2026-12-20|BD145",
+    "pl:2026-12-20|BD150",
+    "pl:2026-12-20|BD157",
+    "pl:2026-12-20|BD159",
+    "pl:2026-12-20|BD160",
+    "pl:2026-12-20|BD161",
+    "pl:2026-12-20|BD164",
     "pl:2026-12-20|周日001",
+    "pl:2026-12-20|周日003",
+    "pl:2026-12-20|周日004",
+    "pl:2026-12-20|周日006",
+    "pl:2026-12-20|周日008",
+    "pl:2026-12-20|周日009",
+    "pl:2026-12-20|周日010",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4325,14 +4399,37 @@
     "pll:2026-12-20T04:00:00+08:00|巴塞罗那|Real Sociedad",
     "pll:2026-12-20T04:30:00+08:00|Arouca|卡萨皮亚",
     "pll:2026-12-20T04:30:00+08:00|Deportivo Madryn|Colón (Santa Fe)",
-    "pll:2026-12-20T16:00:00+08:00|Adelaide United FC|纽卡斯尔喷气机"
+    "pll:2026-12-20T16:00:00+08:00|Adelaide United FC|纽卡斯尔喷气机",
+    "pll:2026-12-20T18:30:00+08:00|根克勒比利吉|Çorum FK",
+    "pll:2026-12-20T19:15:00+08:00|奈梅亨|ADO Den Haag",
+    "pll:2026-12-20T19:30:00+08:00|Fiorentina|Bologna",
+    "pll:2026-12-20T19:30:00+08:00|Sporting Club Delhi|Churchill Brothers",
+    "pll:2026-12-20T20:00:00+08:00|阿伯丁|凯尔特人",
+    "pll:2026-12-20T20:30:00+08:00|1. FC Heidenheim 1846|TSV Eintracht Braunschweig",
+    "pll:2026-12-20T20:30:00+08:00|Hannover 96|凯泽斯劳滕",
+    "pll:2026-12-20T20:30:00+08:00|SV Darmstadt 98|SpVgg Greuther Fürth",
+    "pll:2026-12-20T20:30:00+08:00|标准列日|Anderlecht",
+    "pll:2026-12-20T21:00:00+08:00|Samsunspor|Gaziantep FK",
+    "pll:2026-12-20T21:00:00+08:00|巴列卡诺|Málaga",
+    "pll:2026-12-20T21:00:00+08:00|阿尔巴塞特|Mallorca",
+    "pll:2026-12-20T21:30:00+08:00|SC Cambuur|FC Groningen",
+    "pll:2026-12-20T21:30:00+08:00|费耶诺德|FC Twente",
+    "pll:2026-12-20T22:00:00+08:00|Nottingham Forest|埃弗顿",
+    "pll:2026-12-20T22:00:00+08:00|Odisha FC|Kerala Blasters FC",
+    "pll:2026-12-20T22:00:00+08:00|Torino|Cagliari",
+    "pll:2026-12-20T22:00:00+08:00|卡坦扎罗|Arezzo",
+    "pll:2026-12-20T22:00:00+08:00|威尼斯|蒙扎",
+    "pll:2026-12-20T22:00:00+08:00|布莱顿|伊普斯维奇",
+    "pll:2026-12-20T22:00:00+08:00|桑德兰|水晶宫",
+    "pll:2026-12-20T22:30:00+08:00|Rangers|哈茨",
+    "pll:2026-12-20T22:30:00+08:00|弗赖堡|斯图加特"
   ],
   "stats": {
-    "totalScored": 686,
-    "wdlHits": 324,
-    "wdlHitRate": 47.23,
-    "avgBrier": 0.6799,
-    "teamsLearned": 605
+    "totalScored": 735,
+    "wdlHits": 353,
+    "wdlHitRate": 48.03,
+    "avgBrier": 0.673,
+    "teamsLearned": 613
   },
   "publicModelsRef": [
     "Hicruben/world-cup-2026-prediction-model",
