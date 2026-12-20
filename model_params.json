@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-20 14:00",
+  "updatedAt": "2026-12-20 19:54",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -117,10 +117,10 @@
       "lastUpdate": "2026-12-12"
     },
     "阿德莱德联": {
-      "attBias": 0.85,
-      "defBias": 0.855,
-      "n": 3,
-      "lastUpdate": "2026-12-16"
+      "attBias": 0.9049,
+      "defBias": 0.85,
+      "n": 7,
+      "lastUpdate": "2026-12-20"
     },
     "麦克阿瑟FC": {
       "attBias": 0.9364,
@@ -777,10 +777,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Adelaide United FC": {
-      "attBias": 0.85,
-      "defBias": 0.9116,
-      "n": 2,
-      "lastUpdate": "2026-12-16"
+      "attBias": 0.8881,
+      "defBias": 0.9036,
+      "n": 3,
+      "lastUpdate": "2026-12-20"
     },
     "Macarthur FC": {
       "attBias": 0.9364,
@@ -1479,10 +1479,10 @@
       "lastUpdate": "2026-12-19"
     },
     "纽卡斯尔喷气机": {
-      "attBias": 1.0328,
-      "defBias": 1.1263,
-      "n": 2,
-      "lastUpdate": "2026-12-13"
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 7,
+      "lastUpdate": "2026-12-20"
     },
     "帕德博恩": {
       "attBias": 0.85,
@@ -3839,6 +3839,7 @@
     "pl:2026-12-18|BD122",
     "pl:2026-12-18|BD123",
     "pl:2026-12-18|BD132",
+    "pl:2026-12-18|BD141",
     "pl:2026-12-18|BD15",
     "pl:2026-12-18|BD22",
     "pl:2026-12-18|BD23",
@@ -3872,6 +3873,7 @@
     "pl:2026-12-19|BD122",
     "pl:2026-12-19|BD123",
     "pl:2026-12-19|BD132",
+    "pl:2026-12-19|BD141",
     "pl:2026-12-19|BD15",
     "pl:2026-12-19|BD29",
     "pl:2026-12-19|BD33",
@@ -3913,6 +3915,8 @@
     "pl:2026-12-19|周六018",
     "pl:2026-12-19|周六019",
     "pl:2026-12-20|BD134",
+    "pl:2026-12-20|BD141",
+    "pl:2026-12-20|周日001",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4320,13 +4324,14 @@
     "pll:2026-12-20T04:00:00+08:00|FC Utrecht|海伦芬",
     "pll:2026-12-20T04:00:00+08:00|巴塞罗那|Real Sociedad",
     "pll:2026-12-20T04:30:00+08:00|Arouca|卡萨皮亚",
-    "pll:2026-12-20T04:30:00+08:00|Deportivo Madryn|Colón (Santa Fe)"
+    "pll:2026-12-20T04:30:00+08:00|Deportivo Madryn|Colón (Santa Fe)",
+    "pll:2026-12-20T16:00:00+08:00|Adelaide United FC|纽卡斯尔喷气机"
   ],
   "stats": {
-    "totalScored": 681,
+    "totalScored": 686,
     "wdlHits": 324,
-    "wdlHitRate": 47.58,
-    "avgBrier": 0.6785,
+    "wdlHitRate": 47.23,
+    "avgBrier": 0.6799,
     "teamsLearned": 605
   },
   "publicModelsRef": [
