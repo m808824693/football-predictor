@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-21 15:07",
+  "updatedAt": "2026-12-22 01:46",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -123,10 +123,10 @@
       "lastUpdate": "2026-12-20"
     },
     "麦克阿瑟FC": {
-      "attBias": 0.9364,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.9357,
+      "defBias": 1.18,
+      "n": 7,
+      "lastUpdate": "2026-12-22"
     },
     "珀斯光荣": {
       "attBias": 0.85,
@@ -532,9 +532,9 @@
     },
     "Al Riyadh": {
       "attBias": 0.85,
-      "defBias": 0.862,
-      "n": 2,
-      "lastUpdate": "2026-12-18"
+      "defBias": 0.8589,
+      "n": 3,
+      "lastUpdate": "2026-12-22"
     },
     "Chennaiyin FC": {
       "attBias": 0.9776,
@@ -1185,10 +1185,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Central Coast Mariners FC": {
-      "attBias": 0.9,
-      "defBias": 0.9787,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 1.18,
+      "defBias": 0.936,
+      "n": 2,
+      "lastUpdate": "2026-12-22"
     },
     "Brisbane Roar FC": {
       "attBias": 0.85,
@@ -1461,10 +1461,10 @@
       "lastUpdate": "2026-12-20"
     },
     "中央海岸水手": {
-      "attBias": 0.9,
-      "defBias": 0.9787,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 1.18,
+      "defBias": 1.0225,
+      "n": 6,
+      "lastUpdate": "2026-12-22"
     },
     "布里斯班狮吼": {
       "attBias": 0.8936,
@@ -1768,9 +1768,9 @@
     },
     "Inter Kashi": {
       "attBias": 0.85,
-      "defBias": 1.0958,
-      "n": 2,
-      "lastUpdate": "2026-12-17"
+      "defBias": 1.0256,
+      "n": 3,
+      "lastUpdate": "2026-12-22"
     },
     "NorthEast United FC": {
       "attBias": 1.1564,
@@ -2625,10 +2625,10 @@
       "lastUpdate": "2026-12-19"
     },
     "Mumbai City FC": {
-      "attBias": 1.18,
-      "defBias": 0.9084,
-      "n": 2,
-      "lastUpdate": "2026-12-18"
+      "attBias": 1.1044,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-22"
     },
     "East Bengal FC": {
       "attBias": 1.18,
@@ -3393,10 +3393,10 @@
       "lastUpdate": "2026-12-17"
     },
     "利雅得新月": {
-      "attBias": 0.9407,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-18"
+      "attBias": 0.9373,
+      "defBias": 0.85,
+      "n": 2,
+      "lastUpdate": "2026-12-22"
     },
     "米亚尔比": {
       "attBias": 0.85,
@@ -3980,6 +3980,7 @@
     "pl:2026-12-18|BD183",
     "pl:2026-12-18|BD195",
     "pl:2026-12-18|BD196",
+    "pl:2026-12-18|BD198",
     "pl:2026-12-18|BD22",
     "pl:2026-12-18|BD23",
     "pl:2026-12-18|BD24",
@@ -4034,6 +4035,7 @@
     "pl:2026-12-19|BD183",
     "pl:2026-12-19|BD195",
     "pl:2026-12-19|BD196",
+    "pl:2026-12-19|BD198",
     "pl:2026-12-19|BD29",
     "pl:2026-12-19|BD33",
     "pl:2026-12-19|BD34",
@@ -4100,6 +4102,7 @@
     "pl:2026-12-20|BD183",
     "pl:2026-12-20|BD195",
     "pl:2026-12-20|BD196",
+    "pl:2026-12-20|BD198",
     "pl:2026-12-20|周日001",
     "pl:2026-12-20|周日003",
     "pl:2026-12-20|周日004",
@@ -4117,6 +4120,8 @@
     "pl:2026-12-21|BD186",
     "pl:2026-12-21|BD187",
     "pl:2026-12-21|BD195",
+    "pl:2026-12-21|BD198",
+    "pl:2026-12-21|周一001",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4577,13 +4582,16 @@
     "pll:2026-12-21T03:45:00+08:00|Atalanta|那不勒斯",
     "pll:2026-12-21T04:00:00+08:00|卡斯特伦|Granada",
     "pll:2026-12-21T04:00:00+08:00|拉科鲁尼亚|皇家马德里",
-    "pll:2026-12-21T04:30:00+08:00|圣克拉拉|Vitória de Guimaraes"
+    "pll:2026-12-21T04:30:00+08:00|圣克拉拉|Vitória de Guimaraes",
+    "pll:2026-12-21T16:00:00+08:00|麦克阿瑟FC|Central Coast Mariners FC",
+    "pll:2026-12-21T22:00:00+08:00|Mumbai City FC|Inter Kashi",
+    "pll:2026-12-21T22:45:00+08:00|Al Riyadh|利雅得新月"
   ],
   "stats": {
-    "totalScored": 818,
-    "wdlHits": 392,
-    "wdlHitRate": 47.92,
-    "avgBrier": 0.6667,
+    "totalScored": 800,
+    "wdlHits": 387,
+    "wdlHitRate": 48.38,
+    "avgBrier": 0.6627,
     "teamsLearned": 625
   },
   "publicModelsRef": [
