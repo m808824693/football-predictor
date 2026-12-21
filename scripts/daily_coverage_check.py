@@ -68,6 +68,9 @@ def load_site_pairs() -> set[tuple[str, str]]:
     return pairs
 
 
+DIAG: list[str] = []
+
+
 def scrape_leisu_and_ds(target_dates: list[str]) -> tuple[list[dict], list[dict]]:
     from playwright.sync_api import sync_playwright
 
@@ -102,12 +105,15 @@ def scrape_leisu_and_ds(target_dates: list[str]) -> tuple[list[dict], list[dict]
                     });
                     return out;
                 }""")
+                if not rows:
+                    DIAG.append(f"{url} → 0 行，页面标题：{page.title()[:60]!r}")
                 for r in rows:
                     r["default_status"] = default_status
                     r["date"] = date_str
                     leisu_items.append(r)
             except Exception as e:
                 print(f"[warn] Leisu {url} failed: {e}", file=sys.stderr)
+                DIAG.append(f"{url} 访问失败：{type(e).__name__}")
 
         # 当天实时 + 完场
         extract_leisu("https://live.leisu.com/", "live", today_cst)
@@ -140,11 +146,14 @@ def scrape_leisu_and_ds(target_dates: list[str]) -> tuple[list[dict], list[dict]
                     });
                     return out;
                 }""")
+                if not rows:
+                    DIAG.append(f"{url} → 0 行，页面标题：{page.title()[:60]!r}")
                 for r in rows:
                     r["date"] = d_str
                     ds_items.append(r)
             except Exception as e:
                 print(f"[warn] DS Football {url} failed: {e}", file=sys.stderr)
+                DIAG.append(f"{url} 访问失败：{type(e).__name__}")
 
         browser.close()
     return leisu_items, ds_items
@@ -241,6 +250,8 @@ def main() -> int:
     )
     if not total_ext:
         report += "\n**⚠️ 数据源异常：雷速与 DS 均未抓到任何场次，本次覆盖率无效。**\n"
+    if DIAG:
+        report += "\n## 抓取诊断\n" + "".join(f"- {d}\n" for d in DIAG)
     (ROOT / "coverage_report.md").write_text(report, encoding="utf-8")
     print(report)
     if total_ext == 0 or (final_covered / total_ext) < MIN_COVERAGE:

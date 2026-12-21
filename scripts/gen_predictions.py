@@ -469,6 +469,18 @@ def post_calibrate(probs, pc):
     return [x / s for x in q]
 
 
+def market_blend(probs, spf, w=0.8):
+    """影子记录：赔率隐含概率占 w 与模型加权，仅用于对比评估，不改变页面显示。"""
+    try:
+        inv = [1.0 / float(x) for x in spf]
+        if len(inv) != 3:
+            return None
+    except (TypeError, ValueError, ZeroDivisionError):
+        return None
+    s = sum(inv)
+    return [r1((w * inv[i] / s + (1 - w) * probs[i]) * 100) for i in range(3)]
+
+
 def load_model_params():
     p = os.path.join(REPO, "model_params.json")
     try:
@@ -837,6 +849,7 @@ def main():
             "probs": [r1(x * 100) for x in post_calibrate([res["hw"], res["dr"], res["aw"]], mp.get("postCal"))],
             "rawProbs": [r1(res["hw"] * 100), r1(res["dr"] * 100), r1(res["aw"] * 100)],
             "rqPick": rq_pick,
+            "blendProbs": market_blend(post_calibrate([res["hw"], res["dr"], res["aw"]], mp.get("postCal")), m.get("spf")),
             "topScores": [s for s, _ in res["top"][:3]],
             "ou25": r1(res["o25"] * 100), "btts": r1(res["btts"] * 100),
             "lamH": r2(lh), "lamA": r2(la), "modelVer": app_ver,

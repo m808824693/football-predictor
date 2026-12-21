@@ -85,6 +85,14 @@ function predict(lh, la, rq) {
   const conf = (agree && gap >= 0.16) ? { cls: "hi", txt: "高置信" } : (agree && gap >= 0.08) ? { cls: "md", txt: "中置信" } : { cls: "lo", txt: "胶着/谨慎" };
   const sumWda = (hw + dr + aw) || 1;
   hw /= sumWda; dr /= sumWda; aw /= sumWda;
+  /* 胜平负事后校准（与 scripts/gen_predictions.py post_calibrate 同口径；让球/比分/大小球不变） */
+  const pc = MODEL_PARAMS && MODEL_PARAMS.postCal;
+  if (pc) {
+    const q = [hw, dr, aw].map(v => Math.pow(Math.max(v, 1e-6), pc.t));
+    q[1] *= Math.exp(pc.d); q[2] *= Math.exp(pc.a);
+    const qs = q[0] + q[1] + q[2];
+    hw = q[0] / qs; dr = q[1] / qs; aw = q[2] / qs;
+  }
   return { hw, dr, aw, o25, btts, top: scores.slice(0, 5), models, conf, mat, rq: hasRq ? { v: rqv, hw: rhw, dr: rdr, aw: raw } : null };
 }
 /* 贝叶斯对数池融合（Logarithmic Opinion Pool）：结合统计模型与去水市场隐含概率 */
@@ -104,7 +112,7 @@ function modelBreakdownHtml(r, hn, an) {
   return `<details class="jcall"><summary>🔬 3 大子模型分项对比（Dixon-Coles / 双变量泊松 / 负二项）</summary>
     <table class="edgetbl"><tr><th style="text-align:left">子模型</th><th>${esc(hn)}胜</th><th>平局</th><th>${esc(an)}胜</th></tr>` +
     ms.map(([nm, o]) => `<tr><td style="text-align:left">${nm}</td><td>${(o.hw*100).toFixed(1)}%</td><td>${(o.dr*100).toFixed(1)}%</td><td>${(o.aw*100).toFixed(1)}%</td></tr>`).join("") +
-    `</table><p class="note" style="margin-top:6px">概率校准：温度 s=${CAL_S}（2021–24 拟合 / 2025–26 样本外 Brier 0.618→0.610）——上方总概率与比分分布已对融合矩阵做温度缩放，极端概率向中段收缩；子模型分项为未校准原值。</p></details>`;
+    `</table><p class="note" style="margin-top:6px">概率校准：比分矩阵做温度缩放（s=${CAL_S}），胜平负总概率再按历史赛果做事后校准；子模型分项为未校准原值。2026-12 实测记录（校准前）Brier 约 0.66–0.67，仅供参考。</p></details>`;
 }
 /* 赔率去水（Power Method）：从竞彩 SP 还原真实市场隐含概率 */
 function devigOdds(odds) {
