@@ -4,7 +4,9 @@
 # 实时数据：竞彩赔率每8分钟更新，绝不能被边缘缓存住
 /matches.json
   Cache-Control: no-store
-
+/live_now.json
+  Cache-Control: no-store
+  
 /version.json
   Cache-Control: no-store
 
@@ -40,7 +42,9 @@
 
 /sw.js
   Cache-Control: no-cache
-
+/css/*
+  Cache-Control: no-cache
+  
 /js/*
   Cache-Control: no-cache
 
