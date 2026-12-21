@@ -83,8 +83,15 @@ async function loadNews() {
       });
     });
     merged.sort((a, b) => (new Date(b.lastModified || b.published || 0)) - (new Date(a.lastModified || a.published || 0)));
-    if (merged.length) { NEWS_ALL = merged; NEWS_READY = true; NEWS_LOADED_AT = Date.now(); cacheSet("espn_news", merged); }
-    renderNews();
+    if (merged.length) {
+      NEWS_ALL = merged; NEWS_READY = true; NEWS_LOADED_AT = Date.now(); cacheSet("espn_news", merged);
+      renderNews();
+    } else if (!NEWS_READY) {
+      NEWS_READY = true;
+      if (box) box.innerHTML = `<div class="empty">暂时无法连接 ESPN 资讯源，请检查网络后重试。<br><button class="btn ghost" style="margin-top:8px" onclick="NEWS_READY=false;NEWS_LOADED_AT=0;loadNews()">重新加载</button></div>`;
+    } else {
+      renderNews();
+    }
   } catch (e) {
     if (box && !NEWS_READY) box.innerHTML = `<div class="empty">资讯加载失败：${esc(e && e.message || e)}</div>`;
   }
