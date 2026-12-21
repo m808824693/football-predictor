@@ -11,7 +11,7 @@
  * ============================================================ */
 'use strict';
 
-var FP_ALERT_LEAGUES = ['ENG.1', 'ESP.1', 'ITA.1', 'GER.1', 'FRA.1', 'UEFA.CHAMPIONS'];
+var FP_ALERT_LEAGUES = ['ENG.1', 'ESP.1', 'ITA.1', 'GER.1', 'FRA.1', 'UEFA.CHAMPIONS', 'UEFA.EUROPA', 'CHN.1', 'JPN.1'];
 var FP_ALERT_CFG_KEY = 'fp3_alert_cfg';
 var FP_ALERT_SEEN_KEY = 'fp3_alert_seen';
 var FP_ALERT_FAV_KEY = 'fp3_favs';
@@ -154,13 +154,18 @@ async function fpAlertTick() {
   } catch (e) {} finally { FPAlert.busy = false; }
 }
 
+function _fpAlertOnVis() { if (!document.hidden && FPAlert.cfg.enabled) fpAlertTick(); }
 function fpAlertStart() {
   if (FPAlert.timer) clearInterval(FPAlert.timer);
+  document.removeEventListener('visibilitychange', _fpAlertOnVis);
   fpAlertTick();
   FPAlert.timer = setInterval(fpAlertTick, 45000);
-  document.addEventListener('visibilitychange', function () { if (!document.hidden) fpAlertTick(); });
+  document.addEventListener('visibilitychange', _fpAlertOnVis);
 }
-function fpAlertStop() { if (FPAlert.timer) { clearInterval(FPAlert.timer); FPAlert.timer = null; } }
+function fpAlertStop() {
+  if (FPAlert.timer) { clearInterval(FPAlert.timer); FPAlert.timer = null; }
+  document.removeEventListener('visibilitychange', _fpAlertOnVis);
+}
 
 /* ---------------- 面板 UI ---------------- */
 function fpPushApiBase() {
@@ -197,7 +202,7 @@ function fpRenderPanel() {
     const base = fpPushApiBase();
     if (FPAlert.cfg.bgPush) { bgBox.style.display = ''; bgBox.innerHTML = '<div class="pa-status ok"><span class="dot"></span><span>后台推送已订阅，关闭页面也可接收（取决于浏览器推送服务）。</span></div>'; }
     else if (base) { bgBox.style.display = ''; bgBox.innerHTML = '<button class="pa-btn" onclick="fpBgSubscribe()">🔔 开通后台推送（Web Push）</button><div class="pa-note" style="margin-top:8px">将向 ' + xgEsc(base) + ' 订阅，密钥由中继保管。</div>'; }
-    else { bgBox.style.display = ''; bgBox.innerHTML = '<div class="pa-note">🌙 <b>后台推送（关闭浏览器也能收）</b>需要一个免费的 Cloudflare 中继（仓库已自带 functions/api/push）。完成一次性部署并配置 VAPID 后，这里会自动出现开通按钮。当前可先用上方“前台提醒”。<br><br>注：标准 Web Push 在部分国产浏览器/无代理环境可能不可用，Safari 与带代理的 Chrome/Edge 支持较好；国内离线触达后续可加 Telegram / 邮件 / 微信通道。</div>'; }
+    else { bgBox.style.display = ''; bgBox.innerHTML = '<div class="pa-note">🌙 <b>后台推送（关闭浏览器也能收）</b>需要自行部署 Cloudflare 推送中继并配置 <code>window.FP_PUSH_API</code> 与 VAPID 公钥，配置完成后这里会自动出现开通按钮。当前可先用上方“前台提醒”。<br><br>注：标准 Web Push 在部分国产浏览器/无代理环境可能不可用，Safari 与带代理的 Chrome/Edge 支持较好；国内离线触达后续可加 Telegram / 邮件 / 微信通道。</div>'; }
   }
 }
 
@@ -277,18 +282,16 @@ async function fpBgSubscribe() {
 (function fpAlertInit() {
   try {
     fpAlertLoad();
-    document.addEventListener('DOMContentLoaded', function () {
-      const m = document.getElementById('paMask');
-      if (m) m.addEventListener('click', function (e) { if (e.target === m) closePushPanel(); });
-      fpRenderPanel();
-      if (FPAlert.cfg.enabled) fpAlertStart();
-    });
-    // 若脚本在 DOMContentLoaded 之后才执行（defer 通常在其之前），兜底直接渲染
-    if (document.readyState !== 'loading') {
-      const m = document.getElementById('paMask');
+    var done = false;
+    function boot() {
+      if (done) return;
+      done = true;
+      var m = document.getElementById('paMask');
       if (m) m.addEventListener('click', function (e) { if (e.target === m) closePushPanel(); });
       fpRenderPanel();
       if (FPAlert.cfg.enabled) fpAlertStart();
     }
+    if (document.readyState !== 'loading') boot();
+    else document.addEventListener('DOMContentLoaded', boot);
   } catch (e) {}
 })();

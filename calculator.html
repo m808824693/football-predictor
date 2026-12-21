@@ -237,6 +237,7 @@
     const PASSMAP = { 2:[[2]], 3:[[3],[2],[3,2]], 4:[[4],[2],[4,3,2]], 5:[[5],[2],[5,4,3],[5,4,3,2]], 6:[[6]] };
     /* v159：Cloudflare Pages 镜像域名下竞彩数据走 GitHub Pages 主站（镜像只随代码构建，数据快照会旧） */
     const DATA_BASE = /\.pages\.dev$/i.test(location.hostname) ? 'https://shum1002.github.io/football-predictor/' : '';
+    async function fetchMirror(path, opts) { if (!DATA_BASE) return fetch(path, opts); try { const c = typeof AbortController !== 'undefined' ? new AbortController() : null; const tm = c ? setTimeout(() => c.abort(), 3000) : null; const r = await fetch(DATA_BASE + path, Object.assign({}, opts || {}, c ? { signal: c.signal } : {})); if (tm) clearTimeout(tm); if (r && r.ok) return r; } catch (e) {} return fetch(path, opts); }
     const LG_CANON_CALC = { "欧罗巴": "欧联", "欧罗巴联赛": "欧联", "欧联杯": "欧联" }; /* v97：F35 计算器联赛名与预测徽标统一（matches.json 写“欧罗巴”，预测徽标经 lgCnCanon 显示“欧联”） */
     function combCount(n, k) { let r = 1; for (let i = 0; i < k; i++) r = r * (n - i) / (i + 1); return Math.round(r); }
     function passLabel(n, sizes) {
@@ -326,8 +327,8 @@
     }
     let _lastPollAt = 0;
     Promise.all([
-      fetch(DATA_BASE + 'jc_odds_30m.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' }).then(r => r && r.ok ? r.json() : null).catch(() => null),
-      fetch(DATA_BASE + 'jc_odds_init.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' }).then(r => r && r.ok ? r.json() : null).catch(() => null)
+      fetchMirror('jc_odds_30m.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' }).then(r => r && r.ok ? r.json() : null).catch(() => null),
+      fetchMirror('jc_odds_init.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' }).then(r => r && r.ok ? r.json() : null).catch(() => null)
     ]).then(([o30, oinit]) => {
       let chg = false;
       if (o30 && o30.matches) { window._JC_O30M = o30; chg = true; }
@@ -340,9 +341,9 @@
       _lastPollAt = now;
       try {
         const [res, o30, oinit] = await Promise.all([
-          fetch(DATA_BASE + 'matches.json?t=' + now, { cache: 'no-store' }),
-          fetch(DATA_BASE + 'jc_odds_30m.json?t=' + Math.floor(now / 60000), { cache: 'no-store' }).then(r => r && r.ok ? r.json() : null).catch(() => null),
-          fetch(DATA_BASE + 'jc_odds_init.json?t=' + Math.floor(now / 60000), { cache: 'no-store' }).then(r => r && r.ok ? r.json() : null).catch(() => null)
+          fetchMirror('matches.json?t=' + now, { cache: 'no-store' }),
+          fetchMirror('jc_odds_30m.json?t=' + Math.floor(now / 60000), { cache: 'no-store' }).then(r => r && r.ok ? r.json() : null).catch(() => null),
+          fetchMirror('jc_odds_init.json?t=' + Math.floor(now / 60000), { cache: 'no-store' }).then(r => r && r.ok ? r.json() : null).catch(() => null)
         ]);
         let needRender = false;
         if (o30 && o30.matches && (!window._JC_O30M || window._JC_O30M.updatedAt !== o30.updatedAt)) { window._JC_O30M = o30; needRender = true; }
@@ -391,7 +392,7 @@
     }
     async function initData() {
       try {
-        const res = await fetch(DATA_BASE + 'matches.json?t=' + Date.now(), { cache: 'no-store' });
+        const res = await fetchMirror('matches.json?t=' + Date.now(), { cache: 'no-store' });
         if (res.ok) {
           const data = await res.json();
           if (data.matches && data.matches.length) applyData(data);

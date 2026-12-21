@@ -67,6 +67,9 @@ const I18N = {
   "tabLbJingcai": "Odds",
   "tabLbPredict": "Predict",
   "tabLbNews": "News",
+  "newsPill": "Global Football News · Live Feed",
+  "newsHead": "Football News. <span>Transfers, reports &amp; insights.</span>",
+  "newsDesc": "Aggregated global football news from ESPN (keyless), covering top 5 leagues &amp; Champions League.",
   "ttlLive": "🔴 Live Now <span class=\"note\" id=\"liveCount\"></span>",
   "ttlToday": "📅 Today's Hot Matches",
   "btnApiSettings": "⚙️ API Settings (Key / BSD Token)",
@@ -156,15 +159,15 @@ function ensureScript(src) {
   return p;
 }
 function ensureDataModule() {
-  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261212-159";
+  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261221-202";
   return ensureScript("./js/data_leagues.js?v=" + v);
 }
 function ensurePredictModule() {
-  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261212-159";
+  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261221-202";
   return ensureScript("./js/predict_engine.js?v=" + v);
 }
 function ensureNewsModule() {
-  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261212-159";
+  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261221-202";
   return ensureScript("./js/views_news.js?v=" + v);
 }
 const CDN_BASE = "https://cdn.jsdelivr.net/gh/shum1002/football-predictor@main/";
@@ -173,6 +176,14 @@ const CDN_BASE = "https://cdn.jsdelivr.net/gh/shum1002/football-predictor@main/"
    （主站返回 Access-Control-Allow-Origin: *，跨源 fetch 可行），主站域名行为不变。 */
 const DATA_BASE = /\.pages\.dev$/i.test(location.hostname) ? "https://shum1002.github.io/football-predictor/" : "";
 function dynUrl(u) { return DATA_BASE + u; }
+async function fetchDyn(u, opts, ms) {
+  if (!DATA_BASE) return fetchT(u, opts, ms || 10000);
+  try {
+    const r = await fetchT(DATA_BASE + u, opts, ms || 3000);
+    if (r && r.ok) return r;
+  } catch (e) {}
+  return fetchT(u, opts, ms || 8000);
+}
 const STATIC_MEM_CACHE = new Map();
 async function fetchStatic(path, fallbackUrl) {
   if (STATIC_MEM_CACHE.has(path)) {
@@ -1410,7 +1421,7 @@ async function loadJcTags(){
   if (_JC_TAGS_P) return _JC_TAGS_P;
   _JC_TAGS_P = (async () => {
     try{
-      const r = await fetch(dynUrl("matches.json?t=" + Date.now()));
+      const r = await fetchDyn("matches.json?t=" + Date.now(), { cache: "no-store" });
       if(!r.ok) return;
       const j = await r.json();
       const put = (map, m) => {
@@ -1915,7 +1926,7 @@ async function fetchEspnBoardInner(force) {
   if (!force && ESPN_CACHE.items.length && Date.now() - ESPN_CACHE.t < 120 * 1000) return ESPN_CACHE.items;
   /* v156：优先读取服务端 5 分钟聚合的 live_now.json（0 跨域、秒开），仅当缺失或陈旧（>15 分钟）时才回退客户端直拉 ESPN_CORE */
   try {
-    const lr = await fetchT(dynUrl("live_now.json?t=" + Math.floor(Date.now() / 30000)), {}, 2500);
+    const lr = await fetchDyn("live_now.json?t=" + Math.floor(Date.now() / 30000), { cache: "no-store" }, 2500);
     if (lr && lr.ok) {
       const lj = await lr.json();
       const updRaw = (lj && (lj.updatedIso || lj.updatedAt)) || "";
@@ -2875,7 +2886,7 @@ let LIVE_PRED_LOG = null, LIVE_PRED_LOG_P = null;
 function loadLivePredLog() {
   if (LIVE_PRED_LOG) return Promise.resolve(LIVE_PRED_LOG);
   if (!LIVE_PRED_LOG_P) LIVE_PRED_LOG_P = (async () => {
-    try { const r = await fetch(dynUrl("predictions_live_log.json?t=" + Date.now()), { cache: "no-store" }); if (r.ok) { const j = await r.json(); LIVE_PRED_LOG = (j && j.entries) || []; return LIVE_PRED_LOG; } } catch (e) {}
+    try { const r = await fetchDyn("predictions_live_log.json?t=" + Date.now(), { cache: "no-store" }); if (r.ok) { const j = await r.json(); LIVE_PRED_LOG = (j && j.entries) || []; return LIVE_PRED_LOG; } } catch (e) {}
     try { const r2 = await fetchStatic("predictions_live_log.json"); if (r2 && r2.ok) { const j2 = await r2.json(); LIVE_PRED_LOG = (j2 && j2.entries) || []; } } catch (e) {}
     if (!LIVE_PRED_LOG) LIVE_PRED_LOG = [];
     return LIVE_PRED_LOG;
