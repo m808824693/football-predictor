@@ -50,7 +50,7 @@ const blocks = [];
       blocks.push(m[2]);
     }
   }
-  for (const lazyRel of ['js/data_leagues.js', 'js/predict_engine.js']) {
+  for (const lazyRel of ['js/data_leagues.js', 'js/predict_engine.js', 'js/views_news.js']) {
     if (!loaded.has(lazyRel)) {
       try { blocks.push(fs.readFileSync(path.join(REPO, lazyRel), 'utf8')); } catch (e) {}
     }

@@ -3,7 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>足球预测 · 数据中心</title>
+  <title>足球预测 · 数据中心 — 实时比分 · 竞彩赔率 · 泊松预测</title>
+  <meta name="description" content="免费足球数据与预测站：全球实时比分、赛程赛果、积分榜、竞彩赔率与串关计算器，Dixon-Coles 与双变量泊松模型融合预测。仅作数据分析，不提供下单。" />
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+  <link rel="alternate icon" href="./icons/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="足球预测 · 数据中心 — 实时比分 · 竞彩赔率 · 泊松预测" />
+  <meta property="og:description" content="全球实时比分、赛程赛果、积分榜、竞彩赔率与串关计算器，多模型融合预测。" />
+  <meta property="og:image" content="https://shum1002.github.io/football-predictor/icons/apple-touch-icon.png" />
+  <meta property="og:url" content="https://shum1002.github.io/football-predictor/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="足球预测 · 数据中心" />
+  <meta name="twitter:description" content="实时比分 · 竞彩赔率 · 泊松预测 · 串关计算器" />
+  <meta name="twitter:image" content="https://shum1002.github.io/football-predictor/icons/apple-touch-icon.png" />
   <link rel="manifest" href="manifest.webmanifest" />
   <meta name="theme-color" content="#0b1220" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -11,7 +23,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="足球预测" />
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./css/app.css?v=20261213-198" />
+  <link rel="stylesheet" href="./css/app.css?v=20261221-199" />
   <script>(function(){try{document.documentElement.dataset.theme=localStorage.getItem("fp3_theme")||"dark";}catch(e){document.documentElement.dataset.theme="dark";}})();</script>
 </head>
 <body>
@@ -144,6 +156,10 @@
         <button class="hero-link" id="jcHeroPred" onclick="showView('predict')">查看模型推演 ›</button>
       </div>
     </div>
+    <div class="compliance" role="note">
+      <span class="c-ico">🛡️</span>
+      <span>本页赔率与数据仅供分析与学习参考，<b>不构成投注建议、不提供下单</b>。竞彩赔率以官方最新 SP 为准，请<b>理性购彩、量力而行</b>，未满 18 周岁禁止购彩。</span>
+    </div>
     <div id="jcBody"><div class="spin">加载竞彩数据…</div></div>
   </main>
 </section>
@@ -191,6 +207,27 @@
   </main>
 </section>
 
+<!-- ⑤ 资讯 -->
+<section id="view-news" style="display:none">
+  <main>
+    <div class="hero h-news">
+      <div class="hero-pill"><span class="hero-dot" style="background:#f59e0b;box-shadow:0 0 10px #f59e0b"></span><span id="newsPill">全球足球资讯 · 实时聚合</span></div>
+      <h2 id="newsHead">足球资讯。<span>转会、战报、数据都在这里。</span></h2>
+      <p id="newsDesc">聚合 ESPN 全球足球新闻（免密钥），覆盖五大联赛与欧冠，点击进入原文阅读。</p>
+    </div>
+    <div class="ls-fbar" id="newsFilter">
+      <button class="chip on" data-nlg="all" onclick="setNewsFilter('all',this)">全部</button>
+      <button class="chip" data-nlg="英超" onclick="setNewsFilter('英超',this)">英超</button>
+      <button class="chip" data-nlg="西甲" onclick="setNewsFilter('西甲',this)">西甲</button>
+      <button class="chip" data-nlg="意甲" onclick="setNewsFilter('意甲',this)">意甲</button>
+      <button class="chip" data-nlg="德甲" onclick="setNewsFilter('德甲',this)">德甲</button>
+      <button class="chip" data-nlg="法甲" onclick="setNewsFilter('法甲',this)">法甲</button>
+      <button class="chip" data-nlg="欧冠" onclick="setNewsFilter('欧冠',this)">欧冠</button>
+    </div>
+    <div id="newsList"><div class="spin">加载足球资讯…</div></div>
+  </main>
+</section>
+
 <!-- 比赛详情 -->
 <section id="view-detail" style="display:none">
   <main>
@@ -230,12 +267,19 @@
         <path d="M18.5 4.5v3M17 6h3"/>
       </svg></span><span class="lb" id="tabLbPredict">预测</span>
     </button>
+    <button id="tab-news" onclick="showView('news')">
+      <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">
+        <path class="dt" d="M4 5h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/>
+        <rect x="4.5" y="5.5" width="11" height="12" rx="2"/>
+        <path d="M8 9.5h6M8 12.5h4M20 8v10a2 2 0 0 1-2 2"/>
+      </svg></span><span class="lb" id="tabLbNews">资讯</span>
+    </button>
   </div>
 </nav>
 
-  <script defer src="./js/zh_translator.js?v=20261213-198"></script>
-  <script defer src="./js/cn_dict.js?v=20261213-198"></script>
-  <script defer src="./js/app_core.js?v=20261213-198"></script>
-  <script defer src="./js/views_detail.js?v=20261213-198"></script>
+  <script defer src="./js/zh_translator.js?v=20261221-199"></script>
+  <script defer src="./js/cn_dict.js?v=20261221-199"></script>
+  <script defer src="./js/app_core.js?v=20261221-199"></script>
+  <script defer src="./js/views_detail.js?v=20261221-199"></script>
 </body>
 </html>

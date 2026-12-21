@@ -3,7 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>竞彩足球 · 串关计算器</title>
+  <title>竞彩足球 · 串关计算器 — 只计算，不下单</title>
+  <meta name="description" content="竞彩足球串关计算器：混合过关、猜比分、总进球、半全场，胜平负与让球胜平负赔率测算。仅作数据分析，不提供下单。" />
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+  <link rel="alternate icon" href="./icons/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="竞彩足球 · 串关计算器" />
+  <meta property="og:description" content="混合过关、猜比分、总进球、半全场串关测算，仅作数据分析。" />
   <link rel="manifest" href="manifest.webmanifest" />
   <meta name="theme-color" content="#0f172a" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -45,6 +51,8 @@
     .tabs-inner div.on { color: var(--red); font-weight: 700; border-bottom-color: var(--red); }
     .datebar { text-align: center; background: var(--datebg); color: var(--txt); font-size: 13px; padding: 9px 12px; border-bottom: 1px solid var(--dateline); line-height: 1.5; }
     .datebar b { color: var(--red); }
+    .comp-note { margin: 10px 0 2px; font-size: 12px; line-height: 1.6; color: var(--mut); background: rgba(245,158,11,.08); border: 1px solid rgba(245,158,11,.28); border-radius: 10px; padding: 9px 12px; }
+    .comp-note b { color: var(--txt); font-weight: 700; }
     .wrap { max-width: 860px; margin: 0 auto; padding: 0 10px; }
     .match { background: var(--panel); margin-top: 9px; border: 1px solid var(--line); border-radius: 12px; padding: 11px 10px; }
     .match-head { display: flex; align-items: center; gap: 6px; font-size: 14.5px; margin-bottom: 9px; flex-wrap: wrap; line-height: 1.4; }
@@ -161,6 +169,7 @@
   </div>
   <div class="datebar" id="datebar"></div>
   <div class="wrap">
+  <div class="comp-note">🛡️ 本计算器仅供数据分析与学习，<b>不构成投注建议、不提供下单</b>；赔率以官方最新 SP 为准，请<b>理性购彩、量力而行</b>，未满 18 周岁禁止购彩。</div>
   <div id="matchList"></div>
 
   <div class="toolbar">

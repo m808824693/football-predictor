@@ -6,7 +6,7 @@ let jcLoaded = false, predictLoaded = false;
    改为距上次加载超 4 分钟再进板块即重拉，跨模块场次收敛一致。 */
 let jcLoadedAt = 0, predictLoadedAt = 0;
 let curView = "live";
-const TAB_ORDER = ["live", "data", "jingcai", "predict"];
+const TAB_ORDER = ["live", "data", "jingcai", "predict", "news"];
 let _skipHash = false;
 function syncHash(v) {
   if (_skipHash || typeof location === "undefined") return;
@@ -36,7 +36,7 @@ showView = function (v) {
   curView = v;
   if (TAB_ORDER.includes(v)) NAVS.length = 0; /* 切主标签时清空联赛/球队/详情的逐层返回栈，避免返回落到旧联赛页 */
   const tab = v === "detail" ? (TAB_OF[detailReturn] || "live") : TAB_OF[v];
-  ["live","data","jingcai","predict"].forEach(x => { const t = $("tab-" + x); if (t) t.classList.toggle("on", x === tab); });
+  ["live","data","jingcai","predict","news"].forEach(x => { const t = $("tab-" + x); if (t) t.classList.toggle("on", x === tab); });
   window.scrollTo(0, 0);
   if (v === "data" || v === "league" || v === "team") {
     loadCrests();
@@ -48,6 +48,9 @@ showView = function (v) {
       if (v === "jingcai" && typeof loadJingcai === "function" && (!jcLoaded || Date.now() - jcLoadedAt > 4 * 60 * 1000)) { jcLoaded = true; jcLoadedAt = Date.now(); loadJingcai(); }
       if (v === "predict" && typeof loadPredictHub === "function" && (!predictLoaded || Date.now() - predictLoadedAt > 4 * 60 * 1000)) { predictLoaded = true; predictLoadedAt = Date.now(); if (typeof jcAll !== "undefined") jcAll = null; loadPredictHub(); }
     }).catch(() => {});
+  }
+  if (v === "news") {
+    ensureNewsModule().then(() => { if (typeof loadNews === "function") loadNews(); }).catch(() => {});
   }
 };
 if (typeof openLeague !== "function") {
@@ -222,7 +225,7 @@ async function loadStatsTab() {
 
 /* ---------- 初始化 ---------- */
 /* v84：APP_VER 提前到初始化调用之前——此前在初始化调用之后声明，任一初始化调用抛错都会让 APP_VER 停留在 TDZ，导致预测/竞猜/数据整块不可用（F17–F19） */
-const APP_VER = "20261213-198";
+const APP_VER = "20261221-199";
 $("langBtn").textContent = lang === "zh" ? "🌐 EN" : "🌐 中文";
 applyThemeMeta();
 if (typeof initLiveLayout === "function") initLiveLayout();

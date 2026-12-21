@@ -66,6 +66,7 @@ const I18N = {
   "tabLbData": "Data",
   "tabLbJingcai": "Odds",
   "tabLbPredict": "Predict",
+  "tabLbNews": "News",
   "ttlLive": "🔴 Live Now <span class=\"note\" id=\"liveCount\"></span>",
   "ttlToday": "📅 Today's Hot Matches",
   "btnApiSettings": "⚙️ API Settings (Key / BSD Token)",
@@ -161,6 +162,10 @@ function ensureDataModule() {
 function ensurePredictModule() {
   const v = typeof APP_VER !== "undefined" ? APP_VER : "20261212-159";
   return ensureScript("./js/predict_engine.js?v=" + v);
+}
+function ensureNewsModule() {
+  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261212-159";
+  return ensureScript("./js/views_news.js?v=" + v);
 }
 const CDN_BASE = "https://cdn.jsdelivr.net/gh/shum1002/football-predictor@main/";
 /* v159：Cloudflare Pages 镜像（*.pages.dev）只在代码变更时构建，数据 json 更新不触发部署，
@@ -1506,18 +1511,18 @@ function hhmm(iso) { const d = new Date(iso); if (isNaN(d.getTime())) return "";
 function mmdd(iso) { const d = new Date(iso); if (isNaN(d.getTime())) return ""; const p = d.toLocaleDateString("en-CA", { timeZone: "Asia/Shanghai" }).split("-"); return Number(p[1]) + "/" + Number(p[2]); }
 
 /* ---------- 视图切换 ---------- */
-const VIEWS = ["live","data","league","team","jingcai","predict","detail"];
-const TAB_OF = { live:"live", data:"data", league:"data", team:"data", jingcai:"jingcai", predict:"predict", detail:"live" };
+const VIEWS = ["live","data","league","team","jingcai","predict","news","detail"];
+const TAB_OF = { live:"live", data:"data", league:"data", team:"data", jingcai:"jingcai", predict:"predict", news:"news", detail:"live" };
 /* v95：F39/N4 详情页（BSD/ESPN/精简版）内容挂在 view-league 下，须走 showView("league") 才能显示；
    但 TAB_OF.league="data" 会错亮「数据」。详情页应亮来源视图的标签：进详情前记下来源视图，showView 后再纠正一次高亮。 */
 function detailTabFromView(v) { return TAB_OF[v] || "live"; }
-function setTabHighlight(tab) { ["live","data","jingcai","predict"].forEach(x => { const t = $("tab-" + x); if (t) t.classList.toggle("on", x === tab); }); }
+function setTabHighlight(tab) { ["live","data","jingcai","predict","news"].forEach(x => { const t = $("tab-" + x); if (t) t.classList.toggle("on", x === tab); }); }
 let detailReturn = "live";
 function showView(v) {
   VIEWS.forEach(x => { const el = $("view-" + x); if (el) el.style.display = x === v ? "" : "none"; });
-  if (["live","data","jingcai","predict"].includes(v)) { try { localStorage.setItem("fp3_view", v); } catch (e) {} }
+  if (["live","data","jingcai","predict","news"].includes(v)) { try { localStorage.setItem("fp3_view", v); } catch (e) {} }
   const tab = v === "detail" ? TAB_OF[detailReturn] || "live" : TAB_OF[v];
-  ["live","data","jingcai","predict"].forEach(x => { const t = $("tab-" + x); if (t) t.classList.toggle("on", x === tab); });
+  ["live","data","jingcai","predict","news"].forEach(x => { const t = $("tab-" + x); if (t) t.classList.toggle("on", x === tab); });
   window.scrollTo(0, 0);
 }
 function backFromDetail() { showView(detailReturn || "live"); }
@@ -3106,6 +3111,28 @@ async function openEspnMatch(slug, eventId, lgCn) {
         const txt = (tyCn && pl) ? `${esc(pl)}${tm ? `（${esc(tcn(tm))}）` : ""}${tyCn}` : (e.text || (e.type && e.type.text) || "");
         return `<div class="tlrow"><span class="min">${esc(min)}</span><span class="evic">${evIcon(ty)}</span><span class="evtxt">${txt}</span></div>`;
       }).join("") + `</div>`;
+    }
+    /* v199：文字直播逐条播报（ESPN commentary，含角球/射门/犯规等关键事件之外的完整进程） */
+    const cm = j.commentary || [];
+    if (Array.isArray(cm) && cm.length) {
+      let lastPer = null;
+      const rows = cm.map(c => {
+        const per = (c.period && c.period.number) || 0;
+        const min = (c.clock && c.clock.displayValue) || "";
+        const txt = c.text || "";
+        const perHdr = per && per !== lastPer ? `<div class="mth-hd">${per === 1 ? "上半场" : per === 2 ? "下半场" : "第" + per + "节"}</div>` : "";
+        lastPer = per;
+        let icon = "•";
+        if (/goal|penalty|score|net/i.test(txt)) icon = "⚽";
+        else if (/red card/i.test(txt)) icon = "🟥";
+        else if (/yellow card|booked/i.test(txt)) icon = "🟨";
+        else if (/corner/i.test(txt)) icon = "🚩";
+        else if (/shot|attempt|header|volley/i.test(txt)) icon = "🎯";
+        else if (/substitut|replac/i.test(txt)) icon = "🔄";
+        else if (/kickoff|begins|half-time|full-time|end of/i.test(txt)) icon = "⏱️";
+        return `${perHdr}<div class="tlrow"><span class="min">${esc(min)}</span><span class="evic">${icon}</span><span class="evtxt">${esc(txt)}</span></div>`;
+      }).join("");
+      html += `<div class="card"><h3>📻 文字直播 · 逐条播报 <span class="note" style="font-weight:400">（ESPN 英文源 · 共 ${cm.length} 条）</span></h3><div style="max-height:440px;overflow:auto">${rows}</div></div>`;
     }
     const bs = j.boxscore && j.boxscore.teams;
     /* v44：技术统计卡常驻——无 boxscore（如未开赛）时也显示空态，而不是整个区消失 */
