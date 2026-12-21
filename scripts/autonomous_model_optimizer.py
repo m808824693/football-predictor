@@ -105,6 +105,11 @@ def load_scored_records() -> list[dict]:
                 if len(parts) != 2:
                     continue
                 hg, ag = int(parts[0]), int(parts[1])
+                try:  # 开赛后才生成的记录不参与评估与学习
+                    if e.get("ts", 0) / 1000 > datetime.fromisoformat(e["kickoffISO"]).timestamp():
+                        continue
+                except (KeyError, TypeError, ValueError):
+                    pass
                 probs = [e.get("pH"), e.get("pD"), e.get("pA")]
                 if any(x is None for x in probs):
                     continue

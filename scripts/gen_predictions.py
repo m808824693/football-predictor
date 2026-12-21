@@ -459,6 +459,16 @@ def nb_vec(n, l, r):
     return out
 
 
+def post_calibrate(probs, pc):
+    """胜平负事后校准：按 t 压缩置信度，再修正平局/客胜偏置；未配置时原样返回。"""
+    if not pc:
+        return list(probs)
+    q = [max(p, 1e-6) ** pc["t"] for p in probs]
+    q = [q[0], q[1] * math.exp(pc["d"]), q[2] * math.exp(pc["a"])]
+    s = sum(q)
+    return [x / s for x in q]
+
+
 def load_model_params():
     p = os.path.join(REPO, "model_params.json")
     try:
@@ -824,7 +834,8 @@ def main():
         entry = {
             "salesDate": sales_date, "code": m["code"], "type": m_type, "league": m.get("league"),
             "home": m["home"], "away": m["away"], "kickoff": m.get("kickoff"),
-            "probs": [r1(res["hw"] * 100), r1(res["dr"] * 100), r1(res["aw"] * 100)],
+            "probs": [r1(x * 100) for x in post_calibrate([res["hw"], res["dr"], res["aw"]], mp.get("postCal"))],
+            "rawProbs": [r1(res["hw"] * 100), r1(res["dr"] * 100), r1(res["aw"] * 100)],
             "rqPick": rq_pick,
             "topScores": [s for s, _ in res["top"][:3]],
             "ou25": r1(res["o25"] * 100), "btts": r1(res["btts"] * 100),

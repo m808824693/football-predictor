@@ -220,9 +220,9 @@ def main() -> int:
     }
     (ROOT / "leisu_ds_cache.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
-    primary_pct = (primary_hit / total_ext * 100.0) if total_ext else 100.0
+    primary_pct = (primary_hit / total_ext * 100.0) if total_ext else 0.0
     final_covered = primary_hit + len(supplemented)
-    final_pct = (final_covered / total_ext * 100.0) if total_ext else 100.0
+    final_pct = (final_covered / total_ext * 100.0) if total_ext else 0.0
     day_lines = "\n".join(
         f"  - `{d}`: {by_day[d]['covered']} / {by_day[d]['total']} 场" for d in target_dates
     )
@@ -239,6 +239,8 @@ def main() -> int:
         f"- 最终三日总覆盖率：**{final_covered} / {total_ext}（{final_pct:.1f}%）**\n"
         f"- 分日覆盖明细：\n{day_lines}\n"
     )
+    if not total_ext:
+        report += "\n**⚠️ 数据源异常：雷速与 DS 均未抓到任何场次，本次覆盖率无效。**\n"
     (ROOT / "coverage_report.md").write_text(report, encoding="utf-8")
     print(report)
     if total_ext == 0 or (final_covered / total_ext) < MIN_COVERAGE:

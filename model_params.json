@@ -4593,5 +4593,10 @@
     "qnicondavid/world-cup-predictor",
     "Genofldn/football-prediction",
     "ohugonnot/golazo"
-  ]
+  ],
+  "postCal": {
+    "t": 0.4,
+    "d": -0.184,
+    "a": -0.106
+  }
 }

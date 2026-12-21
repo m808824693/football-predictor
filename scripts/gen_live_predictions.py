@@ -209,7 +209,7 @@ def main():
                     continue
                 ko_ms = int(ko_dt.timestamp() * 1000)
                 hrs = (ko_ms - now_ms) / 3600000
-                if hrs < -GEN_BACK_H or hrs > GEN_FWD_H:
+                if hrs <= 0 or hrs > GEN_FWD_H:  # 开赛后不再生成赛前预测
                     continue
                 h_en = hc["team"].get("displayName") or ""
                 a_en = ac["team"].get("displayName") or ""
@@ -229,7 +229,8 @@ def main():
                     summary["genSkipped"].append({"match": f"{h_en} vs {a_en}", "reason": f"异常：{ex}"})
                     continue
                 res = G.predict(lh, la, None, cal_s=cal_s, w_dc=w_dc, w_bp=w_bp, w_nb=w_nb)
-                probs = [res["hw"], res["dr"], res["aw"]]
+                raw_probs = [res["hw"], res["dr"], res["aw"]]
+                probs = G.post_calibrate(raw_probs, mp.get("postCal"))
                 pick = ["H", "D", "A"][probs.index(max(probs))]
                 frq = fair_rq(lh, la)
                 frq_r = G.predict(lh, la, frq, cal_s=cal_s, w_dc=w_dc, w_bp=w_bp, w_nb=w_nb)["rq"]
@@ -243,6 +244,7 @@ def main():
                     "espnHomeId": hid, "espnAwayId": aid, "espnEventId": ev_id,
                     "pH": G.r1(probs[0] * 100), "pD": G.r1(probs[1] * 100), "pA": G.r1(probs[2] * 100),
                     "pick": pick, "tier": tier_of(*probs),
+                    "rawProbs": [G.r1(x * 100) for x in raw_probs],
                     "rq": frq, "rqModel": True,
                     "rqPH": G.r1(frq_probs[0] * 100), "rqPD": G.r1(frq_probs[1] * 100), "rqPA": G.r1(frq_probs[2] * 100),
                     "rqPick": ["H", "D", "A"][frq_probs.index(max(frq_probs))],
