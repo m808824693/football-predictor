@@ -99,8 +99,16 @@ export async function onRequestGet(context) {
       const stateKey = "state:" + ev.id;
       const prev = await kvGetJson(kv, stateKey, null);
       const alerts = buildAlerts(ev, prev);
-      // 更新基线状态
-      await kvPutJson(kv, stateKey, { st: ev.state, hs: ev.homeScore, as: ev.awayScore, t: Date.now() });
+      // 更新基线状态。注意：字段名必须与 buildAlerts 读取的 state/homeScore/awayScore 一致；
+      // dry 试运行不落库，避免污染基线或造成重复告警。
+      if (!dry) {
+        await kvPutJson(kv, stateKey, {
+          state: ev.state,
+          homeScore: ev.homeScore,
+          awayScore: ev.awayScore,
+          t: Date.now()
+        });
+      }
 
       for (const a of alerts) {
         alertsCount++;
