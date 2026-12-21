@@ -2,16 +2,17 @@
    - HTML 外壳与拆分后的 CSS/JS、crests.json、zh_dict.json 走 stale-while-revalidate：缓存秒开、后台静默更新
    - matches.json / version.json 网络优先保新鲜
    - 其余同源静态资源网络优先、失败回退缓存 */
-const CACHE = 'football-predictor-v199';
+const CACHE = 'football-predictor-v200';
 const CORE = [
   './',
   './index.html',
-  './css/app.css?v=20261221-199',
-  './js/zh_translator.js?v=20261221-199',
-  './js/cn_dict.js?v=20261221-199',
-  './js/app_core.js?v=20261221-199',
-  './js/views_detail.js?v=20261221-199',
-  './js/views_news.js?v=20261221-199',
+  './css/app.css?v=20261221-200',
+  './js/zh_translator.js?v=20261221-200',
+  './js/cn_dict.js?v=20261221-200',
+  './js/app_core.js?v=20261221-200',
+  './js/views_detail.js?v=20261221-200',
+  './js/views_news.js?v=20261221-200',
+  './js/views_xg.js?v=20261221-200',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -68,4 +69,33 @@ self.addEventListener('fetch', event => {
       })
       .catch(() => caches.match(event.request, { ignoreSearch: true }))
   );
+});
+
+/* ---------- v200 后台 Web Push（由 Cloudflare 中继 functions/api/push 下发） ---------- */
+self.addEventListener('push', event => {
+  let data = {};
+  try { data = event.data ? event.data.json() : {}; }
+  catch (e) { try { data = { title: '足球预测', body: event.data ? event.data.text() : '' }; } catch (e2) { data = {}; } }
+  const title = data.title || '⚽ 足球预测提醒';
+  const opts = {
+    body: data.body || '',
+    tag: data.tag || 'fp-push',
+    icon: './icons/icon-192.png',
+    badge: './icons/icon-192.png',
+    data: { url: data.url || './#/live' },
+    requireInteraction: false
+  };
+  event.waitUntil(self.registration.showNotification(title, opts));
+});
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  const target = (event.notification.data && event.notification.data.url) || './#/live';
+  event.waitUntil((async () => {
+    const all = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const c of all) { if ('focus' in c) { try { await c.navigate(target); return c.focus(); } catch (e) {} } }
+    if (self.clients.openWindow) return self.clients.openWindow(target);
+  })());
+});
+self.addEventListener('pushsubscriptionchange', event => {
+  event.waitUntil((async () => { try { await self.registration.pushManager.subscribe({ userVisibleOnly: true }); } catch (e) {} })());
 });

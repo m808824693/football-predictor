@@ -3097,6 +3097,9 @@ async function openEspnMatch(slug, eventId, lgCn) {
       </div>`;
     /* v94：F33 首屏先出「计算中」占位、实算返回后再渲染真实数据卡；实算无数据才回落样本估算卡（v66 先出估算再跳变导致首屏双概率） */
     html += `<div id="dtPred-espn-${eventId}" class="card">🔮 预测 — 计算中…</div><div id="dtHist-espn-${eventId}"></div>`;
+    /* v200：ESPN 官方真实 xG 对比卡（无数据时函数返回空串）；射门图/热力图插槽先隐藏，异步取到坐标数据再显示，无源自移除 */
+    try { html += espnXgCardHtml(j, h, a); } catch (eXg) {}
+    try { html += shotMapCardHtml(eventId); } catch (eSm0) {}
     const evs = j.keyEvents || [];
     if (evs.length) {
       /* v43：ESPN 事件原文为英文，改按结构化字段拼中文（球员名保留原文，球队名走 tcn） */
@@ -3185,6 +3188,8 @@ async function openEspnMatch(slug, eventId, lgCn) {
       if (srows) html += `<div class="card"><h3>历史交锋</h3>${srows}</div>`;
     }
     box.innerHTML = html;
+    /* v200：射门图/热力图异步加载（Cloudflare 代理或 Actions 静态 JSON），无数据自动移除卡片 */
+    try { const _smP = initShotMapSlot(eventId, slug, { homeName: hName, awayName: aName, date: comp && comp.date ? String(comp.date).slice(0, 10) : "" }); if (_smP && _smP.catch) _smP.catch(() => {}); } catch (eSm) {}
     detailAutoPred(`dtPred-espn-${eventId}`, hName, aName, lgCn, comp && comp.date ? new Date(comp.date).getTime() : 0);
   } catch (e) {
     const hit = (ESPN_CACHE.items || []).find(it => it.ev && String(it.ev.id) === String(eventId));
