@@ -50,7 +50,7 @@ const blocks = [];
       blocks.push(m[2]);
     }
   }
-  for (const lazyRel of ['js/data_leagues.js', 'js/predict_engine.js']) {
+  for (const lazyRel of ['js/data_leagues.js', 'js/predict_engine.js', 'js/views_news.js']) {
     if (!loaded.has(lazyRel)) {
       try { blocks.push(fs.readFileSync(path.join(REPO, lazyRel), 'utf8')); } catch (e) {}
     }
@@ -127,6 +127,7 @@ const WHITELIST = new Set((
   'setTimeout setInterval clearTimeout clearInterval requestAnimationFrame cancelAnimationFrame requestIdleCallback cancelIdleCallback ' +
   'fetch Response Request Headers alert confirm prompt Number String Boolean Array Object JSON Math Date Promise Map Set WeakMap WeakSet ' +
   'RegExp Error TypeError RangeError SyntaxError Symbol BigInt Intl URL URLSearchParams FormData Blob File FileReader ArrayBuffer DataView ' +
+  'Uint8Array Uint8ClampedArray Uint16Array Uint32Array Int8Array Int16Array Int32Array Float32Array Float64Array BigInt64Array BigUint64Array ' +
   'Event CustomEvent KeyboardEvent MouseEvent TouchEvent AbortController DOMParser Image Audio Notification Worker SharedWorker ' +
   'queueMicrotask structuredClone atob btoa getComputedStyle matchMedia scrollTo scrollBy open close print postMessage ' +
   'addEventListener removeEventListener dispatchEvent undefined NaN Infinity globalThis ' +
