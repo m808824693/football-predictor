@@ -23,7 +23,7 @@ const CAL_S = 0.66;
 let MODEL_PARAMS = { calS: CAL_S, weights: { dc: 0.45, bp: 0.30, nb: 0.25 }, teamBias: {} };
 async function loadModelParams() {
   try {
-    const r = await fetch(dynUrl("model_params.json?t=" + Math.floor(Date.now() / 300000)));
+    const r = await fetchDyn("model_params.json?t=" + Math.floor(Date.now() / 300000));
     if (r && r.ok) {
       const j = await r.json();
       if (j && typeof j.calS === "number") MODEL_PARAMS = j;
@@ -367,7 +367,7 @@ const ELO_ALIAS = {
 async function loadEloCache() {
   if (ELO_CACHE !== undefined) return ELO_CACHE;
   try {
-    const res = await fetch(dynUrl("elo_cache.json?t=" + Math.floor(Date.now() / 300000)));
+    const res = await fetchDyn("elo_cache.json?t=" + Math.floor(Date.now() / 300000));
     if (!res.ok) { ELO_CACHE = null; return null; }
     const j = await res.json();
     if (j && j.ratings) {
@@ -652,7 +652,7 @@ async function runCustomPredict() {
    仅周三 10 场的 jcData.matches，索引 10+ 为 undefined 静默返回，周四 8 场点不开。 */
 let jcData = null, jcAll = null;
 async function loadJC() {
-  const res = await fetch(dynUrl("matches.json?t=" + Date.now()), { cache: "no-store" });
+  const res = await fetchDyn("matches.json?t=" + Date.now(), { cache: "no-store" });
   if (!res.ok) throw new Error("竞彩数据读取失败");
   jcData = await res.json();
   try { buildJcLgOv(jcData); } catch (e) {} /* v94：F28 竞彩联赛覆盖图谱（当日+未来日+赛果） */
@@ -748,8 +748,8 @@ async function loadJingcai() {
   try {
     const [d, o30, oinit] = await Promise.all([
       loadJC(),
-      fetch(dynUrl("jc_odds_30m.json?t=" + Math.floor(Date.now() / 60000))).then(r => r && r.ok ? r.json() : null).catch(() => null),
-      fetch(dynUrl("jc_odds_init.json?t=" + Math.floor(Date.now() / 60000))).then(r => r && r.ok ? r.json() : null).catch(() => null)
+      fetchDyn("jc_odds_30m.json?t=" + Math.floor(Date.now() / 60000)).then(r => r && r.ok ? r.json() : null).catch(() => null),
+      fetchDyn("jc_odds_init.json?t=" + Math.floor(Date.now() / 60000)).then(r => r && r.ok ? r.json() : null).catch(() => null)
     ]);
     if (o30 && o30.matches) JC_ODDS_30M = o30;
     if (oinit && oinit.byCode) JC_ODDS_INIT = oinit;
@@ -2126,12 +2126,12 @@ function pruneArchive() {
 async function reviewRefresh() {
   /* v62：复盘日志改走同源直取；v181：同步加载 model_params.json 与 live_now/leisu_ds 赛果补全竞足+北单评分 */
   await loadModelParams().catch(() => {});
-  try { const r = await fetch(dynUrl("predictions_log.json?t=" + Date.now()), { cache: "no-store" }); if (r.ok) { const j = await r.json(); mergeLogEntries(j.entries || []); } } catch (e) {}
+  try { const r = await fetchDyn("predictions_log.json?t=" + Date.now(), { cache: "no-store" }); if (r.ok) { const j = await r.json(); mergeLogEntries(j.entries || []); } } catch (e) {}
   try {
     const extraRes = [];
     for (const fn of ["live_now.json", "leisu_ds_cache.json"]) {
       try {
-        const rr = await fetch(dynUrl(fn + "?t=" + Math.floor(Date.now() / 60000)));
+        const rr = await fetchDyn(fn + "?t=" + Math.floor(Date.now() / 60000));
         if (rr && rr.ok) {
           const jj = await rr.json();
           (jj.matches || []).forEach(cm => {
@@ -2142,7 +2142,7 @@ async function reviewRefresh() {
         }
       } catch (e2) {}
     }
-    const r = await fetch(dynUrl("matches.json?t=" + Date.now()), { cache: "no-store" });
+    const r = await fetchDyn("matches.json?t=" + Date.now(), { cache: "no-store" });
     if (r.ok) {
       const j = await r.json();
       scorePending((j.results || []).concat((j.beidan || []).filter(b => b && b.score)));
