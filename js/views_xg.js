@@ -135,17 +135,19 @@ function espnXgCardHtml(j, h, a) {
 /* 适配层：按优先级取标准化射门数据；全部失败返回 null（调用方不渲染卡片） */
 async function shotLoadData(eventId, slug, ctx) {
   const candidates = [];
-  // ① Cloudflare Pages Functions / Workers 代理（部署后在 window.FP_API_BASE 配置地址，或同源 /api）
-  const apiBase = (typeof window !== 'undefined' && window.FP_API_BASE) ? window.FP_API_BASE.replace(/\/$/, '') : '';
-  if (apiBase || location.protocol === 'https:' && /\.pages\.dev$/.test(location.hostname)) {
-    const base = apiBase || '';
-    candidates.push(base + '/api/football/shots?event=' + encodeURIComponent(eventId) + '&slug=' + encodeURIComponent(slug || '') +
+  // ① 仅当显式配置了射门代理 window.FP_API_BASE 时才请求，避免默认产生 404
+  const apiBase = (typeof window !== 'undefined' && window.FP_API_BASE) ? String(window.FP_API_BASE).replace(/\/$/, '') : '';
+  if (apiBase) {
+    candidates.push(apiBase + '/api/football/shots?event=' + encodeURIComponent(eventId) + '&slug=' + encodeURIComponent(slug || '') +
       '&home=' + encodeURIComponent((ctx && ctx.homeName) || '') + '&away=' + encodeURIComponent((ctx && ctx.awayName) || '') +
       '&date=' + encodeURIComponent((ctx && ctx.date) || ''));
   }
-  // ② GitHub Actions 预取并提交的静态 JSON（data/shots/{event}.json）
-  const dataBase = (typeof dynUrl === 'function') ? dynUrl('') : '';
-  candidates.push(dataBase + 'data/shots/' + encodeURIComponent(eventId) + '.json');
+  // ② 仅当显式启用静态射门库（window.FP_ENABLE_SHOTS_STATIC）时才请求 data/shots/{event}.json
+  if (typeof window !== 'undefined' && window.FP_ENABLE_SHOTS_STATIC) {
+    const dataBase = (typeof dynUrl === 'function') ? dynUrl('') : '';
+    candidates.push(dataBase + 'data/shots/' + encodeURIComponent(eventId) + '.json');
+  }
+  if (!candidates.length) return null;
 
   for (const u of candidates) {
     try {
