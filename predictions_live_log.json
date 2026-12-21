@@ -18892,7 +18892,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797633765461,
-   "scored": false
+   "scored": true,
+   "actualScore": "1:0",
+   "actualResult": "H",
+   "hit": true,
+   "rqHit": true,
+   "brier": 0.0344,
+   "scoredAt": 1797814957289
   },
   {
    "kickoffISO": "2026-12-21T03:45:00+08:00",
@@ -18929,7 +18935,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797633765461,
-   "scored": false
+   "scored": true,
+   "actualScore": "2:2",
+   "actualResult": "D",
+   "hit": false,
+   "rqHit": true,
+   "brier": 1.0215,
+   "scoredAt": 1797814957289
   },
   {
    "kickoffISO": "2026-12-21T04:00:00+08:00",
@@ -18966,7 +18978,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797633765461,
-   "scored": false
+   "scored": true,
+   "actualScore": "0:3",
+   "actualResult": "A",
+   "hit": true,
+   "rqHit": false,
+   "brier": 0.0449,
+   "scoredAt": 1797814957289
   },
   {
    "kickoffISO": "2026-12-21T04:00:00+08:00",
@@ -19003,7 +19021,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797633765461,
-   "scored": false
+   "scored": true,
+   "actualScore": "1:0",
+   "actualResult": "H",
+   "hit": true,
+   "rqHit": true,
+   "brier": 0.5179,
+   "scoredAt": 1797814957289
   },
   {
    "kickoffISO": "2026-12-21T04:30:00+08:00",
@@ -19040,7 +19064,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797633765461,
-   "scored": false
+   "scored": true,
+   "actualScore": "1:1",
+   "actualResult": "D",
+   "hit": false,
+   "rqHit": true,
+   "brier": 0.8006,
+   "scoredAt": 1797814957289
   },
   {
    "kickoffISO": "2026-12-21T16:00:00+08:00",
@@ -19598,6 +19628,6 @@
    "scored": false
   }
  ],
- "generatedAt": "2026-12-21 05:22",
+ "generatedAt": "2026-12-21 09:02",
  "modelVer": "20261213-198"
 }
