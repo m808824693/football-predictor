@@ -225,7 +225,7 @@ async function loadStatsTab() {
 
 /* ---------- 初始化 ---------- */
 /* v84：APP_VER 提前到初始化调用之前——此前在初始化调用之后声明，任一初始化调用抛错都会让 APP_VER 停留在 TDZ，导致预测/竞猜/数据整块不可用（F17–F19） */
-const APP_VER = "20261221-201";
+const APP_VER = "20261221-202";
 $("langBtn").textContent = lang === "zh" ? "🌐 EN" : "🌐 中文";
 applyThemeMeta();
 if (typeof initLiveLayout === "function") initLiveLayout();
@@ -240,11 +240,13 @@ try { const vt = $("appVerTag"); if (vt) vt.textContent = "版本 " + APP_VER; c
      （如 53'）画上首屏，而详情页实时取数已是 90+1'，列表与详情打架；今日赛程快照仍 6 小时（赛程稳定） */
   fill("liveList", "fp3_livehtml", 90*1000); fill("todayList", "fp3_todayhtml");
   setTimeout(() => {
-    const chk = (id, fn, label) => { const el = $(id); if (el && el.querySelector(".spin")) el.innerHTML = `<div class="empty">${label}加载超时，正在自动重试。<br><button class="btn ghost" onclick="${fn}()">立即重试</button></div>`; };
-    chk("liveList", "loadLive", "实时比赛"); chk("todayList", "loadToday", "今日赛事");
-    if ($("liveList") && $("liveList").querySelector(".spin")) loadLive();
+    const chk = (id, fn, label) => { const el = $(id); if (el && el.querySelector(".spin")) { el.innerHTML = `<div class="empty">${label}加载超时，正在自动重试。<br><button class="btn ghost" onclick="${fn}()">立即重试</button></div>`; return true; } return false; };
+    const retryLive = chk("liveList", "loadLive", "实时比赛");
+    const retryToday = chk("todayList", "loadToday", "今日赛事");
+    if (retryLive) loadLive();
+    if (retryToday) loadToday();
   }, 15000);
-  fetch(dynUrl("version.json?t=" + Date.now()), { cache: "no-store" }).then(r => r.json()).then(j => {
+  fetchDyn("version.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()).then(j => {
     if (j && j.v && j.v !== APP_VER && !sessionStorage.getItem("fp3_vchk")) { sessionStorage.setItem("fp3_vchk", "1"); try { sessionStorage.setItem("fp3_splash_done", "1"); } catch (e) {} location.reload(); }
   }).catch(() => {});
 })();
@@ -267,7 +269,7 @@ loadLive(); loadToday(); startLiveTimer();
   if (v === "detail" && did) openMatch(Number(did), dfrom);
   else if (v === "league" && lid) ensureDataModule().then(() => openLeague(Number(lid)));
   else if (v === "team" && tid) ensureDataModule().then(() => openTeam(Number(tid)));
-  else if (["data","jingcai","predict"].includes(v)) {
+  else if (["data","jingcai","predict","news"].includes(v)) {
     showView(v);
     if (v === "predict") {
       try {
