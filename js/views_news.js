@@ -1,4 +1,7 @@
 "use strict";
+/* 资讯模块自包含 DOM 与 HTML 转义助手，避免懒加载时序影响 app_core 顶层 const */
+const $el = id => document.getElementById(id);
+const escHtml = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 /* ---------- 资讯模块：ESPN 免费新闻流（免密钥） ---------- */
 const NEWS_LEAGUES = [
   { code: "ENG.1", cn: "英超" },
@@ -12,7 +15,6 @@ let NEWS_ALL = [];
 let NEWS_READY = false;
 let NEWS_LOADED_AT = 0;
 let NEWS_FILTER = "all";
-try { document.body.dataset.vnLoaded = "1"; } catch (e) {}
 
 function newsTime(iso) {
   const d = new Date(iso);
@@ -29,55 +31,44 @@ function newsCardHtml(a) {
   const url = (a.links && a.links.web && a.links.web.href) || ("https://www.espn.com/soccer/story/_/id/" + a.id);
   const t = newsTime(a.lastModified || a.published);
   const lg = a._lg || "";
-  const by = a.byline ? esc(a.byline) + " · " : "";
-  return `<a class="newscard" href="${esc(url)}" target="_blank" rel="noopener noreferrer">
-    ${img ? `<span class="news-img"><img src="${esc(img)}" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"></span>` : ""}
+  const by = a.byline ? escHtml(a.byline) + " · " : "";
+  return `<a class="newscard" href="${escHtml(url)}" target="_blank" rel="noopener noreferrer">
+    ${img ? `<span class="news-img"><img src="${escHtml(img)}" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"></span>` : ""}
     <span class="news-body">
-      <span class="news-top">${lg ? `<span class="news-lg">${esc(lg)}</span>` : ""}<span class="news-t">${esc(t)}</span></span>
-      <span class="news-h">${esc(a.headline || "")}</span>
-      ${a.description ? `<span class="news-d">${esc(a.description)}</span>` : ""}
+      <span class="news-top">${lg ? `<span class="news-lg">${escHtml(lg)}</span>` : ""}<span class="news-t">${escHtml(t)}</span></span>
+      <span class="news-h">${escHtml(a.headline || "")}</span>
+      ${a.description ? `<span class="news-d">${escHtml(a.description)}</span>` : ""}
       <span class="news-meta">${by}ESPN</span>
     </span>
   </a>`;
 }
 
 function renderNews() {
-  try { document.body.dataset.vnRenderNews = "1"; } catch (e) {}
-  try {
-    const box = document.getElementById("newsList");
-    if (!box) return;
-    const list = NEWS_FILTER === "all" ? NEWS_ALL : NEWS_ALL.filter(a => a._lg === NEWS_FILTER);
-    if (!list.length) {
-      box.innerHTML = `<div class="empty">${NEWS_READY ? "暂无相关资讯" : "加载足球资讯…"}</div>`;
-      return;
-    }
-    const html = list.map(newsCardHtml).join("");
-    box.innerHTML = `<div class="news-src">来源：ESPN 全球足球新闻 · 免密钥 · 约 10 分钟缓存</div>` + html;
-    try { document.body.dataset.vnHtml = String(box.innerHTML.length); } catch (e2) {}
-  } catch (e) {
-    try { document.body.dataset.vnErr = e && e.message ? e.message : String(e); } catch (e2) {}
-    const b = document.getElementById("newsList");
-    if (b) b.innerHTML = '<div class="empty">资讯渲染异常：' + (e && e.message ? e.message : String(e)) + ' | ' + (e && e.stack ? String(e.stack).slice(0, 220) : "") + '</div>';
+  const box = $el("#newsList");
+  if (!box) return;
+  const list = NEWS_FILTER === "all" ? NEWS_ALL : NEWS_ALL.filter(a => a._lg === NEWS_FILTER);
+  if (!list.length) {
+    box.innerHTML = `<div class="empty">${NEWS_READY ? "暂无相关资讯" : "加载足球资讯…"}</div>`;
+    return;
   }
+  const html = list.map(newsCardHtml).join("");
+  box.innerHTML = `<div class="news-src">来源：ESPN 全球足球新闻 · 免密钥 · 约 10 分钟缓存</div>` + html;
 }
 
 function setNewsFilter(f, btn) {
   NEWS_FILTER = f;
   if (btn) {
-    const wrap = $("#newsFilter");
+    const wrap = $el("#newsFilter");
     if (wrap) wrap.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c === btn));
   }
   renderNews();
 }
 
 async function loadNews() {
-  try { document.body.dataset.vnStart = "1"; } catch (e) {}
-  const box = document.getElementById("newsList");
-  try { document.body.dataset.vnBox = box ? "1" : "0"; } catch (e) {}
+  const box = $el("#newsList");
   if (NEWS_READY && Date.now() - NEWS_LOADED_AT < 10 * 60 * 1000) { renderNews(); return; }
   if (box) box.innerHTML = '<div class="spin">加载足球资讯…</div>';
   const cached = cacheGet("espn_news", 10 * 60 * 1000);
-  try { document.body.dataset.vnCached = cached && cached.length ? String(cached.length) : "0"; } catch (e) {}
   if (cached && cached.length) {
     NEWS_ALL = cached; NEWS_READY = true; NEWS_LOADED_AT = Date.now(); renderNews();
   }
@@ -95,7 +86,6 @@ async function loadNews() {
       });
     });
     merged.sort((a, b) => (new Date(b.lastModified || b.published || 0)) - (new Date(a.lastModified || a.published || 0)));
-    try { document.body.dataset.vnMerged = String(merged.length); } catch (e) {}
     if (merged.length) {
       NEWS_ALL = merged; NEWS_READY = true; NEWS_LOADED_AT = Date.now(); cacheSet("espn_news", merged);
       renderNews();
@@ -106,6 +96,6 @@ async function loadNews() {
       renderNews();
     }
   } catch (e) {
-    if (box && !NEWS_READY) box.innerHTML = `<div class="empty">资讯加载失败：${esc(e && e.message || e)}</div>`;
+    if (box && !NEWS_READY) box.innerHTML = `<div class="empty">资讯加载失败：${escHtml(e && e.message || e)}</div>`;
   }
 }
