@@ -44,15 +44,20 @@ function newsCardHtml(a) {
 }
 
 function renderNews() {
-  const box = $el("#newsList");
-  if (!box) return;
-  const list = NEWS_FILTER === "all" ? NEWS_ALL : NEWS_ALL.filter(a => a._lg === NEWS_FILTER);
-  if (!list.length) {
-    box.innerHTML = `<div class="empty">${NEWS_READY ? "暂无相关资讯" : "加载足球资讯…"}</div>`;
-    return;
+  try {
+    const box = $el("#newsList");
+    if (!box) return;
+    const list = NEWS_FILTER === "all" ? NEWS_ALL : NEWS_ALL.filter(a => a._lg === NEWS_FILTER);
+    if (!list.length) {
+      box.innerHTML = `<div class="empty">${NEWS_READY ? "暂无相关资讯" : "加载足球资讯…"}</div>`;
+      return;
+    }
+    const html = list.map(newsCardHtml).join("");
+    box.innerHTML = `<div class="news-src">来源：ESPN 全球足球新闻 · 免密钥 · 约 10 分钟缓存</div>` + html;
+  } catch (e) {
+    const b = $el("#newsList");
+    if (b) b.innerHTML = '<div class="empty">资讯渲染异常：' + escHtml(e && e.message ? e.message : String(e)) + ' | ' + escHtml((e && e.stack || "").slice(0, 200)) + '</div>';
   }
-  const html = list.map(newsCardHtml).join("");
-  box.innerHTML = `<div class="news-src">来源：ESPN 全球足球新闻 · 免密钥 · 约 10 分钟缓存</div>` + html;
 }
 
 function setNewsFilter(f, btn) {
@@ -66,13 +71,13 @@ function setNewsFilter(f, btn) {
 
 async function loadNews() {
   const box = $el("#newsList");
-  if (NEWS_READY && Date.now() - NEWS_LOADED_AT < 10 * 60 * 1000) { renderNews(); return; }
-  if (box) box.innerHTML = '<div class="spin">加载足球资讯…</div>';
-  const cached = cacheGet("espn_news", 10 * 60 * 1000);
-  if (cached && cached.length) {
-    NEWS_ALL = cached; NEWS_READY = true; NEWS_LOADED_AT = Date.now(); renderNews();
-  }
   try {
+    if (NEWS_READY && Date.now() - NEWS_LOADED_AT < 10 * 60 * 1000) { renderNews(); return; }
+    if (box) box.innerHTML = '<div class="spin">加载足球资讯…</div>';
+    const cached = typeof cacheGet === "function" ? cacheGet("espn_news", 10 * 60 * 1000) : null;
+    if (cached && cached.length) {
+      NEWS_ALL = cached; NEWS_READY = true; NEWS_LOADED_AT = Date.now(); renderNews();
+    }
     const settled = await Promise.allSettled(NEWS_LEAGUES.map(async lg => {
       const r = await fetchT(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg.code}/news?limit=18`, {}, 9000);
       if (!r.ok) throw new Error("HTTP " + r.status);
@@ -87,7 +92,8 @@ async function loadNews() {
     });
     merged.sort((a, b) => (new Date(b.lastModified || b.published || 0)) - (new Date(a.lastModified || a.published || 0)));
     if (merged.length) {
-      NEWS_ALL = merged; NEWS_READY = true; NEWS_LOADED_AT = Date.now(); cacheSet("espn_news", merged);
+      NEWS_ALL = merged; NEWS_READY = true; NEWS_LOADED_AT = Date.now();
+      if (typeof cacheSet === "function") cacheSet("espn_news", merged);
       renderNews();
     } else if (!NEWS_READY) {
       NEWS_READY = true;
@@ -96,6 +102,7 @@ async function loadNews() {
       renderNews();
     }
   } catch (e) {
-    if (box && !NEWS_READY) box.innerHTML = `<div class="empty">资讯加载失败：${escHtml(e && e.message || e)}</div>`;
+    const b = $el("#newsList");
+    if (b) b.innerHTML = '<div class="empty">资讯加载异常：' + escHtml(e && e.message ? e.message : String(e)) + ' | ' + escHtml((e && e.stack || "").slice(0, 220)) + '</div>';
   }
 }
