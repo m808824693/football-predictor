@@ -36,7 +36,7 @@ self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.endsWith('calculator.html') || url.pathname.endsWith('/calculator')) return;
+  if (url.pathname.endsWith('calculator.html') || url.pathname.endsWith('/calculator') || url.pathname.endsWith('slips.html')) return;
   const isDoc = event.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/');
   const isStaticShell = url.pathname.endsWith('.css') || url.pathname.endsWith('.js') || url.pathname.endsWith('crests.json') || url.pathname.endsWith('zh_dict.json');
   if (isDoc || isStaticShell) {

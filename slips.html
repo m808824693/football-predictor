@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>注单核验 · 足球预测数据中心</title>
+  <script>(function(){try{document.documentElement.dataset.theme=localStorage.getItem('fp3_theme')||'light';}catch(e){document.documentElement.dataset.theme='light';}})();</script>
+  <style>
+    :root, [data-theme="light"] {
+      --bg: #f4f6fb; --panel: #ffffff; --panel2: #f1f4fa; --txt: #111827; --mut: #6b7280;
+      --line: #e5e7eb; --green: #16a34a; --red: #dc2626; --amber: #b45309; --blue: #2563eb; --red2: #d92c1f;
+    }
+    [data-theme="dark"] {
+      --bg: #0b1220; --panel: #111c2e; --panel2: #16233a; --txt: #e5e7eb; --mut: #94a3b8;
+      --line: #1f2d44; --green: #22c55e; --red: #ef4444; --amber: #f59e0b; --blue: #60a5fa; --red2: #e5484d;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--txt); padding-bottom: calc(90px + env(safe-area-inset-bottom)); }
+    body::before { content: ""; position: fixed; inset: -15%; z-index: -1; pointer-events: none; background: radial-gradient(circle at 18% 15%, rgba(244,63,94,.16), transparent 42%), radial-gradient(circle at 82% 25%, rgba(56,189,248,.18), transparent 44%); filter: blur(42px); }
+    .sticky-hdr { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--panel) 86%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
+    .topbar-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 14px; }
+    .title { font-weight: 800; font-size: 17px; }
+    .badge { font-size: 12px; color: var(--mut); margin-left: 8px; }
+    .topbar-acts { display: flex; align-items: center; gap: 12px; font-size: 13.5px; }
+    .topbar-acts a { color: var(--blue); text-decoration: none; }
+    .topbar-acts button { background: var(--panel2); border: 1px solid var(--line); color: var(--txt); border-radius: 10px; padding: 7px 12px; font-size: 13px; cursor: pointer; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 12px 14px; }
+    .comp-note { font-size: 12.5px; color: var(--mut); line-height: 1.7; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-bottom: 12px; }
+    .slip { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 14px; margin-bottom: 14px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+    .slip-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+    .slip-title { font-weight: 700; font-size: 15px; }
+    .slip-meta { font-size: 12.5px; color: var(--mut); }
+    .spacer { flex: 1; }
+    .del-btn { background: none; border: 1px solid var(--line); color: var(--mut); border-radius: 10px; padding: 6px 10px; font-size: 12.5px; cursor: pointer; }
+    .status { display: inline-flex; align-items: center; gap: 6px; font-weight: 800; font-size: 14px; border-radius: 999px; padding: 5px 13px; }
+    .status.pending { color: var(--amber); background: color-mix(in srgb, var(--amber) 12%, transparent); }
+    .status.won { color: var(--green); background: color-mix(in srgb, var(--green) 12%, transparent); }
+    .status.lost { color: var(--red); background: color-mix(in srgb, var(--red) 12%, transparent); }
+    .amount { margin: 10px 0 4px; display: flex; flex-wrap: wrap; gap: 18px; }
+    .amount .item .l { font-size: 12px; color: var(--mut); }
+    .amount .item .v { font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; margin-top: 2px; }
+    .amount .item .v.green { color: var(--green); }
+    .amount .item .v.red { color: var(--red); }
+    .match-card { border-top: 1px dashed var(--line); margin-top: 12px; padding-top: 12px; }
+    .m-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; }
+    .league { color: var(--mut); background: var(--panel2); border-radius: 8px; padding: 2px 8px; font-size: 12px; }
+    .code { color: var(--mut); font-variant-numeric: tabular-nums; }
+    .res-score { margin-left: auto; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .res-score.pend { color: var(--mut); font-weight: 400; }
+    .teams { font-size: 15px; font-weight: 700; margin: 6px 0; }
+    .teams .vs { color: var(--mut); font-weight: 400; margin: 0 8px; font-size: 13px; }
+    .opts { display: flex; flex-wrap: wrap; gap: 8px; }
+    .opt { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--panel2); border-radius: 999px; padding: 6px 12px; font-size: 13px; }
+    .opt b { font-variant-numeric: tabular-nums; }
+    .opt .mark { font-weight: 800; }
+    .opt.hit { border-color: color-mix(in srgb, var(--green) 45%, var(--line)); color: var(--green); }
+    .opt.miss { border-color: color-mix(in srgb, var(--red) 35%, var(--line)); color: var(--mut); }
+    .opt.miss .mark { color: var(--red); }
+    .opt.pend { color: var(--mut); }
+    .m-verdict { font-size: 12.5px; margin-top: 8px; }
+    .m-verdict.hit { color: var(--green); }
+    .m-verdict.miss { color: var(--red); }
+    .m-verdict.pend { color: var(--mut); }
+    .slip-foot { margin-top: 10px; font-size: 12px; color: var(--mut); line-height: 1.7; }
+    .empty { text-align: center; padding: 70px 20px; color: var(--mut); }
+    .empty .big { font-size: 40px; margin-bottom: 12px; }
+    .empty a { display: inline-block; margin-top: 16px; background: var(--red2); color: #fff; text-decoration: none; border-radius: 999px; padding: 11px 24px; font-weight: 700; }
+    .toolbar { display: flex; gap: 8px; }
+    .toolbar button { flex: 1; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--txt); font-size: 13.5px; font-weight: 600; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="sticky-hdr">
+    <div class="topbar-inner">
+      <div><span class="title">注单核验</span><span class="badge">赛果自动比对 · 奖金测算</span></div>
+      <div class="topbar-acts">
+        <button onclick="loadResults(true)" title="重新拉取赛果">🔄 刷新赛果</button>
+        <a href="calculator.html">← 计算器</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="comp-note">🛡️ 本页仅用于数据分析与学习记录，<b>不构成投注建议、不提供下单</b>。奖金按出票时保存的赔率测算：单注 2 元 × 倍数 × 命中选项赔率乘积，按所选过关方式汇总；实际奖金以官方开奖 SP 与封顶规则为准。赛果来自系统每日同步的 <code>matches.json</code>，未出结果的注单会显示「待核验」。</div>
+    <div id="list"></div>
+  </div>
+
+  <script>
+    const STORE_KEY = 'jc-slips-v1';
+    let RESULTS = [];
+
+    function loadSlips() {
+      try { return JSON.parse(localStorage.getItem(STORE_KEY) || '[]'); } catch (e) { return []; }
+    }
+    function persistSlips(arr) {
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(arr)); } catch (e) {}
+    }
+    function fmt(x) { return Number(x || 0).toFixed(2); }
+    function norm(s) { return String(s || '').replace(/\s+/g, '').toLowerCase(); }
+
+    function combosIdx(arr, k) {
+      const r = [];
+      (function rec(s, cur) { if (cur.length === k) { r.push(cur.slice()); return; } for (let i = s; i < arr.length; i++) { cur.push(arr[i]); rec(i + 1, cur); cur.pop(); } })(0, []);
+      return r;
+    }
+
+    function findRes(m) {
+      if (!RESULTS || !RESULTS.length) return null;
+      const exact = RESULTS.find(r => r.code === m.code && norm(r.home) === norm(m.home) && norm(r.away) === norm(m.away));
+      if (exact) return exact;
+      const byCode = RESULTS.find(r => r.code === m.code && (norm(r.home) === norm(m.home) || norm(r.away) === norm(m.away)));
+      if (byCode) return byCode;
+      return RESULTS.find(r => norm(r.home) === norm(m.home) && norm(r.away) === norm(m.away)) || null;
+    }
+
+    function optionHit(opt, res) {
+      if (!res || !res.win) return null;
+      const w = res.win[opt.kind];
+      if (!w || w.label == null) return null;
+      const nl = s => String(s == null ? '' : s).replace(/^让/, '');
+      return nl(w.label) === nl(opt.label);
+    }
+
+    function verify(slip) {
+      const perMatch = slip.matches.map(m => {
+        const res = findRes(m);
+        return { res, opts: m.options.map(o => ({ o, hit: optionHit(o, res) })) };
+      });
+      const pending = perMatch.some(x => !x.res);
+      const sizes = (slip.sizes && slip.sizes.length) ? slip.sizes : [slip.matches.length];
+      let payout = 0, winLines = 0;
+      const idxs = slip.matches.map((_, i) => i);
+      sizes.forEach(s => {
+        if (s < 1 || s > slip.matches.length) return;
+        combosIdx(idxs, s).forEach(sub => {
+          const groups = sub.map(i => perMatch[i].opts);
+          (function rec(k, prod, allHit) {
+            if (k === sub.length) {
+              if (allHit) { payout += 2 * Number(slip.mult || 1) * prod; winLines++; }
+              return;
+            }
+            groups[k].forEach(x => {
+              rec(k + 1, prod * Number(x.o.odd || 1), allHit && x.hit === true);
+            });
+          })(0, 1, true);
+        });
+      });
+      const status = pending ? 'pending' : (payout > 0 ? 'won' : 'lost');
+      const finished = perMatch.filter(x => x.res).length;
+      return { status, payout, winLines, perMatch, pending, finished };
+    }
+
+    function deleteSlip(id) {
+      const arr = loadSlips().filter(s => s.id !== id);
+      persistSlips(arr);
+      render();
+    }
+
+    function optChip(x) {
+      const cls = x.hit === true ? 'hit' : (x.hit === false ? 'miss' : 'pend');
+      const mark = x.hit === true ? '✓ 中' : (x.hit === false ? '✗ 未中' : '· 待核验');
+      return `<span class="opt ${cls}">${x.o.label} <b>@${fmt(x.o.odd)}</b><span class="mark">${mark}</span></span>`;
+    }
+
+    function slipCard(slip) {
+      const v = verify(slip);
+      const statusText = v.status === 'won' ? '已中奖' : (v.status === 'lost' ? '未中奖' : '待核验');
+      const net = v.payout - Number(slip.cost || 0);
+      const rows = slip.matches.map((m, i) => {
+        const pm = v.perMatch[i];
+        const res = pm.res;
+        const anyHit = pm.opts.some(x => x.hit === true);
+        const anyMiss = pm.opts.some(x => x.hit === false);
+        const verdictCls = !res ? 'pend' : (anyHit ? 'hit' : 'miss');
+        const verdictTxt = !res ? '待核验：赛果尚未同步' : (anyHit ? '本场命中' : '本场未命中');
+        const scoreTxt = res ? `全场 ${res.score || '--'}${res.htScore ? ' · 半场 ' + res.htScore : ''}` : '待赛果';
+        const manual = String(m.code || '').indexOf('手动') === 0;
+        return `<div class="match-card">
+          <div class="m-head">
+            <span class="league">${m.league || '手动'}</span>
+            <span class="code">${m.code || ''}${manual ? '（手动添加，无官方赛果）' : ''}</span>
+            <span class="res-score ${res ? '' : 'pend'}">${scoreTxt}</span>
+          </div>
+          <div class="teams">${m.home || '主队'} <span class="vs">VS</span> ${m.away || '客队'}</div>
+          <div class="opts">${pm.opts.map(optChip).join('')}</div>
+          <div class="m-verdict ${verdictCls}">${verdictTxt}</div>
+        </div>`;
+      }).join('');
+
+      let amountHtml = '';
+      if (v.status === 'won') {
+        amountHtml = `<div class="amount">
+          <div class="item"><div class="l">中奖金额（测算）</div><div class="v green">¥ ${fmt(v.payout)}</div></div>
+          <div class="item"><div class="l">净盈利</div><div class="v ${net >= 0 ? 'green' : 'red'}">${net >= 0 ? '+' : ''}¥ ${fmt(net)}</div></div>
+          <div class="item"><div class="l">投入金额</div><div class="v">¥ ${fmt(slip.cost)}</div></div>
+        </div>`;
+      } else if (v.status === 'lost') {
+        amountHtml = `<div class="amount">
+          <div class="item"><div class="l">中奖金额</div><div class="v red">¥ 0.00</div></div>
+          <div class="item"><div class="l">投入金额</div><div class="v">¥ ${fmt(slip.cost)}</div></div>
+        </div>`;
+      } else {
+        amountHtml = `<div class="amount">
+          <div class="item"><div class="l">已出结果</div><div class="v">${v.finished} / ${slip.matches.length} 场</div></div>
+          <div class="item"><div class="l">投入金额</div><div class="v">¥ ${fmt(slip.cost)}</div></div>
+        </div>`;
+      }
+
+      return `<div class="slip" data-id="${slip.id}">
+        <div class="slip-head">
+          <span class="slip-title">${slip.passLabel || '注单'} · ${slip.mult || 1} 倍</span>
+          <span class="slip-meta">保存于 ${slip.savedAt || '--'} · ${slip.lines || '-'} 注</span>
+          <span class="spacer"></span>
+          <span class="status ${v.status}">${statusText}</span>
+          <button class="del-btn" onclick="deleteSlip('${slip.id}')">删除</button>
+        </div>
+        ${amountHtml}
+        ${rows}
+        <div class="slip-foot">过关方式：${slip.passLabel || '--'}；赛果与中奖判定以官方为准。注单保存在当前浏览器本地（localStorage），清除浏览器数据会同时清除记录。</div>
+      </div>`;
+    }
+
+    function render() {
+      const list = document.getElementById('list');
+      const slips = loadSlips();
+      if (!slips.length) {
+        list.innerHTML = `<div class="empty"><div class="big">📋</div><div>还没有保存的注单</div><div style="font-size:13px;margin-top:8px;">在计算器选好比赛和选项后，点「保存注单」，第二天可在这里自动比对赛果、查看是否中奖及奖金。</div><a href="calculator.html">去计算器选比赛</a></div>`;
+        return;
+      }
+      list.innerHTML = slips.map(slipCard).join('');
+    }
+
+    async function loadResults(showTip) {
+      try {
+        const res = await fetch('matches.json?t=' + Date.now(), { cache: 'no-store' });
+        if (res && res.ok) {
+          const data = await res.json();
+          RESULTS = data.results || [];
+        }
+      } catch (e) { RESULTS = []; }
+      render();
+      if (showTip) alert('赛果已刷新（共 ' + RESULTS.length + ' 场已完赛记录）');
+    }
+
+    loadResults(false);
+  </script>
+</body>
+</html>

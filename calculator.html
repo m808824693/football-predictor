@@ -109,6 +109,8 @@
     .clear-btn { background: none; border: none; font-size: 20px; cursor: pointer; color: var(--mut); padding: 4px; }
     .next-btn { background: var(--red2); color: #fff; border: none; font-size: 15px; font-weight: 700; padding: 11px 24px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
     .next-btn:disabled { background: var(--line); color: var(--mut); cursor: not-allowed; }
+    .save-btn { background: var(--panel2); border: 1px solid var(--line); color: var(--txt); font-size: 14px; font-weight: 700; padding: 11px 18px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+    .save-btn:disabled { opacity: .5; cursor: not-allowed; }
     .panel { background: var(--panel); margin-top: 10px; border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: none; }
     .panel.show { display: block; }
     .panel h3 { margin: 0 0 10px; font-size: 16px; }
@@ -154,6 +156,7 @@
         <div class="topbar-left"><span class="title">竞彩足球</span><span class="badge">串关计算器 · 只计算</span></div>
         <div class="topbar-acts">
           <button id="calcThemeBtn" class="theme-btn" onclick="toggleCalcTheme()" title="切换深浅色">🌙</button>
+          <a href="slips.html">我的注单</a>
           <a href="index.html">比赛预测 →</a>
         </div>
       </div>
@@ -215,6 +218,7 @@
     <div class="bottombar-inner">
       <button class="clear-btn" title="清空已选" onclick="clearPicks()">🗑</button>
       <div class="info">已选 <b id="selCount">0</b> 场<br><span id="selHint">至少选 1 场单关或任意 2 场比赛</span></div>
+      <button class="save-btn" id="saveSlipBtn" disabled onclick="saveSlip()">💾 保存注单</button>
       <button class="next-btn" id="nextBtn" onclick="openPanel()">下一步</button>
     </div>
   </div>
@@ -370,6 +374,43 @@
         localStorage.setItem('jc-calc-v5', JSON.stringify({ byCode, play, passSel, freeN, mult }));
       } catch (e) {}
     }
+    /* v203：注单保存到独立核验页（slips.html），赛果次日自动比对并测算奖金 */
+    const SLIP_KEY = 'jc-slips-v1';
+    function loadSlips() { try { return JSON.parse(localStorage.getItem(SLIP_KEY) || '[]'); } catch (e) { return []; } }
+    function slipSnapshot() {
+      const act = selectedMatches();
+      const opts = passOptions();
+      const cur = opts.find(o => o.key === passSel) || opts[0];
+      const sizes = cur.key === 'free' ? [freeN] : (cur.sizes && cur.sizes.length ? cur.sizes : [act.length]);
+      let lines = 0;
+      sizes.forEach(s => {
+        if (s < 1 || s > act.length) return;
+        combosIdx(act.map((_, i) => i), s).forEach(sub => {
+          let cnt = 1;
+          sub.forEach(i => { cnt *= Math.max(1, optList(act[i]).length); });
+          lines += cnt;
+        });
+      });
+      const snapMatches = act.map(m => ({
+        code: m.code, league: m.league, home: m.home, away: m.away,
+        kickoff: m.kickoff || '', deadline: m.deadline || '', rq: m.rq, day: m._day || '',
+        options: optList(m).map(o => ({ kind: o.kind, label: o.t, odd: parseFloat(o.odd) || 0 }))
+      }));
+      return {
+        id: 'slip_' + Date.now(), savedAt: new Date().toLocaleString(),
+        passKey: cur.key, passLabel: cur.label, sizes: sizes,
+        mult: mult, lines: lines, cost: lines * 2 * mult, matches: snapMatches
+      };
+    }
+    function saveSlip() {
+      const act = selectedMatches();
+      if (!act.length) { alert('还没有选择任何比赛，无法保存注单'); return; }
+      const slip = slipSnapshot();
+      const arr = loadSlips();
+      arr.unshift(slip);
+      try { localStorage.setItem(SLIP_KEY, JSON.stringify(arr)); } catch (e) {}
+      if (confirm('注单已保存：' + act.length + ' 场比赛，共 ' + slip.lines + ' 注，投入 ' + slip.cost.toFixed(2) + ' 元。\n是否前往「我的注单」查看赛果核验？')) location.href = 'slips.html';
+    }
     /* v55：点“分析”跳回主页预测板块并展开该场（index.html?pred=场次编号） */
     function analyzeMatch(idx) { const m = matches[idx]; if (m && m.code) location.href = "./?pred=" + encodeURIComponent(m.code); }
     function applySaved() {
@@ -415,15 +456,15 @@
     function optList(m) {
       const o = [];
       if (play === 'mix') {
-        if (m.picks.includes('h')) o.push({ t: '胜', odd: m.spf[0] });
-        if (m.picks.includes('d')) o.push({ t: '平', odd: m.spf[1] });
-        if (m.picks.includes('a')) o.push({ t: '负', odd: m.spf[2] });
-        if (m.picks.includes('rh')) o.push({ t: '让胜', odd: m.rqspf[0] });
-        if (m.picks.includes('rd')) o.push({ t: '让平', odd: m.rqspf[1] });
-        if (m.picks.includes('ra')) o.push({ t: '让负', odd: m.rqspf[2] });
+        if (m.picks.includes('h')) o.push({ kind: 'spf', t: '胜', odd: m.spf[0] });
+        if (m.picks.includes('d')) o.push({ kind: 'spf', t: '平', odd: m.spf[1] });
+        if (m.picks.includes('a')) o.push({ kind: 'spf', t: '负', odd: m.spf[2] });
+        if (m.picks.includes('rh')) o.push({ kind: 'rqspf', t: '让胜', odd: m.rqspf[0] });
+        if (m.picks.includes('rd')) o.push({ kind: 'rqspf', t: '让平', odd: m.rqspf[1] });
+        if (m.picks.includes('ra')) o.push({ kind: 'rqspf', t: '让负', odd: m.rqspf[2] });
       } else {
         (m.sel[play] ? Object.keys(m.sel[play]) : []).forEach(k => {
-          if (m.sel[play][k]) o.push({ t: k, odd: m.oddsX[play][k] });
+          if (m.sel[play][k]) o.push({ kind: play, t: k, odd: m.oddsX[play][k] });
         });
       }
       return o.filter(x => parseFloat(x.odd) > 1);
@@ -494,6 +535,7 @@
       document.getElementById('selCount').textContent = n;
       document.getElementById('selHint').textContent = n === 0 ? '至少选 1 场单关或任意 2 场比赛' : (n === 1 ? '已选 1 场，可单关' : `已选 ${n} 场，可串关`);
       document.getElementById('nextBtn').disabled = n === 0;
+      const sb = document.getElementById('saveSlipBtn'); if (sb) sb.disabled = n === 0;
       buildPassChips();
       calc();
     }
