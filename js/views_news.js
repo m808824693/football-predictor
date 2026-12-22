@@ -12,6 +12,7 @@ let NEWS_ALL = [];
 let NEWS_READY = false;
 let NEWS_LOADED_AT = 0;
 let NEWS_FILTER = "all";
+try { document.body.dataset.vnLoaded = "1"; } catch (e) {}
 
 function newsTime(iso) {
   const d = new Date(iso);
@@ -41,6 +42,7 @@ function newsCardHtml(a) {
 }
 
 function renderNews() {
+  try { document.body.dataset.vnRenderNews = "1"; } catch (e) {}
   try {
     const box = document.getElementById("newsList");
     if (!box) return;
@@ -51,7 +53,9 @@ function renderNews() {
     }
     const html = list.map(newsCardHtml).join("");
     box.innerHTML = `<div class="news-src">来源：ESPN 全球足球新闻 · 免密钥 · 约 10 分钟缓存</div>` + html;
+    try { document.body.dataset.vnHtml = String(box.innerHTML.length); } catch (e2) {}
   } catch (e) {
+    try { document.body.dataset.vnErr = e && e.message ? e.message : String(e); } catch (e2) {}
     const b = document.getElementById("newsList");
     if (b) b.innerHTML = '<div class="empty">资讯渲染异常：' + (e && e.message ? e.message : String(e)) + ' | ' + (e && e.stack ? String(e.stack).slice(0, 220) : "") + '</div>';
   }
@@ -67,10 +71,13 @@ function setNewsFilter(f, btn) {
 }
 
 async function loadNews() {
-  const box = $("#newsList");
+  try { document.body.dataset.vnStart = "1"; } catch (e) {}
+  const box = document.getElementById("newsList");
+  try { document.body.dataset.vnBox = box ? "1" : "0"; } catch (e) {}
   if (NEWS_READY && Date.now() - NEWS_LOADED_AT < 10 * 60 * 1000) { renderNews(); return; }
   if (box) box.innerHTML = '<div class="spin">加载足球资讯…</div>';
   const cached = cacheGet("espn_news", 10 * 60 * 1000);
+  try { document.body.dataset.vnCached = cached && cached.length ? String(cached.length) : "0"; } catch (e) {}
   if (cached && cached.length) {
     NEWS_ALL = cached; NEWS_READY = true; NEWS_LOADED_AT = Date.now(); renderNews();
   }
@@ -88,6 +95,7 @@ async function loadNews() {
       });
     });
     merged.sort((a, b) => (new Date(b.lastModified || b.published || 0)) - (new Date(a.lastModified || a.published || 0)));
+    try { document.body.dataset.vnMerged = String(merged.length); } catch (e) {}
     if (merged.length) {
       NEWS_ALL = merged; NEWS_READY = true; NEWS_LOADED_AT = Date.now(); cacheSet("espn_news", merged);
       renderNews();
