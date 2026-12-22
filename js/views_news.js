@@ -41,15 +41,20 @@ function newsCardHtml(a) {
 }
 
 function renderNews() {
-  const box = $("#newsList");
-  if (!box) return;
-  const list = NEWS_FILTER === "all" ? NEWS_ALL : NEWS_ALL.filter(a => a._lg === NEWS_FILTER);
-  if (!list.length) {
-    box.innerHTML = `<div class="empty">${NEWS_READY ? "暂无相关资讯" : "加载足球资讯…"}</div>`;
-    return;
+  try {
+    const box = document.getElementById("newsList");
+    if (!box) return;
+    const list = NEWS_FILTER === "all" ? NEWS_ALL : NEWS_ALL.filter(a => a._lg === NEWS_FILTER);
+    if (!list.length) {
+      box.innerHTML = `<div class="empty">${NEWS_READY ? "暂无相关资讯" : "加载足球资讯…"}</div>`;
+      return;
+    }
+    const html = list.map(newsCardHtml).join("");
+    box.innerHTML = `<div class="news-src">来源：ESPN 全球足球新闻 · 免密钥 · 约 10 分钟缓存</div>` + html;
+  } catch (e) {
+    const b = document.getElementById("newsList");
+    if (b) b.innerHTML = '<div class="empty">资讯渲染异常：' + (e && e.message ? e.message : String(e)) + ' | ' + (e && e.stack ? String(e.stack).slice(0, 220) : "") + '</div>';
   }
-  const html = list.map(newsCardHtml).join("");
-  box.innerHTML = `<div class="news-src">来源：ESPN 全球足球新闻 · 免密钥 · 约 10 分钟缓存</div>` + html;
 }
 
 function setNewsFilter(f, btn) {
