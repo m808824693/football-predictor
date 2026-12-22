@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22 01:45",
+ "generatedAt": "2026-12-22 08:19",
  "source": "系统预测日志：2026-12-09 十场为 v54·VM整合模型（ESPN 近10场复刻网站核心 + v52 归一化 + v54 温度校准），见 goals/github-500/files/校准层_v54重预测_20261209.md；后续销售日由 scripts/gen_predictions.py 每日生成（同口径，伤停调整 0）",
- "modelVer": "20261221-201",
+ "modelVer": "20261221-202",
  "entries": [
   {
    "salesDate": "2026-12-09",
@@ -20873,7 +20873,16 @@
    "modelVer": "20261213-198",
    "note": "系统预测（beidan · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797575147205,
-   "scored": false
+   "scored": true,
+   "actualScore": "0:2",
+   "hits": {
+    "wdl": false,
+    "ou": false,
+    "btts": false,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-18",
@@ -20929,7 +20938,16 @@
    "modelVer": "20261213-198",
    "note": "系统预测（beidan · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797575147205,
-   "scored": false
+   "scored": true,
+   "actualScore": "3:4",
+   "hits": {
+    "wdl": true,
+    "ou": true,
+    "btts": true,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-18",
@@ -27095,7 +27113,17 @@
    "modelVer": "20261213-198",
    "note": "系统预测（beidan · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797666035565,
-   "scored": false
+   "scored": true,
+   "actualScore": "0:2",
+   "hits": {
+    "wdl": true,
+    "rq": true,
+    "ou": false,
+    "btts": false,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-19",
@@ -27151,7 +27179,16 @@
    "modelVer": "20261213-198",
    "note": "系统预测（beidan · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797619427960,
-   "scored": false
+   "scored": true,
+   "actualScore": "3:4",
+   "hits": {
+    "wdl": true,
+    "ou": true,
+    "btts": true,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-19",
@@ -32846,7 +32883,17 @@
    "modelVer": "20261213-198",
    "note": "系统预测（beidan · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797703945294,
-   "scored": false
+   "scored": true,
+   "actualScore": "0:2",
+   "hits": {
+    "wdl": true,
+    "rq": true,
+    "ou": false,
+    "btts": false,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-20",
@@ -32910,7 +32957,17 @@
    "modelVer": "20261213-198",
    "note": "系统预测（beidan · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797703946032,
-   "scored": false
+   "scored": true,
+   "actualScore": "3:4",
+   "hits": {
+    "wdl": true,
+    "rq": false,
+    "ou": true,
+    "btts": true,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-20",
@@ -34277,7 +34334,17 @@
    "modelVer": "20261213-198",
    "note": "系统预测（beidan · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797786381272,
-   "scored": false
+   "scored": true,
+   "actualScore": "0:2",
+   "hits": {
+    "wdl": true,
+    "rq": true,
+    "ou": false,
+    "btts": false,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-21",
@@ -34341,7 +34408,17 @@
    "modelVer": "20261213-198",
    "note": "系统预测（beidan · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797786381811,
-   "scored": false
+   "scored": true,
+   "actualScore": "3:4",
+   "hits": {
+    "wdl": true,
+    "rq": false,
+    "ou": true,
+    "btts": true,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-21",
@@ -34423,7 +34500,17 @@
    "modelVer": "20261213-198",
    "note": "系统预测（jingcai · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797666034386,
-   "scored": false
+   "scored": true,
+   "actualScore": "2:5",
+   "hits": {
+    "wdl": true,
+    "rq": true,
+    "ou": true,
+    "btts": true,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-21",
@@ -34459,7 +34546,17 @@
    "modelVer": "20261213-198",
    "note": "系统预测（jingcai · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797666034568,
-   "scored": false
+   "scored": true,
+   "actualScore": "0:2",
+   "hits": {
+    "wdl": true,
+    "rq": true,
+    "ou": false,
+    "btts": false,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-21",
@@ -34531,7 +34628,17 @@
    "modelVer": "20261213-198",
    "note": "系统预测（jingcai · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797666035015,
-   "scored": false
+   "scored": true,
+   "actualScore": "3:4",
+   "hits": {
+    "wdl": true,
+    "rq": false,
+    "ou": true,
+    "btts": true,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-22",
@@ -34701,7 +34808,16 @@
    "modelVer": "20261221-201",
    "note": "系统预测（beidan · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797875155088,
-   "scored": false
+   "scored": true,
+   "actualScore": "0:2",
+   "hits": {
+    "wdl": false,
+    "ou": false,
+    "btts": false,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741347
   },
   {
    "salesDate": "2026-12-22",
@@ -34769,7 +34885,16 @@
    "modelVer": "20261221-201",
    "note": "系统预测（beidan · Club Elo + Pi-Rating + 联赛基准 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1797875155088,
-   "scored": false
+   "scored": true,
+   "actualScore": "3:4",
+   "hits": {
+    "wdl": false,
+    "ou": true,
+    "btts": true,
+    "score": false,
+    "scoreTop1": false
+   },
+   "scoredAt": 1797898741348
   }
  ],
  "updatedAt": "2026-12-21 10:12 UTC"

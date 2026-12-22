@@ -19236,7 +19236,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797703946149,
-   "scored": false
+   "scored": true,
+   "actualScore": "0:1",
+   "actualResult": "A",
+   "hit": false,
+   "rqHit": true,
+   "brier": 1.5547,
+   "scoredAt": 1797898741419
   },
   {
    "kickoffISO": "2026-12-22T01:00:00+08:00",
@@ -19273,7 +19279,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797703946149,
-   "scored": false
+   "scored": true,
+   "actualScore": "4:4",
+   "actualResult": "D",
+   "hit": false,
+   "rqHit": true,
+   "brier": 0.9341,
+   "scoredAt": 1797898741419
   },
   {
    "kickoffISO": "2026-12-22T02:45:00+08:00",
@@ -19310,7 +19322,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797717500373,
-   "scored": false
+   "scored": true,
+   "actualScore": "2:5",
+   "actualResult": "A",
+   "hit": true,
+   "rqHit": true,
+   "brier": 0.1031,
+   "scoredAt": 1797898741419
   },
   {
    "kickoffISO": "2026-12-22T03:30:00+08:00",
@@ -19347,7 +19365,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797717500373,
-   "scored": false
+   "scored": true,
+   "actualScore": "1:3",
+   "actualResult": "A",
+   "hit": false,
+   "rqHit": true,
+   "brier": 1.2768,
+   "scoredAt": 1797898741419
   },
   {
    "kickoffISO": "2026-12-22T04:00:00+08:00",
@@ -19384,7 +19408,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797717500373,
-   "scored": false
+   "scored": true,
+   "actualScore": "0:2",
+   "actualResult": "A",
+   "hit": true,
+   "rqHit": true,
+   "brier": 0.4262,
+   "scoredAt": 1797898741419
   },
   {
    "kickoffISO": "2026-12-22T04:00:00+08:00",
@@ -19421,7 +19451,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797717500373,
-   "scored": false
+   "scored": true,
+   "actualScore": "2:1",
+   "actualResult": "H",
+   "hit": true,
+   "rqHit": false,
+   "brier": 0.3284,
+   "scoredAt": 1797898741419
   },
   {
    "kickoffISO": "2026-12-22T04:45:00+08:00",
@@ -19458,7 +19494,13 @@
    "modelVer": "20261213-198",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797717500373,
-   "scored": false
+   "scored": true,
+   "actualScore": "3:4",
+   "actualResult": "A",
+   "hit": true,
+   "rqHit": false,
+   "brier": 0.3274,
+   "scoredAt": 1797898741419
   },
   {
    "kickoffISO": "2026-12-22T19:30:00+08:00",
@@ -19644,8 +19686,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1797801729482,
    "scored": false
+  },
+  {
+   "kickoffISO": "2026-12-24T02:00:00+08:00",
+   "date": "2026-12-24",
+   "league": "希超",
+   "leagueSlug": "gre.1",
+   "home": "奥林匹亚科斯",
+   "away": "雅典AEK",
+   "homeEn": "Olympiacos",
+   "awayEn": "AEK Athens",
+   "espnHomeId": 435,
+   "espnAwayId": 887,
+   "espnEventId": 401896717,
+   "pH": 44.3,
+   "pD": 28.5,
+   "pA": 27.2,
+   "pick": "H",
+   "tier": "中置信",
+   "rawProbs": [
+    52.3,
+    27.6,
+    20.1
+   ],
+   "rq": -1,
+   "rqModel": true,
+   "rqPH": 29.0,
+   "rqPD": 23.3,
+   "rqPA": 47.7,
+   "rqPick": "A",
+   "ou25": 38.2,
+   "btts": 35.8,
+   "topScores": [
+    "1:0",
+    "0:0",
+    "2:0"
+   ],
+   "lamH": 1.11,
+   "lamA": 0.44,
+   "modelVer": "20261221-202",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1797898741419,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-22 01:45",
- "modelVer": "20261221-201"
+ "generatedAt": "2026-12-22 08:19",
+ "modelVer": "20261221-202"
 }
