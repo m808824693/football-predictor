@@ -336,12 +336,14 @@ async function teamSeasonFx(teamId) {
   if (getBsdKey()) { try { const r = await bsdTeamFx(teamId); if (r) return r; } catch (e) {} }
   let firstErr = null;
   const one = async y => { try { return await api(`/fixtures?team=${teamId}&season=${y}&timezone=Asia/Shanghai`, 30*60*1000); } catch (e) { if (e.message === "NO_KEY") throw e; if (!firstErr) firstErr = e; return []; } };
-  const y = new Date().getFullYear();
-  let list = await one(y);
-  if (list.filter(f => FINISHED.includes(f.fixture.status.short)).length < 5) {
-    const prev = await one(y - 1);
-    const seen = new Set(list.map(f => f.fixture.id));
-    list = list.concat(prev.filter(f => !seen.has(f.fixture.id)));
+  const nowY = new Date().getFullYear();
+  const seasons = [nowY, nowY - 1, 2024, 2023, 2022].filter((v, i, a) => a.indexOf(v) === i);
+  let list = [];
+  const seen = new Set();
+  for (const sd of seasons) {
+    if (list.filter(f => FINISHED.includes(f.fixture.status.short)).length >= 5) break;
+    const cur = await one(sd);
+    (cur || []).forEach(f => { if (f && f.fixture && !seen.has(f.fixture.id)) { seen.add(f.fixture.id); list.push(f); } });
   }
   if (!list.length && firstErr) throw firstErr;
   return list;
@@ -2498,13 +2500,15 @@ async function predictJC(i, forceOpen) {
   try {
     /* v58：回退链 BSD→AF→ESPN 免 Key→估算。有 Key 路径与旧版完全一致（findTeamId+computePrediction）；
        仅当无 Key（NO_KEY）、AF 匹配不到或 AF 数据不足时才落到 ESPN 免 Key 通道，最后才是估算卡 */
-    let hid = null, aid = null, p = null, idErr = null;
+    let hid = null, aid = null, p = null, idErr = null, afErr = null;
     try {
       [hid, aid] = await Promise.all([findTeamId(m.home), findTeamId(m.away)]);
-    } catch (e) { if (e.message === "NO_KEY") idErr = e; else throw e; }
+    } catch (e) { if (e.message === "NO_KEY") idErr = e; else afErr = e; }
     if (gen !== jcpGen) return;
     if (hid && aid) {
-      p = await computePrediction(hid, aid, 0, m.home, m.away, jcKickoffMs(m), m.rq, m.league);
+      try {
+        p = await computePrediction(hid, aid, 0, m.home, m.away, jcKickoffMs(m), m.rq, m.league);
+      } catch (e) { if (e.message === "NO_KEY") idErr = e; else afErr = e; }
       if (p) p.srcAf = Math.min((p.hf || []).length, (p.af || []).length); /* v93（F24a）：AF/BSD 实算通道打上数据来源标记（见 detailComputePrediction） */
       if (gen !== jcpGen) return;
     }
@@ -2520,7 +2524,7 @@ async function predictJC(i, forceOpen) {
       if (xp) { p = xp.p; hid = xp.hid; aid = xp.aid; }
     }
     if (!p) {
-      if (idErr) { const estR = await estimatePredCard(m.home, m.away, m.rq); if (gen !== jcpGen) return; let dualEst = ""; if (estR.p) { try { savePredSnapshot(m, estR.p); } catch (e) {} try { JC_PRED_CACHE[jcPredKey(m)] = estR.p; } catch (e) {} try { dualEst = dualStageCardHtml(m, i, dualStageUpdate(m, estR.p, null, false)); } catch (e) {} } out.innerHTML = (estR.html || `<div class="card"><h3>🔮 ${esc(m.home)} vs ${esc(m.away)}（${esc(m.code)} · ${esc(m.league)}）</h3><p class="note">本场暂时取不到两队真实赛果样本，估算也生成失败，请稍后重试。</p></div>`) + `<div id="jcpDual">${dualEst}</div>` + (await estRefsHtml(m)) + keySetupHtml(); return; }
+      if (idErr || afErr) { const estR = await estimatePredCard(m.home, m.away, m.rq); if (gen !== jcpGen) return; let dualEst = ""; if (estR.p) { try { savePredSnapshot(m, estR.p); } catch (e) {} try { JC_PRED_CACHE[jcPredKey(m)] = estR.p; } catch (e) {} try { dualEst = dualStageCardHtml(m, i, dualStageUpdate(m, estR.p, null, false)); } catch (e) {} } const setupHtml = idErr ? keySetupHtml() : `<div class="card" style="margin-top:10px"><p class="note">外部历史赛程暂不可用，已降级为本地 Elo/联赛均值估算。${afErr && afErr.message && afErr.message !== "AF_PLAN_BLOCKED" ? "原因：" + esc(afErr.message) : "API-Football 免费套餐不开放当前赛季历史赛程。"}</p></div>`; out.innerHTML = (estR.html || `<div class="card"><h3>🔮 ${esc(m.home)} vs ${esc(m.away)}（${esc(m.code)} · ${esc(m.league)}）</h3><p class="note">本场暂时取不到两队真实赛果样本，估算也生成失败，请稍后重试。</p></div>`) + `<div id="jcpDual">${dualEst}</div>` + (await estRefsHtml(m)) + setupHtml; return; }
       if (hid && aid) { out.innerHTML = `<div class="card"><h3>${esc(m.home)} vs ${esc(m.away)}</h3><p class="note">两队历史数据不足，无法预测。</p></div>`; return; }
       out.innerHTML = `<div class="card"><h3>${esc(m.home)} vs ${esc(m.away)}</h3><p class="note">有一支球队暂时没在数据库里匹配到（${!hid ? esc(m.home) : ""}${!hid && !aid ? "、" : ""}${!aid ? esc(m.away) : ""}），没法自动取数预测。可以到下方「自定义对阵」手动填两队场均进失球来算。</p></div>`;
       return;

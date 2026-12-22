@@ -159,15 +159,15 @@ function ensureScript(src) {
   return p;
 }
 function ensureDataModule() {
-  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261221-202";
+  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261222-203";
   return ensureScript("./js/data_leagues.js?v=" + v);
 }
 function ensurePredictModule() {
-  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261221-202";
+  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261222-203";
   return ensureScript("./js/predict_engine.js?v=" + v);
 }
 function ensureNewsModule() {
-  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261221-202";
+  const v = typeof APP_VER !== "undefined" ? APP_VER : "20261222-203";
   return ensureScript("./js/views_news.js?v=" + v);
 }
 const CDN_BASE = "https://cdn.jsdelivr.net/gh/shum1002/football-predictor@main/";
@@ -217,6 +217,8 @@ async function api(path, ttlMs) {
   const json = await res.json();
   if (json.errors && Object.keys(json.errors).length) {
     if (json.errors.token) throw new Error("NO_KEY");
+    const planBlocked = Object.keys(json.errors).some(k => /plan|season|subscription|permission|access/i.test(k));
+    if (planBlocked) throw new Error("AF_PLAN_BLOCKED");
     throw new Error("API 额度或参数问题：" + JSON.stringify(json.errors));
   }
   cacheSet(path, json.response || []);
