@@ -3,7 +3,7 @@ name: Post-Match Score Cross-Verify (30m)
 # 每 30 分钟后台自动检索雷速体育、DS足球与站内源数据，交叉比对已完赛实际比分并更新复盘
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '*/11，41 * * * *'
   workflow_dispatch:
 
 permissions:
