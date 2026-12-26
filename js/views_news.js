@@ -2,19 +2,16 @@
 /* 资讯模块自包含 DOM 与 HTML 转义助手，避免懒加载时序影响 app_core 顶层 const */
 const $el = id => document.getElementById(String(id).replace(/^#/, "")); /* 调用处传 "#newsList"，getElementById 需去掉 #，否则恒为 null、资讯永远转圈 */
 const escHtml = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-/* ---------- 资讯模块：ESPN 免费新闻流（免密钥） ---------- */
-const NEWS_LEAGUES = [
-  { code: "ENG.1", cn: "英超" },
-  { code: "ESP.1", cn: "西甲" },
-  { code: "ITA.1", cn: "意甲" },
-  { code: "GER.1", cn: "德甲" },
-  { code: "FRA.1", cn: "法甲" },
-  { code: "UEFA.CHAMPIONS", cn: "欧冠" }
-];
+/* ---------- 资讯模块：移植自「足球新闻资讯」空间 ----------
+   主路径：同源 news.json（GitHub Actions 每天北京时间 09:00 / 20:00 抓
+   ESPN + BBC Sport + Sky Sports 生成，含英超/西甲/德甲/意甲/法甲/欧冠/
+   转会/国家队/最新分类）；news.json 读不到时直连 ESPN 兜底。
+   英文标题/摘要原样显示，点击跳原文（静态站无翻译服务）。 */
 let NEWS_ALL = [];
 let NEWS_READY = false;
 let NEWS_LOADED_AT = 0;
 let NEWS_FILTER = "all";
+let NEWS_UPDATED = "";
 
 function newsTime(iso) {
   const d = new Date(iso);
@@ -27,18 +24,14 @@ function newsTime(iso) {
 }
 
 function newsCardHtml(a) {
-  const img = a.images && a.images[0] && a.images[0].url;
-  const url = (a.links && a.links.web && a.links.web.href) || ("https://www.espn.com/soccer/story/_/id/" + a.id);
-  const t = newsTime(a.lastModified || a.published);
-  const lg = a._lg || "";
-  const by = a.byline ? escHtml(a.byline) + " · " : "";
-  return `<a class="newscard" href="${escHtml(url)}" target="_blank" rel="noopener noreferrer">
-    ${img ? `<span class="news-img"><img src="${escHtml(img)}" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"></span>` : ""}
+  const t = newsTime(a.published);
+  return `<a class="newscard" href="${escHtml(a.url)}" target="_blank" rel="noopener noreferrer">
+    ${a.image ? `<span class="news-img"><img src="${escHtml(a.image)}" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"></span>` : ""}
     <span class="news-body">
-      <span class="news-top">${lg ? `<span class="news-lg">${escHtml(lg)}</span>` : ""}<span class="news-t">${escHtml(t)}</span></span>
+      <span class="news-top">${a.league ? `<span class="news-lg">${escHtml(a.league)}</span>` : ""}<span class="news-t">${escHtml(t)}</span></span>
       <span class="news-h">${escHtml(a.headline || "")}</span>
       ${a.description ? `<span class="news-d">${escHtml(a.description)}</span>` : ""}
-      <span class="news-meta">${by}ESPN</span>
+      <span class="news-meta">${escHtml(a.source || "ESPN")}</span>
     </span>
   </a>`;
 }
@@ -47,16 +40,18 @@ function renderNews() {
   try {
     const box = $el("#newsList");
     if (!box) return;
-    const list = NEWS_FILTER === "all" ? NEWS_ALL : NEWS_ALL.filter(a => a._lg === NEWS_FILTER);
+    const list = NEWS_FILTER === "all" ? NEWS_ALL.filter(a => a.league === "最新") : NEWS_ALL.filter(a => a.league === NEWS_FILTER);
     if (!list.length) {
       box.innerHTML = `<div class="empty">${NEWS_READY ? "暂无相关资讯" : "加载足球资讯…"}</div>`;
       return;
     }
-    const html = list.map(newsCardHtml).join("");
-    box.innerHTML = `<div class="news-src">来源：ESPN 全球足球新闻 · 免密钥 · 约 10 分钟缓存</div>` + html;
+    const src = NEWS_UPDATED
+      ? `来源：ESPN · BBC Sport · Sky Sports · 更新于 ${escHtml(NEWS_UPDATED)}（每天 09:00 / 20:00）`
+      : "来源：ESPN 全球足球新闻 · 实时兜底";
+    box.innerHTML = `<div class="news-src">${src}</div>` + list.map(newsCardHtml).join("");
   } catch (e) {
     const b = $el("#newsList");
-    if (b) b.innerHTML = '<div class="empty">资讯渲染异常：' + escHtml(e && e.message ? e.message : String(e)) + ' | ' + escHtml((e && e.stack || "").slice(0, 200)) + '</div>';
+    if (b) b.innerHTML = '<div class="empty">资讯渲染异常：' + escHtml(e && e.message ? e.message : String(e)) + '</div>';
   }
 }
 
@@ -74,35 +69,53 @@ async function loadNews() {
   try {
     if (NEWS_READY && Date.now() - NEWS_LOADED_AT < 10 * 60 * 1000) { renderNews(); return; }
     if (box) box.innerHTML = '<div class="spin">加载足球资讯…</div>';
-    const cached = typeof cacheGet === "function" ? cacheGet("espn_news", 10 * 60 * 1000) : null;
-    if (cached && cached.length) {
-      NEWS_ALL = cached; NEWS_READY = true; NEWS_LOADED_AT = Date.now(); renderNews();
-    }
-    const settled = await Promise.allSettled(NEWS_LEAGUES.map(async lg => {
-      const r = await fetchT(`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg.code}/news?limit=18`, {}, 9000);
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      const j = await r.json();
-      return (j.articles || []).map(a => Object.assign({}, a, { _lg: lg.cn }));
-    }));
-    const merged = [], seen = new Set();
-    settled.forEach(res => {
-      if (res.status === "fulfilled" && Array.isArray(res.value)) res.value.forEach(a => {
-        if (a && a.id && !seen.has(a.id)) { seen.add(a.id); merged.push(a); }
+    /* 主路径：news.json（同源，无跨域问题） */
+    try {
+      const r = await fetchT("./news.json?t=" + Math.floor(Date.now() / 600000), {}, 9000);
+      if (r.ok) {
+        const j = await r.json();
+        if (j && Array.isArray(j.articles) && j.articles.length) {
+          NEWS_ALL = j.articles;
+          NEWS_UPDATED = j.updatedAt || "";
+          NEWS_READY = true; NEWS_LOADED_AT = Date.now();
+          renderNews();
+          return;
+        }
+      }
+    } catch (e) { /* 落到 ESPN 直连兜底 */ }
+    const r = await fetchT("https://site.api.espn.com/apis/site/v2/sports/soccer/all/news?limit=50", {}, 9000);
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const j = await r.json();
+    const leagueIds = { 23: "英超", 15: "西甲", 10: "德甲", 12: "意甲", 9: "法甲", 2: "欧冠" };
+    const nationalIds = { 4: 1, 76: 1, 60: 1, 2557: 1 };
+    const merged = [];
+    (j.articles || []).forEach(a => {
+      const leagues = ["最新"];
+      (a.categories || []).forEach(c => {
+        if (leagueIds[c.leagueId]) leagues.push(leagueIds[c.leagueId]);
+        else if (nationalIds[c.leagueId]) leagues.push("国家队");
+        if (c.description === "soccer transfers") leagues.push("转会");
       });
+      [...new Set(leagues)].forEach(lg => merged.push({
+        headline: a.headline || "",
+        description: a.description || "",
+        url: (a.links && a.links.web && a.links.web.href) || ("https://www.espn.com/soccer/story/_/id/" + a.id),
+        image: (a.images && a.images[0] && a.images[0].url) || "",
+        published: a.lastModified || a.published || "",
+        league: lg,
+        source: "ESPN"
+      }));
     });
-    merged.sort((a, b) => (new Date(b.lastModified || b.published || 0)) - (new Date(a.lastModified || a.published || 0)));
     if (merged.length) {
-      NEWS_ALL = merged; NEWS_READY = true; NEWS_LOADED_AT = Date.now();
-      if (typeof cacheSet === "function") cacheSet("espn_news", merged);
+      NEWS_ALL = merged; NEWS_UPDATED = "";
+      NEWS_READY = true; NEWS_LOADED_AT = Date.now();
       renderNews();
-    } else if (!NEWS_READY) {
-      NEWS_READY = true;
-      if (box) box.innerHTML = `<div class="empty">暂时无法连接 ESPN 资讯源，请检查网络后重试。<br><button class="btn ghost" style="margin-top:8px" onclick="NEWS_READY=false;NEWS_LOADED_AT=0;loadNews()">重新加载</button></div>`;
     } else {
-      renderNews();
+      NEWS_READY = true;
+      if (box) box.innerHTML = `<div class="empty">暂时无法连接资讯源，请检查网络后重试。<br><button class="btn ghost" style="margin-top:8px" onclick="NEWS_READY=false;NEWS_LOADED_AT=0;loadNews()">重新加载</button></div>`;
     }
   } catch (e) {
     const b = $el("#newsList");
-    if (b) b.innerHTML = '<div class="empty">资讯加载异常：' + escHtml(e && e.message ? e.message : String(e)) + ' | ' + escHtml((e && e.stack || "").slice(0, 220)) + '</div>';
+    if (b) b.innerHTML = '<div class="empty">资讯加载异常：' + escHtml(e && e.message ? e.message : String(e)) + '</div>';
   }
 }
