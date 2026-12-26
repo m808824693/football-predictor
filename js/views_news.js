@@ -1,6 +1,6 @@
 "use strict";
 /* 资讯模块自包含 DOM 与 HTML 转义助手，避免懒加载时序影响 app_core 顶层 const */
-const $el = id => document.getElementById(id);
+const $el = id => document.getElementById(String(id).replace(/^#/, "")); /* 调用处传 "#newsList"，getElementById 需去掉 #，否则恒为 null、资讯永远转圈 */
 const escHtml = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 /* ---------- 资讯模块：ESPN 免费新闻流（免密钥） ---------- */
 const NEWS_LEAGUES = [
