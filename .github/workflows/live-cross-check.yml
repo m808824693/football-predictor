@@ -4,7 +4,7 @@ name: Live Matches 10-Min Cross Check
 # 与本站正在进行比赛交叉对比并自动找回缺失比赛源写入 live_extra_cache.json（无需用户在线）。
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "*/3,13,23,33,43,53 * * * *"
   workflow_dispatch:
 
 permissions:
