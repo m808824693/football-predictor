@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-27 03:42",
+  "updatedAt": "2026-12-27 04:42",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -407,7 +407,7 @@
     "利物浦": {
       "attBias": 1.18,
       "defBias": 0.85,
-      "n": 9,
+      "n": 10,
       "lastUpdate": "2026-12-27"
     },
     "FC Porto": {
@@ -1852,9 +1852,9 @@
     },
     "基尔马诺克": {
       "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-20"
+      "defBias": 1.18,
+      "n": 5,
+      "lastUpdate": "2026-12-27"
     },
     "Dundee": {
       "attBias": 1.18,
@@ -2781,10 +2781,10 @@
       "lastUpdate": "2026-12-26"
     },
     "KVC Westerlo": {
-      "attBias": 1.0163,
-      "defBias": 0.9932,
-      "n": 2,
-      "lastUpdate": "2026-12-21"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-27"
     },
     "Atromitos": {
       "attBias": 0.9642,
@@ -3281,7 +3281,7 @@
     "赫尔城": {
       "attBias": 0.85,
       "defBias": 1.18,
-      "n": 7,
+      "n": 8,
       "lastUpdate": "2026-12-27"
     },
     "托特纳姆热刺": {
@@ -3466,9 +3466,9 @@
     },
     "旧海弗莱鲁汶": {
       "attBias": 0.85,
-      "defBias": 0.9803,
-      "n": 2,
-      "lastUpdate": "2026-12-19"
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-27"
     },
     "阿梅德体育": {
       "attBias": 1.18,
@@ -3681,10 +3681,10 @@
       "lastUpdate": "2026-12-21"
     },
     "Rangers": {
-      "attBias": 1.1439,
-      "defBias": 0.9662,
-      "n": 1,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.18,
+      "defBias": 0.9315,
+      "n": 2,
+      "lastUpdate": "2026-12-27"
     },
     "汉诺威96": {
       "attBias": 1.18,
@@ -3700,9 +3700,9 @@
     },
     "流浪者": {
       "attBias": 1.18,
-      "defBias": 0.9886,
-      "n": 3,
-      "lastUpdate": "2026-12-21"
+      "defBias": 0.9167,
+      "n": 4,
+      "lastUpdate": "2026-12-27"
     },
     "锡永": {
       "attBias": 0.85,
@@ -4157,6 +4157,7 @@
     "pl:2026-12-26|BD43",
     "pl:2026-12-26|BD45",
     "pl:2026-12-26|BD53",
+    "pl:2026-12-26|BD54",
     "pl:2026-12-26|BD6",
     "pl:2026-12-26|BD7",
     "pl:2026-12-26|BD9",
@@ -4686,13 +4687,16 @@
     "pll:2026-12-26T23:00:00+08:00|福尔柯克|邓迪联",
     "pll:2026-12-26T23:00:00+08:00|莱斯特城|AFC Wimbledon",
     "pll:2026-12-26T23:00:00+08:00|西汉姆联|诺维奇",
-    "pll:2026-12-27T00:15:00+08:00|US Avellino|Juve Stabia"
+    "pll:2026-12-27T00:15:00+08:00|US Avellino|Juve Stabia",
+    "pll:2026-12-27T01:15:00+08:00|旧海弗莱鲁汶|KVC Westerlo",
+    "pll:2026-12-27T01:30:00+08:00|赫尔城|利物浦",
+    "pll:2026-12-27T01:45:00+08:00|基尔马诺克|Rangers"
   ],
   "stats": {
-    "totalScored": 889,
-    "wdlHits": 425,
-    "wdlHitRate": 47.81,
-    "avgBrier": 0.6618,
+    "totalScored": 893,
+    "wdlHits": 426,
+    "wdlHitRate": 47.7,
+    "avgBrier": 0.6621,
     "teamsLearned": 627
   },
   "publicModelsRef": [
