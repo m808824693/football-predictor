@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-27 01:38",
+  "updatedAt": "2026-12-27 02:49",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -256,9 +256,9 @@
     },
     "US Avellino": {
       "attBias": 1.18,
-      "defBias": 1.0501,
-      "n": 3,
-      "lastUpdate": "2026-12-20"
+      "defBias": 0.9451,
+      "n": 4,
+      "lastUpdate": "2026-12-27"
     },
     "巴列卡诺": {
       "attBias": 1.18,
@@ -1731,10 +1731,10 @@
       "lastUpdate": "2026-12-21"
     },
     "Juve Stabia": {
-      "attBias": 0.8951,
+      "attBias": 0.85,
       "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "n": 3,
+      "lastUpdate": "2026-12-27"
     },
     "Padova": {
       "attBias": 1.0855,
@@ -4682,13 +4682,14 @@
     "pll:2026-12-26T23:00:00+08:00|牛津联|普利茅斯",
     "pll:2026-12-26T23:00:00+08:00|福尔柯克|邓迪联",
     "pll:2026-12-26T23:00:00+08:00|莱斯特城|AFC Wimbledon",
-    "pll:2026-12-26T23:00:00+08:00|西汉姆联|诺维奇"
+    "pll:2026-12-26T23:00:00+08:00|西汉姆联|诺维奇",
+    "pll:2026-12-27T00:15:00+08:00|US Avellino|Juve Stabia"
   ],
   "stats": {
-    "totalScored": 885,
-    "wdlHits": 424,
-    "wdlHitRate": 47.91,
-    "avgBrier": 0.6614,
+    "totalScored": 886,
+    "wdlHits": 425,
+    "wdlHitRate": 47.97,
+    "avgBrier": 0.661,
     "teamsLearned": 627
   },
   "publicModelsRef": [
