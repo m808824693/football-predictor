@@ -3,7 +3,7 @@ name: Sync OpenFootball, Elo, Football-Data & Odds Cache
 on:
   schedule:
     # 每天 UTC 05:30 自动同步（紧跟 openfootball 每日 05:00 UTC 更新）
-    - cron: '30 5 * * *'
+    - cron: '34 5 * * *'
   workflow_dispatch:
 
 permissions:
