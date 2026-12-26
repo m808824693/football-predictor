@@ -7,7 +7,7 @@ name: Hourly Site Auto-Check, Repair & Prediction Evolution
 # 4. 校验不可修改最底层核心逻辑（preflight_check.js），异常自动开 Issue 提醒。
 on:
   schedule:
-    - cron: "5 * * * *"
+    - cron: "9 * * * *"
   workflow_dispatch:
 
 permissions:
