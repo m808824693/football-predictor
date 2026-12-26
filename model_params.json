@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-27 02:49",
+  "updatedAt": "2026-12-27 03:42",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -405,10 +405,10 @@
       "lastUpdate": "2026-12-14"
     },
     "利物浦": {
-      "attBias": 1.0251,
-      "defBias": 1.1379,
-      "n": 6,
-      "lastUpdate": "2026-12-20"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 9,
+      "lastUpdate": "2026-12-27"
     },
     "FC Porto": {
       "attBias": 1.1211,
@@ -3279,10 +3279,10 @@
       "lastUpdate": "2026-12-21"
     },
     "赫尔城": {
-      "attBias": 0.9326,
-      "defBias": 1.1139,
-      "n": 4,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 7,
+      "lastUpdate": "2026-12-27"
     },
     "托特纳姆热刺": {
       "attBias": 0.9987,
@@ -4156,6 +4156,7 @@
     "pl:2026-12-26|BD3",
     "pl:2026-12-26|BD43",
     "pl:2026-12-26|BD45",
+    "pl:2026-12-26|BD53",
     "pl:2026-12-26|BD6",
     "pl:2026-12-26|BD7",
     "pl:2026-12-26|BD9",
@@ -4170,6 +4171,8 @@
     "pl:2026-12-26|周六010",
     "pl:2026-12-26|周六013",
     "pl:2026-12-26|周六015",
+    "pl:2026-12-26|周六016",
+    "pl:2026-12-27|BD53",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4686,10 +4689,10 @@
     "pll:2026-12-27T00:15:00+08:00|US Avellino|Juve Stabia"
   ],
   "stats": {
-    "totalScored": 886,
+    "totalScored": 889,
     "wdlHits": 425,
-    "wdlHitRate": 47.97,
-    "avgBrier": 0.661,
+    "wdlHitRate": 47.81,
+    "avgBrier": 0.6618,
     "teamsLearned": 627
   },
   "publicModelsRef": [
