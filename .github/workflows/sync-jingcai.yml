@@ -3,7 +3,7 @@ name: 竞彩数据自动同步
 # 每 5 分钟自动抓取竞彩赛程与赔率并提交 matches.json（GitHub 定时偶有数分钟延迟，属正常）
 on:
   schedule:
-    - cron: '*/2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
+    - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
   workflow_dispatch:
 
 permissions:
