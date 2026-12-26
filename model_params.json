@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-22 08:19",
+  "updatedAt": "2026-12-26 15:59",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -207,22 +207,22 @@
       "lastUpdate": "2026-12-21"
     },
     "FC GOA": {
-      "attBias": 1.0012,
-      "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-14"
+      "attBias": 1.0239,
+      "defBias": 1.1417,
+      "n": 3,
+      "lastUpdate": "2026-12-26"
     },
     "Mohun Bagan Super Giant": {
       "attBias": 0.85,
       "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-18"
+      "n": 3,
+      "lastUpdate": "2026-12-26"
     },
     "Bengaluru FC": {
-      "attBias": 1.0655,
-      "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-18"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-26"
     },
     "贝蒂斯": {
       "attBias": 0.8687,
@@ -633,10 +633,10 @@
       "lastUpdate": "2026-12-12"
     },
     "奥林匹亚科斯": {
-      "attBias": 1.1356,
-      "defBias": 1.062,
-      "n": 3,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.1018,
+      "defBias": 1.18,
+      "n": 4,
+      "lastUpdate": "2026-12-26"
     },
     "奥莫尼亚": {
       "attBias": 1.022,
@@ -1137,10 +1137,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Académico de Viseu": {
-      "attBias": 0.8887,
-      "defBias": 0.9703,
-      "n": 1,
-      "lastUpdate": "2026-12-12"
+      "attBias": 0.9724,
+      "defBias": 1.0106,
+      "n": 2,
+      "lastUpdate": "2026-12-26"
     },
     "Arouca": {
       "attBias": 1.0713,
@@ -1905,10 +1905,10 @@
       "lastUpdate": "2026-12-20"
     },
     "Leyton Orient": {
-      "attBias": 0.85,
-      "defBias": 0.9895,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "attBias": 1.013,
+      "defBias": 1.18,
+      "n": 3,
+      "lastUpdate": "2026-12-26"
     },
     "Luton Town": {
       "attBias": 0.85,
@@ -1923,10 +1923,10 @@
       "lastUpdate": "2026-12-20"
     },
     "Mansfield Town": {
-      "attBias": 1.0422,
+      "attBias": 1.18,
       "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "n": 3,
+      "lastUpdate": "2026-12-26"
     },
     "Wycombe Wanderers": {
       "attBias": 0.85,
@@ -2015,8 +2015,8 @@
     "Estoril": {
       "attBias": 1.18,
       "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "n": 2,
+      "lastUpdate": "2026-12-26"
     },
     "Iraklis": {
       "attBias": 1.0483,
@@ -2295,10 +2295,10 @@
       "lastUpdate": "2026-12-20"
     },
     "葡萄牙体育": {
-      "attBias": 1.18,
-      "defBias": 0.9,
-      "n": 1,
-      "lastUpdate": "2026-12-13"
+      "attBias": 1.1463,
+      "defBias": 0.99,
+      "n": 2,
+      "lastUpdate": "2026-12-26"
     },
     "Rosario Central": {
       "attBias": 0.85,
@@ -3117,10 +3117,10 @@
       "lastUpdate": "2026-12-21"
     },
     "雅典AEK": {
-      "attBias": 0.85,
+      "attBias": 1.1745,
       "defBias": 0.85,
-      "n": 4,
-      "lastUpdate": "2026-12-21"
+      "n": 5,
+      "lastUpdate": "2026-12-26"
     },
     "Volos NFC": {
       "attBias": 1.18,
@@ -3305,8 +3305,8 @@
     "Punjab FC": {
       "attBias": 0.85,
       "defBias": 0.85,
-      "n": 1,
-      "lastUpdate": "2026-12-15"
+      "n": 2,
+      "lastUpdate": "2026-12-26"
     },
     "Gaziantep FK": {
       "attBias": 1.18,
@@ -3346,9 +3346,9 @@
     },
     "Braga": {
       "attBias": 1.18,
-      "defBias": 1.0667,
-      "n": 1,
-      "lastUpdate": "2026-12-15"
+      "defBias": 1.1672,
+      "n": 2,
+      "lastUpdate": "2026-12-26"
     },
     "亚特兰大": {
       "attBias": 1.1571,
@@ -4611,22 +4611,28 @@
     "pll:2026-12-22T03:30:00+08:00|RC Celta Fortuna|Eldense",
     "pll:2026-12-22T04:00:00+08:00|切尔西|阿斯顿维拉",
     "pll:2026-12-22T04:00:00+08:00|毕尔巴鄂竞技|贝蒂斯",
-    "pll:2026-12-22T04:45:00+08:00|FC Famalicao|FC Porto"
+    "pll:2026-12-22T04:45:00+08:00|FC Famalicao|FC Porto",
+    "pll:2026-12-22T19:30:00+08:00|Bengaluru FC|Punjab FC",
+    "pll:2026-12-22T22:00:00+08:00|FC GOA|Mohun Bagan Super Giant",
+    "pll:2026-12-23T02:45:00+08:00|Braga|Académico de Viseu",
+    "pll:2026-12-23T03:45:00+08:00|Mansfield Town|Leyton Orient",
+    "pll:2026-12-23T04:45:00+08:00|葡萄牙体育|Estoril",
+    "pll:2026-12-24T02:00:00+08:00|奥林匹亚科斯|雅典AEK"
   ],
   "stats": {
-    "totalScored": 820,
-    "wdlHits": 401,
-    "wdlHitRate": 48.9,
-    "avgBrier": 0.6593,
+    "totalScored": 826,
+    "wdlHits": 404,
+    "wdlHitRate": 48.91,
+    "avgBrier": 0.6586,
     "teamsLearned": 626
   },
   "publicModelsRef": [
     "Hicruben/world-cup-2026-prediction-model",
     "Reymes/football-match-prediction",
     "berndAllmendinger/quantitative-sports-betting",
-    "qnicondavid/world-cup-predictor",
     "Genofldn/football-prediction",
-    "ohugonnot/golazo"
+    "ohugonnot/golazo",
+    "Xindaan/poisson-dor"
   ],
   "postCal": {
     "t": 0.4,
