@@ -1,0 +1,43 @@
+name: 足球资讯同步
+
+# 每天北京时间 09:00 / 20:00 抓 ESPN + BBC Sport + Sky Sports 生成 news.json
+# cron 为 UTC：01:03 / 12:03 UTC = 09:03 / 20:03 北京时间（错峰 3 分钟）
+on:
+  schedule:
+    - cron: '3 1,12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-news
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync news.json
+        run: python3 scripts/sync_news.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- news.json; then
+            echo "No news changes, skipping commit"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add news.json
+            git commit -m "news.json auto-sync"
+            git pull --rebase --autostash origin main
+            git push
+          fi
