@@ -4,7 +4,7 @@ name: Daily 00:01 Leisu & DS Coverage Check
 # 计算覆盖率并将缺失场次自动补齐至 leisu_ds_cache.json，确保覆盖率 >= 90%。
 on:
   schedule:
-    - cron: "1 16 * * *"
+    - cron: "3 16 * * *"
   workflow_dispatch:
 
 permissions:
