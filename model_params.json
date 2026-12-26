@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-26 18:41",
+  "updatedAt": "2026-12-26 19:40",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -1479,10 +1479,10 @@
       "lastUpdate": "2026-12-19"
     },
     "纽卡斯尔喷气机": {
-      "attBias": 0.85,
+      "attBias": 0.89,
       "defBias": 1.18,
-      "n": 7,
-      "lastUpdate": "2026-12-20"
+      "n": 8,
+      "lastUpdate": "2026-12-26"
     },
     "帕德博恩": {
       "attBias": 0.85,
@@ -2596,9 +2596,9 @@
     },
     "Western Sydney Wanderers FC": {
       "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-19"
+      "defBias": 0.89,
+      "n": 3,
+      "lastUpdate": "2026-12-26"
     },
     "Kocaelispor": {
       "attBias": 1.18,
@@ -4617,13 +4617,14 @@
     "pll:2026-12-23T02:45:00+08:00|Braga|Académico de Viseu",
     "pll:2026-12-23T03:45:00+08:00|Mansfield Town|Leyton Orient",
     "pll:2026-12-23T04:45:00+08:00|葡萄牙体育|Estoril",
-    "pll:2026-12-24T02:00:00+08:00|奥林匹亚科斯|雅典AEK"
+    "pll:2026-12-24T02:00:00+08:00|奥林匹亚科斯|雅典AEK",
+    "pll:2026-12-26T16:40:00+08:00|Western Sydney Wanderers FC|纽卡斯尔喷气机"
   ],
   "stats": {
-    "totalScored": 826,
-    "wdlHits": 404,
-    "wdlHitRate": 48.91,
-    "avgBrier": 0.6586,
+    "totalScored": 827,
+    "wdlHits": 405,
+    "wdlHitRate": 48.97,
+    "avgBrier": 0.6582,
     "teamsLearned": 626
   },
   "publicModelsRef": [
