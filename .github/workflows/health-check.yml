@@ -4,7 +4,7 @@ name: Site Health Check
 # 异常时自动在仓库开 Issue 提醒（GitHub 会发邮件/App 推送）；恢复后自动关 Issue。
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/7，37 * * * *"
   workflow_dispatch:
 
 permissions:
