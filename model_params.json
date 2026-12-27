@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-28 01:39",
+  "updatedAt": "2026-12-28 02:49",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -279,10 +279,10 @@
       "lastUpdate": "2026-12-28"
     },
     "Cesena": {
-      "attBias": 0.85,
-      "defBias": 1.0968,
-      "n": 3,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.8605,
+      "defBias": 0.9871,
+      "n": 4,
+      "lastUpdate": "2026-12-28"
     },
     "卡坦扎罗": {
       "attBias": 0.85,
@@ -1263,9 +1263,9 @@
       "lastUpdate": "2026-12-13"
     },
     "圣克拉拉": {
-      "attBias": 0.9851,
-      "defBias": 1.062,
-      "n": 4,
+      "attBias": 1.117,
+      "defBias": 0.9558,
+      "n": 5,
       "lastUpdate": "2026-12-28"
     },
     "莱切": {
@@ -1755,10 +1755,10 @@
       "lastUpdate": "2026-12-28"
     },
     "Pisa": {
-      "attBias": 1.0483,
-      "defBias": 0.9552,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.9435,
+      "defBias": 0.967,
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "Ascoli": {
       "attBias": 0.9178,
@@ -2943,9 +2943,9 @@
       "lastUpdate": "2026-12-22"
     },
     "阿马多拉之星": {
-      "attBias": 0.8699,
+      "attBias": 0.85,
       "defBias": 1.18,
-      "n": 5,
+      "n": 6,
       "lastUpdate": "2026-12-28"
     },
     "卡萨皮亚": {
@@ -4716,13 +4716,15 @@
     "pll:2026-12-27T22:00:00+08:00|Virtus Entella|Benevento",
     "pll:2026-12-27T22:00:00+08:00|卡坦扎罗|恩波利",
     "pll:2026-12-27T22:00:00+08:00|考文垂|切尔西",
-    "pll:2026-12-27T23:00:00+08:00|亨克|Lommel SK"
+    "pll:2026-12-27T23:00:00+08:00|亨克|Lommel SK",
+    "pll:2026-12-27T23:30:00+08:00|圣克拉拉|阿马多拉之星",
+    "pll:2026-12-28T00:15:00+08:00|Cesena|Pisa"
   ],
   "stats": {
-    "totalScored": 919,
-    "wdlHits": 434,
-    "wdlHitRate": 47.23,
-    "avgBrier": 0.6635,
+    "totalScored": 921,
+    "wdlHits": 436,
+    "wdlHitRate": 47.34,
+    "avgBrier": 0.663,
     "teamsLearned": 627
   },
   "publicModelsRef": [
