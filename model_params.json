@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-28 00:44",
+  "updatedAt": "2026-12-28 01:39",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -1263,10 +1263,10 @@
       "lastUpdate": "2026-12-13"
     },
     "圣克拉拉": {
-      "attBias": 0.8634,
-      "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-21"
+      "attBias": 0.9851,
+      "defBias": 1.062,
+      "n": 4,
+      "lastUpdate": "2026-12-28"
     },
     "莱切": {
       "attBias": 0.85,
@@ -1846,9 +1846,9 @@
     },
     "Lommel SK": {
       "attBias": 1.18,
-      "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "基尔马诺克": {
       "attBias": 0.85,
@@ -2943,10 +2943,10 @@
       "lastUpdate": "2026-12-22"
     },
     "阿马多拉之星": {
-      "attBias": 0.9665,
-      "defBias": 1.0966,
-      "n": 4,
-      "lastUpdate": "2026-12-21"
+      "attBias": 0.8699,
+      "defBias": 1.18,
+      "n": 5,
+      "lastUpdate": "2026-12-28"
     },
     "卡萨皮亚": {
       "attBias": 1.0226,
@@ -3633,10 +3633,10 @@
       "lastUpdate": "2026-12-21"
     },
     "亨克": {
-      "attBias": 1.18,
-      "defBias": 0.9308,
-      "n": 1,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.85,
+      "defBias": 0.9336,
+      "n": 2,
+      "lastUpdate": "2026-12-28"
     },
     "马拉加": {
       "attBias": 1.18,
@@ -4182,6 +4182,7 @@
     "pl:2026-12-27|BD62",
     "pl:2026-12-27|BD63",
     "pl:2026-12-27|BD65",
+    "pl:2026-12-27|BD72",
     "pl:2026-12-27|周日003",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
@@ -4714,12 +4715,13 @@
     "pll:2026-12-27T22:00:00+08:00|Sudtirol|Carrarese",
     "pll:2026-12-27T22:00:00+08:00|Virtus Entella|Benevento",
     "pll:2026-12-27T22:00:00+08:00|卡坦扎罗|恩波利",
-    "pll:2026-12-27T22:00:00+08:00|考文垂|切尔西"
+    "pll:2026-12-27T22:00:00+08:00|考文垂|切尔西",
+    "pll:2026-12-27T23:00:00+08:00|亨克|Lommel SK"
   ],
   "stats": {
-    "totalScored": 917,
-    "wdlHits": 433,
-    "wdlHitRate": 47.22,
+    "totalScored": 919,
+    "wdlHits": 434,
+    "wdlHitRate": 47.23,
     "avgBrier": 0.6635,
     "teamsLearned": 627
   },
