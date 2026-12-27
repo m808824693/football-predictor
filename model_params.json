@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-28 03:43",
+  "updatedAt": "2026-12-28 04:42",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -2097,9 +2097,9 @@
       "lastUpdate": "2026-12-27"
     },
     "安特卫普": {
-      "attBias": 0.937,
-      "defBias": 0.9757,
-      "n": 5,
+      "attBias": 0.85,
+      "defBias": 0.9517,
+      "n": 6,
       "lastUpdate": "2026-12-28"
     },
     "曼城": {
@@ -3165,10 +3165,10 @@
       "lastUpdate": "2026-12-20"
     },
     "KAA Gent": {
-      "attBias": 0.8712,
-      "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-21"
+      "attBias": 0.85,
+      "defBias": 1.062,
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "Sint-Truidense": {
       "attBias": 1.18,
@@ -4722,13 +4722,14 @@
     "pll:2026-12-27T23:00:00+08:00|亨克|Lommel SK",
     "pll:2026-12-27T23:30:00+08:00|圣克拉拉|阿马多拉之星",
     "pll:2026-12-28T00:15:00+08:00|Cesena|Pisa",
-    "pll:2026-12-28T00:30:00+08:00|曼联|Nottingham Forest"
+    "pll:2026-12-28T00:30:00+08:00|曼联|Nottingham Forest",
+    "pll:2026-12-28T01:30:00+08:00|KAA Gent|安特卫普"
   ],
   "stats": {
-    "totalScored": 925,
-    "wdlHits": 440,
-    "wdlHitRate": 47.57,
-    "avgBrier": 0.6622,
+    "totalScored": 926,
+    "wdlHits": 441,
+    "wdlHitRate": 47.62,
+    "avgBrier": 0.6618,
     "teamsLearned": 627
   },
   "publicModelsRef": [
