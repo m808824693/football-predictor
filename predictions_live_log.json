@@ -22589,7 +22589,13 @@
    "modelVer": "20261226-205",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798271938475,
-   "scored": false
+   "scored": true,
+   "actualScore": "2:0",
+   "actualResult": "H",
+   "hit": true,
+   "rqHit": false,
+   "brier": 0.4556,
+   "scoredAt": 1798400562499
   },
   {
    "kickoffISO": "2026-12-28T01:30:00+08:00",
@@ -23052,8 +23058,92 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798397320183,
    "scored": false
+  },
+  {
+   "kickoffISO": "2026-12-30T03:30:00+08:00",
+   "date": "2026-12-30",
+   "league": "英超",
+   "leagueSlug": "eng.1",
+   "home": "赫尔城",
+   "away": "利兹联",
+   "homeEn": "Hull City",
+   "awayEn": "Leeds United",
+   "espnHomeId": 306,
+   "espnAwayId": 357,
+   "espnEventId": 401879190,
+   "pH": 47.5,
+   "pD": 28.3,
+   "pA": 24.2,
+   "pick": "H",
+   "tier": "高置信",
+   "rawProbs": [
+    59.7,
+    25.9,
+    14.4
+   ],
+   "rq": -1,
+   "rqModel": true,
+   "rqPH": 35.4,
+   "rqPD": 24.3,
+   "rqPA": 40.3,
+   "rqPick": "A",
+   "ou25": 38.3,
+   "btts": 31.8,
+   "topScores": [
+    "1:0",
+    "0:0",
+    "2:0"
+   ],
+   "lamH": 1.27,
+   "lamA": 0.31,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798400562499,
+   "scored": false
+  },
+  {
+   "kickoffISO": "2026-12-30T03:30:00+08:00",
+   "date": "2026-12-30",
+   "league": "英超",
+   "leagueSlug": "eng.1",
+   "home": "托特纳姆热刺",
+   "away": "布莱顿",
+   "homeEn": "Tottenham Hotspur",
+   "awayEn": "Brighton & Hove Albion",
+   "espnHomeId": 367,
+   "espnAwayId": 331,
+   "espnEventId": 401879186,
+   "pH": 38.1,
+   "pD": 32.5,
+   "pA": 29.4,
+   "pick": "H",
+   "tier": "胶着/谨慎",
+   "rawProbs": [
+    36.4,
+    38.8,
+    24.8
+   ],
+   "rq": 0,
+   "rqModel": true,
+   "rqPH": 36.4,
+   "rqPD": 38.8,
+   "rqPA": 24.8,
+   "rqPick": "D",
+   "ou25": 19.1,
+   "btts": 23.3,
+   "topScores": [
+    "0:0",
+    "1:0",
+    "0:1"
+   ],
+   "lamH": 0.51,
+   "lamA": 0.33,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798400562499,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-28 02:48",
+ "generatedAt": "2026-12-28 03:42",
  "modelVer": "20261226-205"
 }
