@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-28 04:42",
+  "updatedAt": "2026-12-28 05:39",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -27,10 +27,10 @@
       "lastUpdate": "2026-12-12"
     },
     "水晶宫": {
-      "attBias": 1.18,
-      "defBias": 1.0372,
-      "n": 10,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.0581,
+      "defBias": 0.85,
+      "n": 15,
+      "lastUpdate": "2026-12-28"
     },
     "安德莱赫特": {
       "attBias": 1.18,
@@ -249,10 +249,10 @@
       "lastUpdate": "2026-12-12"
     },
     "维罗纳": {
-      "attBias": 1.013,
-      "defBias": 1.1354,
-      "n": 3,
-      "lastUpdate": "2026-12-19"
+      "attBias": 1.18,
+      "defBias": 1.18,
+      "n": 4,
+      "lastUpdate": "2026-12-28"
     },
     "US Avellino": {
       "attBias": 1.18,
@@ -357,10 +357,10 @@
       "lastUpdate": "2026-12-27"
     },
     "阿森纳": {
-      "attBias": 1.1463,
-      "defBias": 1.18,
-      "n": 8,
-      "lastUpdate": "2026-12-21"
+      "attBias": 0.85,
+      "defBias": 1.0581,
+      "n": 13,
+      "lastUpdate": "2026-12-28"
     },
     "皇家马德里": {
       "attBias": 1.1788,
@@ -2151,10 +2151,10 @@
       "lastUpdate": "2026-12-22"
     },
     "Sampdoria": {
-      "attBias": 0.85,
+      "attBias": 0.9327,
       "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "Vicenza": {
       "attBias": 1.18,
@@ -2247,10 +2247,10 @@
       "lastUpdate": "2026-12-27"
     },
     "Zulte-Waregem": {
-      "attBias": 1.18,
-      "defBias": 1.0473,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "attBias": 1.1187,
+      "defBias": 1.0254,
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "标准列日": {
       "attBias": 0.85,
@@ -3147,10 +3147,10 @@
       "lastUpdate": "2026-12-20"
     },
     "KV Mechelen": {
-      "attBias": 1.18,
+      "attBias": 1.1553,
       "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "Vitória de Guimaraes": {
       "attBias": 1.18,
@@ -4163,6 +4163,7 @@
     "pl:2026-12-26|BD63",
     "pl:2026-12-26|BD7",
     "pl:2026-12-26|BD75",
+    "pl:2026-12-26|BD78",
     "pl:2026-12-26|BD9",
     "pl:2026-12-26|周六002",
     "pl:2026-12-26|周六003",
@@ -4185,8 +4186,11 @@
     "pl:2026-12-27|BD65",
     "pl:2026-12-27|BD72",
     "pl:2026-12-27|BD75",
+    "pl:2026-12-27|BD78",
     "pl:2026-12-27|周日003",
     "pl:2026-12-27|周日005",
+    "pl:2026-12-27|周日006",
+    "pl:2026-12-28|BD78",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4723,13 +4727,16 @@
     "pll:2026-12-27T23:30:00+08:00|圣克拉拉|阿马多拉之星",
     "pll:2026-12-28T00:15:00+08:00|Cesena|Pisa",
     "pll:2026-12-28T00:30:00+08:00|曼联|Nottingham Forest",
-    "pll:2026-12-28T01:30:00+08:00|KAA Gent|安特卫普"
+    "pll:2026-12-28T01:30:00+08:00|KAA Gent|安特卫普",
+    "pll:2026-12-28T02:15:00+08:00|KV Mechelen|Zulte-Waregem",
+    "pll:2026-12-28T02:30:00+08:00|Sampdoria|维罗纳",
+    "pll:2026-12-28T03:00:00+08:00|水晶宫|阿森纳"
   ],
   "stats": {
-    "totalScored": 926,
-    "wdlHits": 441,
-    "wdlHitRate": 47.62,
-    "avgBrier": 0.6618,
+    "totalScored": 933,
+    "wdlHits": 442,
+    "wdlHitRate": 47.37,
+    "avgBrier": 0.6629,
     "teamsLearned": 627
   },
   "publicModelsRef": [
