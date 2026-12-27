@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-27 21:51",
+  "updatedAt": "2026-12-27 22:42",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -309,10 +309,10 @@
       "lastUpdate": "2026-12-20"
     },
     "巴勒莫": {
-      "attBias": 0.8662,
+      "attBias": 1.18,
       "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-21"
+      "n": 4,
+      "lastUpdate": "2026-12-27"
     },
     "Cremonese": {
       "attBias": 1.18,
@@ -2475,10 +2475,10 @@
       "lastUpdate": "2026-12-27"
     },
     "哈茨": {
-      "attBias": 0.9037,
-      "defBias": 1.18,
-      "n": 6,
-      "lastUpdate": "2026-12-21"
+      "attBias": 0.85,
+      "defBias": 0.9558,
+      "n": 8,
+      "lastUpdate": "2026-12-27"
     },
     "马瑟韦尔": {
       "attBias": 1.18,
@@ -3183,10 +3183,10 @@
       "lastUpdate": "2026-12-19"
     },
     "Modena": {
-      "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.9571,
+      "defBias": 1.18,
+      "n": 3,
+      "lastUpdate": "2026-12-27"
     },
     "Ajax Amsterdam": {
       "attBias": 0.85,
@@ -3531,10 +3531,10 @@
       "lastUpdate": "2026-12-20"
     },
     "希伯尼安": {
-      "attBias": 0.9956,
-      "defBias": 0.9609,
-      "n": 1,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-27"
     },
     "St Johnstone": {
       "attBias": 0.8592,
@@ -4176,6 +4176,7 @@
     "pl:2026-12-26|周六017",
     "pl:2026-12-27|BD53",
     "pl:2026-12-27|BD54",
+    "pl:2026-12-27|BD61",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4697,13 +4698,15 @@
     "pll:2026-12-27T03:45:00+08:00|标准列日|Union St.-Gilloise",
     "pll:2026-12-27T04:00:00+08:00|纽卡斯尔联|曼城",
     "pll:2026-12-27T15:00:00+08:00|Melbourne City FC|Auckland FC",
-    "pll:2026-12-27T17:00:00+08:00|Adelaide United FC|Central Coast Mariners FC"
+    "pll:2026-12-27T17:00:00+08:00|Adelaide United FC|Central Coast Mariners FC",
+    "pll:2026-12-27T19:30:00+08:00|Modena|巴勒莫",
+    "pll:2026-12-27T20:00:00+08:00|哈茨|希伯尼安"
   ],
   "stats": {
-    "totalScored": 900,
-    "wdlHits": 429,
-    "wdlHitRate": 47.67,
-    "avgBrier": 0.6618,
+    "totalScored": 903,
+    "wdlHits": 431,
+    "wdlHitRate": 47.73,
+    "avgBrier": 0.6617,
     "teamsLearned": 627
   },
   "publicModelsRef": [
