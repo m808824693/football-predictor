@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-27 22:42",
+  "updatedAt": "2026-12-27 23:41",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -34,9 +34,9 @@
     },
     "安德莱赫特": {
       "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 4,
-      "lastUpdate": "2026-12-21"
+      "defBias": 1.18,
+      "n": 6,
+      "lastUpdate": "2026-12-27"
     },
     "霍芬海姆": {
       "attBias": 1.18,
@@ -573,10 +573,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Anderlecht": {
-      "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-21"
+      "attBias": 0.9946,
+      "defBias": 1.18,
+      "n": 4,
+      "lastUpdate": "2026-12-27"
     },
     "TSG Hoffenheim": {
       "attBias": 1.18,
@@ -2913,10 +2913,10 @@
       "lastUpdate": "2026-12-18"
     },
     "圣图尔登": {
-      "attBias": 0.85,
+      "attBias": 1.18,
       "defBias": 1.18,
-      "n": 6,
-      "lastUpdate": "2026-12-19"
+      "n": 8,
+      "lastUpdate": "2026-12-27"
     },
     "云达不莱梅": {
       "attBias": 0.85,
@@ -3172,9 +3172,9 @@
     },
     "Sint-Truidense": {
       "attBias": 1.18,
-      "defBias": 0.8783,
-      "n": 2,
-      "lastUpdate": "2026-12-21"
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-27"
     },
     "Werder Bremen": {
       "attBias": 0.85,
@@ -4159,6 +4159,7 @@
     "pl:2026-12-26|BD53",
     "pl:2026-12-26|BD54",
     "pl:2026-12-26|BD6",
+    "pl:2026-12-26|BD62",
     "pl:2026-12-26|BD7",
     "pl:2026-12-26|BD9",
     "pl:2026-12-26|周六002",
@@ -4177,6 +4178,7 @@
     "pl:2026-12-27|BD53",
     "pl:2026-12-27|BD54",
     "pl:2026-12-27|BD61",
+    "pl:2026-12-27|BD62",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4700,13 +4702,14 @@
     "pll:2026-12-27T15:00:00+08:00|Melbourne City FC|Auckland FC",
     "pll:2026-12-27T17:00:00+08:00|Adelaide United FC|Central Coast Mariners FC",
     "pll:2026-12-27T19:30:00+08:00|Modena|巴勒莫",
-    "pll:2026-12-27T20:00:00+08:00|哈茨|希伯尼安"
+    "pll:2026-12-27T20:00:00+08:00|哈茨|希伯尼安",
+    "pll:2026-12-27T20:30:00+08:00|Anderlecht|Sint-Truidense"
   ],
   "stats": {
-    "totalScored": 903,
+    "totalScored": 906,
     "wdlHits": 431,
-    "wdlHitRate": 47.73,
-    "avgBrier": 0.6617,
+    "wdlHitRate": 47.57,
+    "avgBrier": 0.6626,
     "teamsLearned": 627
   },
   "publicModelsRef": [
