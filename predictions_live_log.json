@@ -21869,7 +21869,13 @@
    "modelVer": "20261226-205",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798271938475,
-   "scored": false
+   "scored": true,
+   "actualScore": "3:0",
+   "actualResult": "H",
+   "hit": true,
+   "rqHit": false,
+   "brier": 0.4664,
+   "scoredAt": 1798364716170
   },
   {
    "kickoffISO": "2026-12-27T17:00:00+08:00",
@@ -22836,8 +22842,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798321149421,
    "scored": false
+  },
+  {
+   "kickoffISO": "2026-12-29T16:45:00+08:00",
+   "date": "2026-12-29",
+   "league": "澳超",
+   "leagueSlug": "aus.1",
+   "home": "墨尔本胜利",
+   "away": "惠灵顿凤凰",
+   "homeEn": "Melbourne Victory",
+   "awayEn": "Wellington Phoenix",
+   "espnHomeId": 5328,
+   "espnAwayId": 8352,
+   "espnEventId": 401892112,
+   "pH": 28.8,
+   "pD": 27.7,
+   "pA": 43.5,
+   "pick": "A",
+   "tier": "中置信",
+   "rawProbs": [
+    16.4,
+    23.7,
+    59.9
+   ],
+   "rq": 1,
+   "rqModel": true,
+   "rqPH": 40.1,
+   "rqPD": 22.7,
+   "rqPA": 37.2,
+   "rqPick": "H",
+   "ou25": 45.8,
+   "btts": 38.6,
+   "topScores": [
+    "0:1",
+    "0:0",
+    "0:2"
+   ],
+   "lamH": 0.43,
+   "lamA": 1.45,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798364716170,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-27 06:40",
+ "generatedAt": "2026-12-27 17:45",
  "modelVer": "20261226-205"
 }

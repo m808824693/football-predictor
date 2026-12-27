@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-27 15:58",
+  "updatedAt": "2026-12-27 17:45",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -795,10 +795,10 @@
       "lastUpdate": "2026-12-19"
     },
     "Melbourne City FC": {
-      "attBias": 0.85,
+      "attBias": 0.9205,
       "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-19"
+      "n": 3,
+      "lastUpdate": "2026-12-27"
     },
     "Al Qadsiah": {
       "attBias": 1.1089,
@@ -1149,10 +1149,10 @@
       "lastUpdate": "2026-12-20"
     },
     "Auckland FC": {
-      "attBias": 1.1414,
-      "defBias": 0.9227,
-      "n": 2,
-      "lastUpdate": "2026-12-19"
+      "attBias": 1.0273,
+      "defBias": 0.9992,
+      "n": 3,
+      "lastUpdate": "2026-12-27"
     },
     "Sydney FC": {
       "attBias": 1.1669,
@@ -4694,13 +4694,14 @@
     "pll:2026-12-27T01:45:00+08:00|基尔马诺克|Rangers",
     "pll:2026-12-27T03:45:00+08:00|RAAL La Louvière|Waasland-Beveren",
     "pll:2026-12-27T03:45:00+08:00|标准列日|Union St.-Gilloise",
-    "pll:2026-12-27T04:00:00+08:00|纽卡斯尔联|曼城"
+    "pll:2026-12-27T04:00:00+08:00|纽卡斯尔联|曼城",
+    "pll:2026-12-27T15:00:00+08:00|Melbourne City FC|Auckland FC"
   ],
   "stats": {
-    "totalScored": 897,
-    "wdlHits": 427,
-    "wdlHitRate": 47.6,
-    "avgBrier": 0.6622,
+    "totalScored": 898,
+    "wdlHits": 428,
+    "wdlHitRate": 47.66,
+    "avgBrier": 0.6619,
     "teamsLearned": 627
   },
   "publicModelsRef": [
