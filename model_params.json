@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-27 18:41",
+  "updatedAt": "2026-12-27 19:45",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -777,10 +777,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Adelaide United FC": {
-      "attBias": 0.8881,
-      "defBias": 0.9036,
-      "n": 3,
-      "lastUpdate": "2026-12-20"
+      "attBias": 1.0437,
+      "defBias": 0.85,
+      "n": 4,
+      "lastUpdate": "2026-12-27"
     },
     "Macarthur FC": {
       "attBias": 0.9364,
@@ -1185,10 +1185,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Central Coast Mariners FC": {
-      "attBias": 1.18,
-      "defBias": 0.936,
-      "n": 2,
-      "lastUpdate": "2026-12-22"
+      "attBias": 1.062,
+      "defBias": 1.1,
+      "n": 3,
+      "lastUpdate": "2026-12-27"
     },
     "Brisbane Roar FC": {
       "attBias": 0.85,
@@ -4695,12 +4695,13 @@
     "pll:2026-12-27T03:45:00+08:00|RAAL La Louvière|Waasland-Beveren",
     "pll:2026-12-27T03:45:00+08:00|标准列日|Union St.-Gilloise",
     "pll:2026-12-27T04:00:00+08:00|纽卡斯尔联|曼城",
-    "pll:2026-12-27T15:00:00+08:00|Melbourne City FC|Auckland FC"
+    "pll:2026-12-27T15:00:00+08:00|Melbourne City FC|Auckland FC",
+    "pll:2026-12-27T17:00:00+08:00|Adelaide United FC|Central Coast Mariners FC"
   ],
   "stats": {
-    "totalScored": 898,
-    "wdlHits": 428,
-    "wdlHitRate": 47.66,
+    "totalScored": 899,
+    "wdlHits": 429,
+    "wdlHitRate": 47.72,
     "avgBrier": 0.6619,
     "teamsLearned": 627
   },
