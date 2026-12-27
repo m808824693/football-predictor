@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-27 23:41",
+  "updatedAt": "2026-12-28 00:44",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -273,10 +273,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Arezzo": {
-      "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.0085,
+      "defBias": 1.18,
+      "n": 4,
+      "lastUpdate": "2026-12-28"
     },
     "Cesena": {
       "attBias": 0.85,
@@ -286,27 +286,27 @@
     },
     "卡坦扎罗": {
       "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-21"
+      "defBias": 0.85,
+      "n": 5,
+      "lastUpdate": "2026-12-28"
     },
     "Virtus Entella": {
       "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-21"
+      "defBias": 1.062,
+      "n": 4,
+      "lastUpdate": "2026-12-28"
     },
     "恩波利": {
-      "attBias": 1.18,
+      "attBias": 0.85,
       "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-20"
+      "n": 5,
+      "lastUpdate": "2026-12-28"
     },
     "Sudtirol": {
-      "attBias": 1.1124,
-      "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 4,
+      "lastUpdate": "2026-12-28"
     },
     "巴勒莫": {
       "attBias": 1.18,
@@ -315,10 +315,10 @@
       "lastUpdate": "2026-12-27"
     },
     "Cremonese": {
-      "attBias": 1.18,
+      "attBias": 0.9978,
       "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-19"
+      "n": 4,
+      "lastUpdate": "2026-12-28"
     },
     "德比郡": {
       "attBias": 1.18,
@@ -1515,10 +1515,10 @@
       "lastUpdate": "2026-12-27"
     },
     "切尔西": {
-      "attBias": 0.85,
-      "defBias": 1.1463,
-      "n": 9,
-      "lastUpdate": "2026-12-22"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 13,
+      "lastUpdate": "2026-12-28"
     },
     "门兴格拉德巴赫": {
       "attBias": 1.163,
@@ -1737,22 +1737,22 @@
       "lastUpdate": "2026-12-27"
     },
     "Padova": {
-      "attBias": 1.0855,
-      "defBias": 0.8883,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.9769,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "Mantova": {
-      "attBias": 0.9467,
-      "defBias": 1.0076,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.8994,
+      "defBias": 0.9068,
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "Benevento": {
-      "attBias": 1.18,
-      "defBias": 1.0483,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "attBias": 1.062,
+      "defBias": 1.0346,
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "Pisa": {
       "attBias": 1.0483,
@@ -1761,10 +1761,10 @@
       "lastUpdate": "2026-12-20"
     },
     "Ascoli": {
-      "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.9178,
+      "defBias": 0.9978,
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "Inter Kashi": {
       "attBias": 0.85,
@@ -2157,10 +2157,10 @@
       "lastUpdate": "2026-12-20"
     },
     "Vicenza": {
-      "attBias": 0.9009,
-      "defBias": 0.9315,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "Rapid Vienna": {
       "attBias": 1.0504,
@@ -2763,10 +2763,10 @@
       "lastUpdate": "2026-12-14"
     },
     "Carrarese": {
-      "attBias": 1.0501,
-      "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2026-12-28"
     },
     "Mainz": {
       "attBias": 0.9884,
@@ -2871,10 +2871,10 @@
       "lastUpdate": "2026-12-14"
     },
     "考文垂": {
-      "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 8,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 12,
+      "lastUpdate": "2026-12-28"
     },
     "阿斯顿维拉": {
       "attBias": 1.18,
@@ -4160,6 +4160,7 @@
     "pl:2026-12-26|BD54",
     "pl:2026-12-26|BD6",
     "pl:2026-12-26|BD62",
+    "pl:2026-12-26|BD63",
     "pl:2026-12-26|BD7",
     "pl:2026-12-26|BD9",
     "pl:2026-12-26|周六002",
@@ -4179,6 +4180,9 @@
     "pl:2026-12-27|BD54",
     "pl:2026-12-27|BD61",
     "pl:2026-12-27|BD62",
+    "pl:2026-12-27|BD63",
+    "pl:2026-12-27|BD65",
+    "pl:2026-12-27|周日003",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4703,13 +4707,20 @@
     "pll:2026-12-27T17:00:00+08:00|Adelaide United FC|Central Coast Mariners FC",
     "pll:2026-12-27T19:30:00+08:00|Modena|巴勒莫",
     "pll:2026-12-27T20:00:00+08:00|哈茨|希伯尼安",
-    "pll:2026-12-27T20:30:00+08:00|Anderlecht|Sint-Truidense"
+    "pll:2026-12-27T20:30:00+08:00|Anderlecht|Sint-Truidense",
+    "pll:2026-12-27T22:00:00+08:00|Arezzo|Vicenza",
+    "pll:2026-12-27T22:00:00+08:00|Cremonese|Ascoli",
+    "pll:2026-12-27T22:00:00+08:00|Mantova|Padova",
+    "pll:2026-12-27T22:00:00+08:00|Sudtirol|Carrarese",
+    "pll:2026-12-27T22:00:00+08:00|Virtus Entella|Benevento",
+    "pll:2026-12-27T22:00:00+08:00|卡坦扎罗|恩波利",
+    "pll:2026-12-27T22:00:00+08:00|考文垂|切尔西"
   ],
   "stats": {
-    "totalScored": 906,
-    "wdlHits": 431,
-    "wdlHitRate": 47.57,
-    "avgBrier": 0.6626,
+    "totalScored": 917,
+    "wdlHits": 433,
+    "wdlHitRate": 47.22,
+    "avgBrier": 0.6635,
     "teamsLearned": 627
   },
   "publicModelsRef": [
