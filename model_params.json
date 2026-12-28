@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-29 06:48",
+  "updatedAt": "2026-12-29 07:46",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -411,10 +411,10 @@
       "lastUpdate": "2026-12-27"
     },
     "FC Porto": {
-      "attBias": 1.1211,
+      "attBias": 1.1331,
       "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-22"
+      "n": 4,
+      "lastUpdate": "2026-12-29"
     },
     "PSV埃因霍温": {
       "attBias": 0.9422,
@@ -2997,10 +2997,10 @@
       "lastUpdate": "2026-12-20"
     },
     "C.D. Nacional": {
-      "attBias": 1.0299,
-      "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.0784,
+      "defBias": 0.8591,
+      "n": 3,
+      "lastUpdate": "2026-12-29"
     },
     "摩雷伦斯": {
       "attBias": 0.9279,
@@ -4741,13 +4741,14 @@
     "pll:2026-12-28T03:00:00+08:00|水晶宫|阿森纳",
     "pll:2026-12-28T16:00:00+08:00|Sydney FC|麦克阿瑟FC",
     "pll:2026-12-29T02:00:00+08:00|Maritimo|Braga",
-    "pll:2026-12-29T02:45:00+08:00|吉尔维森特|Arouca"
+    "pll:2026-12-29T02:45:00+08:00|吉尔维森特|Arouca",
+    "pll:2026-12-29T04:45:00+08:00|FC Porto|C.D. Nacional"
   ],
   "stats": {
-    "totalScored": 938,
-    "wdlHits": 444,
-    "wdlHitRate": 47.33,
-    "avgBrier": 0.663,
+    "totalScored": 939,
+    "wdlHits": 445,
+    "wdlHitRate": 47.39,
+    "avgBrier": 0.6627,
     "teamsLearned": 628
   },
   "publicModelsRef": [
