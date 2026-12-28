@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-28 21:06",
+  "updatedAt": "2026-12-28 22:16",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -2098,8 +2098,8 @@
     },
     "安特卫普": {
       "attBias": 0.85,
-      "defBias": 0.9517,
-      "n": 6,
+      "defBias": 1.0206,
+      "n": 7,
       "lastUpdate": "2026-12-28"
     },
     "曼城": {
@@ -2909,7 +2909,7 @@
     "根特": {
       "attBias": 1.18,
       "defBias": 0.85,
-      "n": 9,
+      "n": 10,
       "lastUpdate": "2026-12-28"
     },
     "圣图尔登": {
@@ -4190,6 +4190,7 @@
     "pl:2026-12-27|周日003",
     "pl:2026-12-27|周日005",
     "pl:2026-12-27|周日006",
+    "pl:2026-12-28|BD75",
     "pl:2026-12-28|BD78",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
@@ -4734,10 +4735,10 @@
     "pll:2026-12-28T16:00:00+08:00|Sydney FC|麦克阿瑟FC"
   ],
   "stats": {
-    "totalScored": 934,
-    "wdlHits": 442,
-    "wdlHitRate": 47.32,
-    "avgBrier": 0.6631,
+    "totalScored": 935,
+    "wdlHits": 443,
+    "wdlHitRate": 47.38,
+    "avgBrier": 0.6629,
     "teamsLearned": 627
   },
   "publicModelsRef": [
