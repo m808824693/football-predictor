@@ -22925,7 +22925,13 @@
    "modelVer": "20261226-205",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798310910155,
-   "scored": false
+   "scored": true,
+   "actualScore": "1:1",
+   "actualResult": "D",
+   "hit": false,
+   "rqHit": false,
+   "brier": 0.8109,
+   "scoredAt": 1798494289833
   },
   {
    "kickoffISO": "2026-12-29T04:45:00+08:00",
@@ -24860,6 +24866,6 @@
    "scored": false
   }
  ],
- "generatedAt": "2026-12-29 04:48",
+ "generatedAt": "2026-12-29 05:44",
  "modelVer": "20261226-205"
 }
