@@ -24216,8 +24216,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798407532063,
    "scored": false
+  },
+  {
+   "kickoffISO": "2026-12-30T16:40:00+08:00",
+   "date": "2026-12-30",
+   "league": "澳超",
+   "leagueSlug": "aus.1",
+   "home": "Brisbane Roar FC",
+   "away": "Perth Glory FC",
+   "homeEn": "Brisbane Roar FC",
+   "awayEn": "Perth Glory FC",
+   "espnHomeId": 5326,
+   "espnAwayId": 5322,
+   "espnEventId": 401892111,
+   "pH": 38.7,
+   "pD": 29.8,
+   "pA": 31.5,
+   "pick": "H",
+   "tier": "胶着/谨慎",
+   "rawProbs": [
+    38.4,
+    31.8,
+    29.8
+   ],
+   "rq": 0,
+   "rqModel": true,
+   "rqPH": 38.4,
+   "rqPD": 31.8,
+   "rqPA": 29.8,
+   "rqPick": "H",
+   "ou25": 31.9,
+   "btts": 34.3,
+   "topScores": [
+    "0:0",
+    "1:0",
+    "0:1"
+   ],
+   "lamH": 0.72,
+   "lamA": 0.56,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798448899612,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-28 05:38",
+ "generatedAt": "2026-12-28 17:08",
  "modelVer": "20261226-205"
 }
