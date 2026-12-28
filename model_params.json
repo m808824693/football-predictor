@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-29 03:53",
+  "updatedAt": "2026-12-29 04:48",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -2139,10 +2139,10 @@
       "lastUpdate": "2026-12-20"
     },
     "Maritimo": {
-      "attBias": 0.9758,
-      "defBias": 0.9665,
-      "n": 2,
-      "lastUpdate": "2026-12-21"
+      "attBias": 0.8782,
+      "defBias": 0.9954,
+      "n": 3,
+      "lastUpdate": "2026-12-29"
     },
     "里奥阿维": {
       "attBias": 1.18,
@@ -3346,9 +3346,9 @@
     },
     "Braga": {
       "attBias": 1.18,
-      "defBias": 1.1672,
-      "n": 2,
-      "lastUpdate": "2026-12-26"
+      "defBias": 1.0505,
+      "n": 3,
+      "lastUpdate": "2026-12-29"
     },
     "亚特兰大": {
       "attBias": 1.1571,
@@ -4732,13 +4732,14 @@
     "pll:2026-12-28T02:15:00+08:00|KV Mechelen|Zulte-Waregem",
     "pll:2026-12-28T02:30:00+08:00|Sampdoria|维罗纳",
     "pll:2026-12-28T03:00:00+08:00|水晶宫|阿森纳",
-    "pll:2026-12-28T16:00:00+08:00|Sydney FC|麦克阿瑟FC"
+    "pll:2026-12-28T16:00:00+08:00|Sydney FC|麦克阿瑟FC",
+    "pll:2026-12-29T02:00:00+08:00|Maritimo|Braga"
   ],
   "stats": {
-    "totalScored": 935,
-    "wdlHits": 443,
-    "wdlHitRate": 47.38,
-    "avgBrier": 0.6629,
+    "totalScored": 936,
+    "wdlHits": 444,
+    "wdlHitRate": 47.44,
+    "avgBrier": 0.6627,
     "teamsLearned": 627
   },
   "publicModelsRef": [
