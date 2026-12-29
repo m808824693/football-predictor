@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29 11:05",
+ "updatedAt": "2026-12-29 20:51",
  "schedule": "每天北京时间 09:00 / 20:00 更新",
  "sources": [
   "ESPN",
@@ -7,6 +7,266 @@
   "Sky Sports"
  ],
  "articles": [
+  {
+   "id": "espn-50908397",
+   "headline": "Julián Quiñones' wife Ana Gabriela Esparza Flores dies, tributes pour in",
+   "description": "Ana Gabriela Esparza Flores, the wife of Julián Quiñones, has died and tributes have flooded in to pay respect to her.",
+   "url": "https://www.espn.com/soccer/story/_/id/50908397/julian-quinones-wife-ana-gabriela",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765204_1296x729_16-9.jpg",
+   "published": "2026-12-29T12:26:52Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50908816",
+   "headline": "Paul Pogba asks Man United legends to stop criticising players",
+   "description": "Paul Pogba has said that Manchester United legends are harming current players with their high-profile criticism.",
+   "url": "https://www.espn.com/soccer/story/_/id/50908816/paul-pogba-man-united-legends-patrice-evra",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765216_1296x729_16-9.jpg",
+   "published": "2026-12-29T11:53:08Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+   "headline": "Pogba urges legends to stop 'killing' Man Utd in media",
+   "description": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg",
+   "published": "2026-12-29T11:39:58Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "espn-50908728",
+   "headline": "Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
+   "description": "Lamine Yamal will spend his whole career at Barcelona because the Spanish champions will never let him leave, the player's agent has said.",
+   "url": "https://www.espn.com/soccer/story/_/id/50908728/lamine-yamal-barcelona-jorge-mendes",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765214_1296x729_16-9.jpg",
+   "published": "2026-12-29T11:32:28Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50908728",
+   "headline": "Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
+   "description": "Lamine Yamal will spend his whole career at Barcelona because the Spanish champions will never let him leave, the player's agent has said.",
+   "url": "https://www.espn.com/soccer/story/_/id/50908728/lamine-yamal-barcelona-jorge-mendes",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765214_1296x729_16-9.jpg",
+   "published": "2026-12-29T11:32:28Z",
+   "league": "西甲",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50908013",
+   "headline": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+   "description": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest.",
+   "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765213_1296x729_16-9.jpg",
+   "published": "2026-12-29T11:14:45Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50908013",
+   "headline": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+   "description": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest.",
+   "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765213_1296x729_16-9.jpg",
+   "published": "2026-12-29T11:14:45Z",
+   "league": "转会",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50908013",
+   "headline": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+   "description": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest.",
+   "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765213_1296x729_16-9.jpg",
+   "published": "2026-12-29T11:14:45Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50908676",
+   "headline": "Declan Rice must join Real Madrid - Marko Arnautovic",
+   "description": "Declan Rice \"needs to go to\" Real Madrid or Barcelona, according to his former teammate Marko Arnautovic.",
+   "url": "https://www.espn.com/soccer/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic",
+   "image": "https://a.espncdn.com/photo/2025/0416/r1479742_1296x729_16-9.jpg",
+   "published": "2026-12-29T11:09:45Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50908676",
+   "headline": "Declan Rice must join Real Madrid - Marko Arnautovic",
+   "description": "Declan Rice \"needs to go to\" Real Madrid or Barcelona, according to his former teammate Marko Arnautovic.",
+   "url": "https://www.espn.com/soccer/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic",
+   "image": "https://a.espncdn.com/photo/2025/0416/r1479742_1296x729_16-9.jpg",
+   "published": "2026-12-29T11:09:45Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50901619",
+   "headline": "Man United's January transfer window: Budget, needs and potential exits",
+   "description": "Man United need to address a lot of issues in January's transfer window and with limited funds. Which signings are Pochettino & Co. targeting, and which players are set to move on?",
+   "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
+   "image": "https://a.espncdn.com/photo/2026/1228/r1765051_2_1296x729_16-9.jpg",
+   "published": "2026-12-29T10:54:02Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50901619",
+   "headline": "Man United's January transfer window: Budget, needs and potential exits",
+   "description": "Man United need to address a lot of issues in January's transfer window and with limited funds. Which signings are Pochettino & Co. targeting, and which players are set to move on?",
+   "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
+   "image": "https://a.espncdn.com/photo/2026/1228/r1765051_2_1296x729_16-9.jpg",
+   "published": "2026-12-29T10:54:02Z",
+   "league": "转会",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50901619",
+   "headline": "Man United's January transfer window: Budget, needs and potential exits",
+   "description": "Man United need to address a lot of issues in January's transfer window and with limited funds. Which signings are Pochettino & Co. targeting, and which players are set to move on?",
+   "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
+   "image": "https://a.espncdn.com/photo/2026/1228/r1765051_2_1296x729_16-9.jpg",
+   "published": "2026-12-29T10:54:02Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50907808",
+   "headline": "Kylian Mbappé: Cristiano Ronaldo 'explained to me what Real Madrid means'",
+   "description": "Kylian Mbappé praised Cristiano Ronaldo's role as a mentor -- saying the five-time Ballon d'Or winner \"explained to me what Real Madrid means\" -- as the pair shared a stage at the Global Soccer Awards on Monday.",
+   "url": "https://www.espn.com/soccer/story/_/id/50907808/kylian-mbappe-cristiano-ronaldo-advice",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765197_1296x729_16-9.jpg",
+   "published": "2026-12-29T10:48:35Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "headline": "Everton latest: LaLiga striker added to shortlist for January",
+   "description": "",
+   "url": "https://www.skysports.com/football/live-blog/12691/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "",
+   "published": "2026-12-29T10:23:00Z",
+   "league": "转会",
+   "source": "Sky Sports"
+  },
+  {
+   "id": "espn-50901691",
+   "headline": "Striker or No. 10: Where should Arsenal boss Cushing play Alessia Russo?",
+   "description": "Rather than spearheading Arsenal's attack, Russo has often been used in an attacking midfield No.10 role instead. But is that a good idea?",
+   "url": "https://www.espn.com/soccer/story/_/id/50901691/arsenal-women-alessia-russo-nick-cushing",
+   "image": "https://a.espncdn.com/photo/2026/1228/r1764983_1296x729_16-9.jpg",
+   "published": "2026-12-29T10:12:24Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+   "headline": "Konate on Liverpool exit and wanting to become best in the world",
+   "description": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eb7/live/db854f30-035f-11f2-a3f2-9da47e927ae1.jpg",
+   "published": "2026-12-29T10:11:39Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+   "headline": "The potential striker signings that could save a club's season",
+   "description": "BBC Sport looks at some of the strikers who could be available this January.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093a/live/08a23be0-02b6-11f2-8f7a-674c63c71558.jpg",
+   "published": "2026-12-29T08:21:46Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+   "headline": "The amateur goalkeepers with millions of online fans",
+   "description": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png",
+   "published": "2026-12-29T07:32:00Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "espn-50907446",
+   "headline": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
+   "description": "",
+   "url": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765190_1296x729_16-9.jpg",
+   "published": "2026-12-29T07:31:10Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50899944",
+   "headline": "Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
+   "description": "Arsenal boss Mikel Arteta has said the Premier League is more unforgiving for attacking players than in the past.",
+   "url": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
+   "image": "https://a.espncdn.com/photo/2026/0906/r1712330_1296x729_16-9.jpg",
+   "published": "2026-12-29T07:00:43Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50899944",
+   "headline": "Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
+   "description": "Arsenal boss Mikel Arteta has said the Premier League is more unforgiving for attacking players than in the past.",
+   "url": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
+   "image": "https://a.espncdn.com/photo/2026/0906/r1712330_1296x729_16-9.jpg",
+   "published": "2026-12-29T07:00:43Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+   "headline": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+   "description": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg",
+   "published": "2026-12-29T06:53:11Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+   "headline": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+   "description": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg",
+   "published": "2026-12-29T06:53:11Z",
+   "league": "转会",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
+   "headline": "Who am I? Plus today's other quizzes",
+   "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "published": "2026-12-29T06:35:48Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+   "headline": "The Welshman trying to improve world's second-worst team",
+   "description": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg",
+   "published": "2026-12-29T04:45:25Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
   {
    "id": "espn-50904134",
    "headline": "Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
@@ -228,18 +488,8 @@
    "source": "BBC Sport"
   },
   {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&at_campaign=rss",
-   "headline": "EFL preview: Goodbye or good riddance to 2026?",
-   "description": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ec8/live/c7fa6ea0-02d3-11f2-b462-6bbda1ac84cb.png",
-   "published": "2026-12-28T19:25:13Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
    "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "headline": "Transfer Centre LIVE! Retire after 1,000 goals? Ronaldo gives update on future",
+   "headline": "Transfer Centre LIVE! Ronaldo, Rashford and more...",
    "description": "",
    "url": "https://www.skysports.com/football/live-blog/12691/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
    "image": "",
@@ -259,7 +509,7 @@
   },
   {
    "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "headline": "Forest latest: Atalanta's Ederson targeted",
+   "headline": "Forest latest: Glasner warns Forest after Man Utd performance",
    "description": "",
    "url": "https://www.skysports.com/football/live-blog/12691/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "image": "",
@@ -275,26 +525,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg",
    "published": "2026-12-28T17:40:29Z",
    "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-   "headline": "Man Utd transfer stance could open door to Amad exit",
-   "description": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg",
-   "published": "2026-12-28T17:25:57Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-   "headline": "Man Utd transfer stance could open door to Amad exit",
-   "description": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg",
-   "published": "2026-12-28T17:25:57Z",
-   "league": "转会",
    "source": "BBC Sport"
   },
   {
@@ -378,16 +608,6 @@
    "source": "ESPN"
   },
   {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
-   "headline": "Hibs hit with double stand closure over pyrotechnics displays",
-   "description": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg",
-   "published": "2026-12-28T15:30:19Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
    "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
    "headline": "Hibs hit by SPFL sanctions over pyro displays",
    "description": "",
@@ -458,16 +678,6 @@
    "source": "ESPN"
   },
   {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-   "headline": "Bristol City given permission to hold talks with Ramsey",
-   "description": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg",
-   "published": "2026-12-28T13:18:45Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
    "id": "espn-49703019",
    "headline": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
    "description": "Kai Havertz' opening goal in Arsenal's 1-1 draw with Crystal Palace was controversial, but it was hard for VAR to intervene.",
@@ -486,16 +696,6 @@
    "published": "2026-12-28T12:56:58Z",
    "league": "英超",
    "source": "ESPN"
-  },
-  {
-   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "headline": "Everton latest: We need to find another way to win, says Moyes",
-   "description": "",
-   "url": "https://www.skysports.com/football/live-blog/12691/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "",
-   "published": "2026-12-28T12:28:00Z",
-   "league": "转会",
-   "source": "Sky Sports"
   },
   {
    "id": "espn-50899698",
@@ -539,7 +739,7 @@
   },
   {
    "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "headline": "Man Utd latest: Tielemans backs Rashford to play 'massive' role after ending goal drought",
+   "headline": "Man Utd latest: Martinez back training - but three players missing",
    "description": "",
    "url": "https://www.skysports.com/football/live-blog/12691/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "image": "",
@@ -549,7 +749,7 @@
   },
   {
    "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "headline": "Fulham latest: Arbeloa under increasing pressure ahead of Arsenal match",
+   "headline": "Fulham latest: I am right man to turn things around, insists Arbeloa",
    "description": "",
    "url": "https://www.skysports.com/football/live-blog/12691/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
    "image": "",
@@ -606,16 +806,6 @@
    "published": "2026-12-28T10:58:20Z",
    "league": "最新",
    "source": "ESPN"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
-   "headline": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-   "description": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07f7/live/2c0f1940-feec-11f1-857b-116d6e26972c.png",
-   "published": "2026-12-28T10:48:42Z",
-   "league": "最新",
-   "source": "BBC Sport"
   },
   {
    "id": "espn-50899291",
@@ -748,26 +938,6 @@
    "source": "ESPN"
   },
   {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
-   "headline": "'Player farming' and loyalty bonuses - inside football's loan market",
-   "description": "Loans have become big business for clubs in the Premier League.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfd7/live/6011ae90-ff89-11f1-9fa0-6d7365de9e4a.jpg",
-   "published": "2026-12-28T08:46:22Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
-   "headline": "'Player farming' and loyalty bonuses - inside football's loan market",
-   "description": "Loans have become big business for clubs in the Premier League.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfd7/live/6011ae90-ff89-11f1-9fa0-6d7365de9e4a.jpg",
-   "published": "2026-12-28T08:46:22Z",
-   "league": "转会",
-   "source": "BBC Sport"
-  },
-  {
    "id": "espn-50898740",
    "headline": "Nigeria's Sone Aluko taken by surprise by Ipswich top job",
    "description": "Former Nigeria international Sone Aluko made history on Boxing Day, becoming the first Nigerian to manage a Premier League team as he led Ipswich Town to a 0-0 draw against Brentford at Portman Road.",
@@ -866,16 +1036,6 @@
    "published": "2026-12-28T06:58:49Z",
    "league": "最新",
    "source": "ESPN"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
-   "headline": "Who am I? Plus today's other quizzes",
-   "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-   "published": "2026-12-28T06:38:24Z",
-   "league": "最新",
-   "source": "BBC Sport"
   },
   {
    "id": "espn-50894950",
@@ -1058,16 +1218,6 @@
    "source": "BBC Sport"
   },
   {
-   "id": "espn-50892199",
-   "headline": "Xabi Alonso: Wesley Fofana 'needs to apologise' after boos at Coventry",
-   "description": "Xabi Alonso said that Wesley Fofana needs to \"explain himself and apologise\" to Chelsea supporters after the defender came on to loud boos from the away end in the Blues' 3-1 win over Coventry City on Sunday.",
-   "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764617_594x334_16-9.jpg",
-   "published": "2026-12-27T22:25:32Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
    "id": "espn-50894145",
    "headline": "Roy Keane backs Marcus Rashford to be a hero for Man United",
    "description": "Roy Keane has said he believes Marcus Rashford can still be a hero for Manchester United after Gary Neville suggested the forward's relationship with the club had become a \"marriage of convenience.\"",
@@ -1128,106 +1278,6 @@
    "source": "ESPN"
   },
   {
-   "id": "espn-50813212",
-   "headline": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
-   "description": "Axel Disasi salvaged a precious point for Crystal Palace in a 1-1 draw at Selhurst Park where Arsenal failed to record a clean sheet for a ninth straight contest across all competitions.",
-   "url": "http://www.espn.com/soccer/report/_/gameId/401878735",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764720_1296x729_16-9.jpg",
-   "published": "2026-12-27T21:22:33Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50813212",
-   "headline": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
-   "description": "Axel Disasi salvaged a precious point for Crystal Palace in a 1-1 draw at Selhurst Park where Arsenal failed to record a clean sheet for a ninth straight contest across all competitions.",
-   "url": "http://www.espn.com/soccer/report/_/gameId/401878735",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764720_1296x729_16-9.jpg",
-   "published": "2026-12-27T21:22:33Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50892415",
-   "headline": "Marcus Rashford scores for Man United for the first time in more than two years",
-   "description": "Marcus Rashford scored a goal for Manchester United for the first time in more than two years and helped the team move up to 14 points and out of the drop zone.",
-   "url": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764629_1296x729_16-9.jpg",
-   "published": "2026-12-27T21:17:29Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50851408",
-   "headline": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
-   "description": "Arsenal failed to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
-   "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764721_1296x729_16-9.jpg",
-   "published": "2026-12-27T21:12:17Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50851408",
-   "headline": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
-   "description": "Arsenal failed to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
-   "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764721_1296x729_16-9.jpg",
-   "published": "2026-12-27T21:12:17Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50894003",
-   "headline": "Pochettino: I want Rashford to stay at Manchester United",
-   "description": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
-   "url": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27.jpg",
-   "published": "2026-12-27T20:51:44Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50894003",
-   "headline": "Pochettino: I want Rashford to stay at Manchester United",
-   "description": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
-   "url": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27.jpg",
-   "published": "2026-12-27T20:51:44Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50893431",
-   "headline": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest",
-   "description": "Mauricio Pochettino said he wants Marcus Rashford to stay at Manchester United in January despite interest from Bayern Munich, adding a departure for the club is \"not on the table.\"",
-   "url": "https://www.espn.com/soccer/story/_/id/50893431/pochettino-rashford-man-united-bayern-munich",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764690_1296x729_16-9.jpg",
-   "published": "2026-12-27T20:44:48Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50893298",
-   "headline": "Everton captain James Tarkowski: Fans have 'every right' to boo us",
-   "description": "Everton captain James Tarkowski sided with fans who booed the team's 2-0 defeat at home to Sunderland but stressed manager David Moyes should not be the only one to shoulder the blame.",
-   "url": "https://www.espn.com/soccer/story/_/id/50893298/everton-david-moyes-james-tarkowski-fans-boos",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764674_1296x729_16-9.jpg",
-   "published": "2026-12-27T20:00:23Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50893298",
-   "headline": "Everton captain James Tarkowski: Fans have 'every right' to boo us",
-   "description": "Everton captain James Tarkowski sided with fans who booed the team's 2-0 defeat at home to Sunderland but stressed manager David Moyes should not be the only one to shoulder the blame.",
-   "url": "https://www.espn.com/soccer/story/_/id/50893298/everton-david-moyes-james-tarkowski-fans-boos",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764674_1296x729_16-9.jpg",
-   "published": "2026-12-27T20:00:23Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
    "id": "Sky Sports-https://www.skysports.com/football/news/12691/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
    "headline": "Poch says Rashford Man Utd exit 'not on the table' amid Bayern interest",
    "description": "Mauricio Pochettino has appeared to rule out Marcus Rashord leaving Manchester United in January amid interest from Bayern Munich.",
@@ -1236,66 +1286,6 @@
    "published": "2026-12-27T19:36:00Z",
    "league": "转会",
    "source": "Sky Sports"
-  },
-  {
-   "id": "espn-50813188",
-   "headline": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
-   "description": "Marcus Rashford's first Manchester United goal in more than two years helped Mauricio Pochettino's side beat Nottingham Forest to move off the bottom and out of the Premier League relegation zone.",
-   "url": "http://www.espn.com/soccer/report/_/gameId/401879195",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764667_1296x729_16-9.jpg",
-   "published": "2026-12-27T19:35:37Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50813188",
-   "headline": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
-   "description": "Marcus Rashford's first Manchester United goal in more than two years helped Mauricio Pochettino's side beat Nottingham Forest to move off the bottom and out of the Premier League relegation zone.",
-   "url": "http://www.espn.com/soccer/report/_/gameId/401879195",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764667_1296x729_16-9.jpg",
-   "published": "2026-12-27T19:35:37Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50892088",
-   "headline": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
-   "description": "Thousands of Manchester United fans turned the inside of Old Trafford green and gold on Sunday in their latest protest against the club's ownership.",
-   "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764604_1296x729_16-9.jpg",
-   "published": "2026-12-27T18:38:12Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50892088",
-   "headline": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
-   "description": "Thousands of Manchester United fans turned the inside of Old Trafford green and gold on Sunday in their latest protest against the club's ownership.",
-   "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764604_1296x729_16-9.jpg",
-   "published": "2026-12-27T18:38:12Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50892651",
-   "headline": "Alonso: Fofana should apologise to Chelsea fans for his mistakes",
-   "description": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
-   "url": "https://www.espn.com/video/clip/_/id/50892651/fofana-apologise-chelsea-fans-mistakes",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Alonso3A_Fofana_should_apologise_to_Chelsea_fans_for_his_mistakes__GLOBAL_2026-12-/dm_261227_COM_SOC_Analysis_Alonso3A_Fofana_should_apologise_to_Chelsea_fans_for_his_mistakes__GLOBAL_2026-12-.jpg",
-   "published": "2026-12-27T18:32:35Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50892651",
-   "headline": "Alonso: Fofana should apologise to Chelsea fans for his mistakes",
-   "description": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
-   "url": "https://www.espn.com/video/clip/_/id/50892651/fofana-apologise-chelsea-fans-mistakes",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Alonso3A_Fofana_should_apologise_to_Chelsea_fans_for_his_mistakes__GLOBAL_2026-12-/dm_261227_COM_SOC_Analysis_Alonso3A_Fofana_should_apologise_to_Chelsea_fans_for_his_mistakes__GLOBAL_2026-12-.jpg",
-   "published": "2026-12-27T18:32:35Z",
-   "league": "英超",
-   "source": "ESPN"
   },
   {
    "id": "Sky Sports-https://www.skysports.com/football/news/12691/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
