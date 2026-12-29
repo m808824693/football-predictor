@@ -25002,8 +25002,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798559719592,
    "scored": false
+  },
+  {
+   "kickoffISO": "2027-01-01T01:00:00+08:00",
+   "date": "2027-01-01",
+   "league": "沙特联",
+   "leagueSlug": "ksa.1",
+   "home": "Al Ittihad",
+   "away": "Al Taawoun",
+   "homeEn": "Al Ittihad",
+   "awayEn": "Al Taawoun",
+   "espnHomeId": 2276,
+   "espnAwayId": 18459,
+   "espnEventId": 401900843,
+   "pH": 55.5,
+   "pD": 22.5,
+   "pA": 22.0,
+   "pick": "H",
+   "tier": "高置信",
+   "rawProbs": [
+    77.2,
+    12.8,
+    10.0
+   ],
+   "rq": -2,
+   "rqModel": true,
+   "rqPH": 44.0,
+   "rqPD": 17.0,
+   "rqPA": 39.0,
+   "rqPick": "H",
+   "ou25": 73.8,
+   "btts": 52.4,
+   "topScores": [
+    "2:0",
+    "3:0",
+    "4:0"
+   ],
+   "lamH": 2.98,
+   "lamA": 0.61,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798566614100,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-29 23:55",
+ "generatedAt": "2026-12-30 01:50",
  "modelVer": "20261226-205"
 }
