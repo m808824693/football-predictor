@@ -24960,8 +24960,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798553056479,
    "scored": false
+  },
+  {
+   "kickoffISO": "2026-12-31T23:10:00+08:00",
+   "date": "2026-12-31",
+   "league": "沙特联",
+   "leagueSlug": "ksa.1",
+   "home": "霍洛德",
+   "away": "Al Hazem",
+   "homeEn": "Al Kholood",
+   "awayEn": "Al Hazem",
+   "espnHomeId": 22028,
+   "espnAwayId": 21964,
+   "espnEventId": 401900842,
+   "pH": 40.4,
+   "pD": 22.5,
+   "pA": 37.1,
+   "pick": "H",
+   "tier": "胶着/谨慎",
+   "rawProbs": [
+    41.4,
+    15.1,
+    43.5
+   ],
+   "rq": 0,
+   "rqModel": true,
+   "rqPH": 41.4,
+   "rqPD": 15.1,
+   "rqPA": 43.5,
+   "rqPick": "A",
+   "ou25": 88.2,
+   "btts": 80.9,
+   "topScores": [
+    "2:2",
+    "2:3",
+    "3:2"
+   ],
+   "lamH": 2.54,
+   "lamA": 2.63,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798559719592,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-29 22:04",
+ "generatedAt": "2026-12-29 23:55",
  "modelVer": "20261226-205"
 }
