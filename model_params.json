@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-29 17:59",
+  "updatedAt": "2026-12-29 18:57",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -1473,10 +1473,10 @@
       "lastUpdate": "2026-12-16"
     },
     "墨尔本胜利": {
-      "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 6,
-      "lastUpdate": "2026-12-19"
+      "attBias": 1.0526,
+      "defBias": 0.858,
+      "n": 8,
+      "lastUpdate": "2026-12-29"
     },
     "纽卡斯尔喷气机": {
       "attBias": 0.89,
@@ -2493,10 +2493,10 @@
       "lastUpdate": "2026-12-14"
     },
     "惠灵顿凤凰": {
-      "attBias": 0.9227,
+      "attBias": 0.9314,
       "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-19"
+      "n": 5,
+      "lastUpdate": "2026-12-29"
     },
     "马德里竞技": {
       "attBias": 1.18,
@@ -4199,6 +4199,8 @@
     "pl:2026-12-28|BD75",
     "pl:2026-12-28|BD78",
     "pl:2026-12-28|周一003",
+    "pl:2026-12-29|BD1",
+    "pl:2026-12-29|周二001",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4745,10 +4747,10 @@
     "pll:2026-12-29T04:45:00+08:00|FC Porto|C.D. Nacional"
   ],
   "stats": {
-    "totalScored": 939,
-    "wdlHits": 445,
-    "wdlHitRate": 47.39,
-    "avgBrier": 0.6627,
+    "totalScored": 941,
+    "wdlHits": 447,
+    "wdlHitRate": 47.5,
+    "avgBrier": 0.6622,
     "teamsLearned": 628
   },
   "publicModelsRef": [
