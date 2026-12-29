@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-29 18:57",
+  "updatedAt": "2026-12-29 19:51",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -1473,9 +1473,9 @@
       "lastUpdate": "2026-12-16"
     },
     "墨尔本胜利": {
-      "attBias": 1.0526,
-      "defBias": 0.858,
-      "n": 8,
+      "attBias": 1.18,
+      "defBias": 0.8905,
+      "n": 9,
       "lastUpdate": "2026-12-29"
     },
     "纽卡斯尔喷气机": {
@@ -2493,9 +2493,9 @@
       "lastUpdate": "2026-12-14"
     },
     "惠灵顿凤凰": {
-      "attBias": 0.9314,
+      "attBias": 0.9667,
       "defBias": 1.18,
-      "n": 5,
+      "n": 6,
       "lastUpdate": "2026-12-29"
     },
     "马德里竞技": {
@@ -4744,13 +4744,14 @@
     "pll:2026-12-28T16:00:00+08:00|Sydney FC|麦克阿瑟FC",
     "pll:2026-12-29T02:00:00+08:00|Maritimo|Braga",
     "pll:2026-12-29T02:45:00+08:00|吉尔维森特|Arouca",
-    "pll:2026-12-29T04:45:00+08:00|FC Porto|C.D. Nacional"
+    "pll:2026-12-29T04:45:00+08:00|FC Porto|C.D. Nacional",
+    "pll:2026-12-29T16:45:00+08:00|墨尔本胜利|惠灵顿凤凰"
   ],
   "stats": {
-    "totalScored": 941,
-    "wdlHits": 447,
-    "wdlHitRate": 47.5,
-    "avgBrier": 0.6622,
+    "totalScored": 942,
+    "wdlHits": 448,
+    "wdlHitRate": 47.56,
+    "avgBrier": 0.662,
     "teamsLearned": 628
   },
   "publicModelsRef": [
