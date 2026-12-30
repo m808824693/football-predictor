@@ -25260,8 +25260,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798606823534,
    "scored": false
+  },
+  {
+   "kickoffISO": "2027-01-01T16:00:00+08:00",
+   "date": "2027-01-01",
+   "league": "澳超",
+   "leagueSlug": "aus.1",
+   "home": "Western Sydney Wanderers FC",
+   "away": "麦克阿瑟FC",
+   "homeEn": "Western Sydney Wanderers FC",
+   "awayEn": "Macarthur FC",
+   "espnHomeId": 13696,
+   "espnAwayId": 19340,
+   "espnEventId": 401892108,
+   "pH": 42.8,
+   "pD": 24.4,
+   "pA": 32.7,
+   "pick": "H",
+   "tier": "中置信",
+   "rawProbs": [
+    48.7,
+    18.9,
+    32.4
+   ],
+   "rq": 0,
+   "rqModel": true,
+   "rqPH": 48.7,
+   "rqPD": 18.9,
+   "rqPA": 32.4,
+   "rqPick": "H",
+   "ou25": 71.8,
+   "btts": 65.3,
+   "topScores": [
+    "1:1",
+    "2:1",
+    "1:0"
+   ],
+   "lamH": 1.9,
+   "lamA": 1.39,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798621033737,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-30 13:00",
+ "generatedAt": "2026-12-30 16:57",
  "modelVer": "20261226-205"
 }
