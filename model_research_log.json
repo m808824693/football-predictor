@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 06:46",
+  "updatedAt": "2026-12-31 07:42",
   "repositories": [
     {
       "repo": "Hicruben/world-cup-2026-prediction-model",
@@ -19,7 +19,7 @@
     },
     {
       "repo": "berndAllmendinger/quantitative-sports-betting",
-      "stars": 4,
+      "stars": 5,
       "language": "Jupyter Notebook",
       "updated": "2026-08-25",
       "url": "https://github.com/berndAllmendinger/quantitative-sports-betting",
