@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-31 04:50",
+  "updatedAt": "2026-12-31 05:46",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -27,10 +27,10 @@
       "lastUpdate": "2026-12-12"
     },
     "水晶宫": {
-      "attBias": 1.0581,
-      "defBias": 0.85,
-      "n": 15,
-      "lastUpdate": "2026-12-28"
+      "attBias": 0.85,
+      "defBias": 1.0789,
+      "n": 19,
+      "lastUpdate": "2026-12-31"
     },
     "安德莱赫特": {
       "attBias": 1.18,
@@ -75,10 +75,10 @@
       "lastUpdate": "2026-12-12"
     },
     "桑德兰": {
-      "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 14,
-      "lastUpdate": "2026-12-27"
+      "attBias": 0.85,
+      "defBias": 1.0184,
+      "n": 16,
+      "lastUpdate": "2026-12-31"
     },
     "里昂": {
       "attBias": 0.9543,
@@ -105,10 +105,10 @@
       "lastUpdate": "2026-12-21"
     },
     "伯恩茅斯": {
-      "attBias": 0.85,
-      "defBias": 1.0357,
-      "n": 12,
-      "lastUpdate": "2026-12-27"
+      "attBias": 1.0789,
+      "defBias": 0.85,
+      "n": 16,
+      "lastUpdate": "2026-12-31"
     },
     "比尔森": {
       "attBias": 1.18,
@@ -358,9 +358,9 @@
     },
     "阿森纳": {
       "attBias": 0.85,
-      "defBias": 1.0581,
-      "n": 13,
-      "lastUpdate": "2026-12-28"
+      "defBias": 1.18,
+      "n": 17,
+      "lastUpdate": "2026-12-31"
     },
     "皇家马德里": {
       "attBias": 1.1788,
@@ -646,9 +646,9 @@
     },
     "凯尔特人": {
       "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 5,
-      "lastUpdate": "2026-12-27"
+      "defBias": 1.1381,
+      "n": 6,
+      "lastUpdate": "2026-12-31"
     },
     "雷恩": {
       "attBias": 1.18,
@@ -1227,28 +1227,28 @@
       "lastUpdate": "2026-12-19"
     },
     "邓迪联": {
-      "attBias": 1.18,
+      "attBias": 1.1381,
       "defBias": 0.85,
-      "n": 6,
-      "lastUpdate": "2026-12-27"
+      "n": 7,
+      "lastUpdate": "2026-12-31"
     },
     "圣米伦": {
-      "attBias": 1.0816,
-      "defBias": 1.18,
-      "n": 5,
-      "lastUpdate": "2026-12-27"
+      "attBias": 0.85,
+      "defBias": 1.0048,
+      "n": 6,
+      "lastUpdate": "2026-12-31"
     },
     "福尔柯克": {
       "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 6,
-      "lastUpdate": "2026-12-27"
+      "defBias": 1.1464,
+      "n": 7,
+      "lastUpdate": "2026-12-31"
     },
     "阿伯丁": {
-      "attBias": 0.97,
-      "defBias": 1.0551,
-      "n": 5,
-      "lastUpdate": "2026-12-27"
+      "attBias": 1.0722,
+      "defBias": 0.9584,
+      "n": 6,
+      "lastUpdate": "2026-12-31"
     },
     "比利亚雷亚尔": {
       "attBias": 1.18,
@@ -1401,16 +1401,16 @@
       "lastUpdate": "2026-12-21"
     },
     "富勒姆": {
-      "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 8,
-      "lastUpdate": "2026-12-27"
+      "attBias": 1.18,
+      "defBias": 1.1415,
+      "n": 12,
+      "lastUpdate": "2026-12-31"
     },
     "布伦特福德": {
-      "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 10,
-      "lastUpdate": "2026-12-27"
+      "attBias": 1.008,
+      "defBias": 1.18,
+      "n": 14,
+      "lastUpdate": "2026-12-31"
     },
     "伊普斯维奇": {
       "attBias": 0.85,
@@ -1852,9 +1852,9 @@
     },
     "基尔马诺克": {
       "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 6,
-      "lastUpdate": "2026-12-27"
+      "defBias": 0.952,
+      "n": 7,
+      "lastUpdate": "2026-12-31"
     },
     "Dundee": {
       "attBias": 1.18,
@@ -2481,10 +2481,10 @@
       "lastUpdate": "2026-12-27"
     },
     "马瑟韦尔": {
-      "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 5,
-      "lastUpdate": "2026-12-27"
+      "attBias": 1.0718,
+      "defBias": 0.9396,
+      "n": 6,
+      "lastUpdate": "2026-12-31"
     },
     "西悉尼漫步者": {
       "attBias": 1.18,
@@ -2871,10 +2871,10 @@
       "lastUpdate": "2026-12-14"
     },
     "考文垂": {
-      "attBias": 0.85,
+      "attBias": 1.18,
       "defBias": 1.18,
-      "n": 12,
-      "lastUpdate": "2026-12-28"
+      "n": 16,
+      "lastUpdate": "2026-12-31"
     },
     "阿斯顿维拉": {
       "attBias": 1.18,
@@ -2967,10 +2967,10 @@
       "lastUpdate": "2026-12-19"
     },
     "曼彻斯特联": {
-      "attBias": 1.0198,
-      "defBias": 0.9833,
-      "n": 3,
-      "lastUpdate": "2026-12-28"
+      "attBias": 1.0615,
+      "defBias": 0.885,
+      "n": 4,
+      "lastUpdate": "2026-12-31"
     },
     "摩纳哥": {
       "attBias": 1.18,
@@ -2985,10 +2985,10 @@
       "lastUpdate": "2026-12-20"
     },
     "曼联": {
-      "attBias": 1.1521,
-      "defBias": 0.905,
-      "n": 5,
-      "lastUpdate": "2026-12-28"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 6,
+      "lastUpdate": "2026-12-31"
     },
     "Girona": {
       "attBias": 0.8978,
@@ -3533,8 +3533,8 @@
     "希伯尼安": {
       "attBias": 0.85,
       "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-27"
+      "n": 4,
+      "lastUpdate": "2026-12-31"
     },
     "St Johnstone": {
       "attBias": 0.8592,
@@ -4204,6 +4204,9 @@
     "pl:2026-12-29|BD11",
     "pl:2026-12-29|BD38",
     "pl:2026-12-29|BD43",
+    "pl:2026-12-29|BD46",
+    "pl:2026-12-29|BD47",
+    "pl:2026-12-29|BD48",
     "pl:2026-12-29|BD5",
     "pl:2026-12-29|BD6",
     "pl:2026-12-29|BD7",
@@ -4224,11 +4227,26 @@
     "pl:2026-12-30|BD11",
     "pl:2026-12-30|BD38",
     "pl:2026-12-30|BD43",
+    "pl:2026-12-30|BD46",
+    "pl:2026-12-30|BD47",
+    "pl:2026-12-30|BD48",
     "pl:2026-12-30|BD5",
     "pl:2026-12-30|BD6",
     "pl:2026-12-30|BD7",
     "pl:2026-12-30|BD9",
     "pl:2026-12-30|周三001",
+    "pl:2026-12-30|周三002",
+    "pl:2026-12-30|周三003",
+    "pl:2026-12-30|周三004",
+    "pl:2026-12-30|周三006",
+    "pl:2026-12-31|BD46",
+    "pl:2026-12-31|BD47",
+    "pl:2026-12-31|BD48",
+    "pl:2026-12-31|BD49",
+    "pl:2026-12-31|BD51",
+    "pl:2026-12-31|BD52",
+    "pl:2026-12-31|BD53",
+    "pl:2026-12-31|BD54",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4806,10 +4824,10 @@
     "pll:2026-12-30T16:40:00+08:00|Brisbane Roar FC|Perth Glory FC"
   ],
   "stats": {
-    "totalScored": 1000,
-    "wdlHits": 475,
-    "wdlHitRate": 47.5,
-    "avgBrier": 0.6606,
+    "totalScored": 1018,
+    "wdlHits": 485,
+    "wdlHitRate": 47.64,
+    "avgBrier": 0.6582,
     "teamsLearned": 628
   },
   "publicModelsRef": [
