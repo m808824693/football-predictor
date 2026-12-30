@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30 07:42",
+ "generatedAt": "2026-12-30 13:00",
  "source": "系统预测日志：2026-12-09 十场为 v54·VM整合模型（ESPN 近10场复刻网站核心 + v52 归一化 + v54 温度校准），见 goals/github-500/files/校准层_v54重预测_20261209.md；后续销售日由 scripts/gen_predictions.py 每日生成（同口径，伤停调整 0）",
  "modelVer": "20261226-205",
  "entries": [
@@ -46227,6 +46227,52 @@
    "scored": false
   },
   {
+   "salesDate": "2026-12-30",
+   "code": "周三009",
+   "type": "jingcai",
+   "league": "葡超",
+   "home": "埃斯托里尔",
+   "away": "阿尔维卡",
+   "kickoff": "12-31 04:15",
+   "probs": [
+    37.5,
+    27.5,
+    34.9
+   ],
+   "rawProbs": [
+    35.5,
+    25.9,
+    38.6
+   ],
+   "rqPick": {
+    "v": 1,
+    "pick": "H",
+    "probs": [
+     61.4,
+     18.8,
+     19.9
+    ]
+   },
+   "blendProbs": [
+    35.2,
+    27.8,
+    37.0
+   ],
+   "topScores": [
+    "0:0",
+    "1:1",
+    "0:1"
+   ],
+   "ou25": 48.0,
+   "btts": 47.2,
+   "lamH": 0.93,
+   "lamA": 1.0,
+   "modelVer": "20261226-205",
+   "note": "系统预测（jingcai · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1798606823204,
+   "scored": false
+  },
+  {
    "salesDate": "2026-12-31",
    "code": "BD49",
    "type": "beidan",
@@ -46394,6 +46440,52 @@
    "modelVer": "20261226-205",
    "note": "系统预测（beidan · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
    "ts": 1798517202863,
+   "scored": false
+  },
+  {
+   "salesDate": "2026-12-31",
+   "code": "周四001",
+   "type": "jingcai",
+   "league": "澳超",
+   "home": "中央海岸水手",
+   "away": "墨尔本城",
+   "kickoff": "12-31 16:00",
+   "probs": [
+    40.3,
+    27.4,
+    32.3
+   ],
+   "rawProbs": [
+    42.6,
+    25.6,
+    31.8
+   ],
+   "rqPick": {
+    "v": 1,
+    "pick": "H",
+    "probs": [
+     68.2,
+     16.7,
+     15.1
+    ]
+   },
+   "blendProbs": [
+    24.4,
+    24.4,
+    51.2
+   ],
+   "topScores": [
+    "0:0",
+    "1:0",
+    "1:1"
+   ],
+   "ou25": 48.4,
+   "btts": 47.1,
+   "lamH": 1.1,
+   "lamA": 0.85,
+   "modelVer": "20261226-205",
+   "note": "系统预测（jingcai · ESPN 免Key 近10场 · calS=0.6）；已接入服务器累积偏置学习",
+   "ts": 1798606823402,
    "scored": false
   }
  ],

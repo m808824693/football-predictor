@@ -25218,8 +25218,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798566614100,
    "scored": false
+  },
+  {
+   "kickoffISO": "2027-01-01T12:00:00+08:00",
+   "date": "2027-01-01",
+   "league": "澳超",
+   "leagueSlug": "aus.1",
+   "home": "Auckland FC",
+   "away": "Adelaide United FC",
+   "homeEn": "Auckland FC",
+   "awayEn": "Adelaide United FC",
+   "espnHomeId": 22344,
+   "espnAwayId": 5321,
+   "espnEventId": 401892109,
+   "pH": 49.5,
+   "pD": 25.6,
+   "pA": 24.9,
+   "pick": "H",
+   "tier": "高置信",
+   "rawProbs": [
+    64.9,
+    19.8,
+    15.3
+   ],
+   "rq": -1,
+   "rqModel": true,
+   "rqPH": 44.1,
+   "rqPD": 20.8,
+   "rqPA": 35.1,
+   "rqPick": "H",
+   "ou25": 56.3,
+   "btts": 45.0,
+   "topScores": [
+    "1:0",
+    "2:0",
+    "0:0"
+   ],
+   "lamH": 1.85,
+   "lamA": 0.53,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798606823534,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-30 07:42",
+ "generatedAt": "2026-12-30 13:00",
  "modelVer": "20261226-205"
 }
