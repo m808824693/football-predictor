@@ -26274,8 +26274,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798649572462,
    "scored": false
+  },
+  {
+   "kickoffISO": "2027-01-02T01:30:00+08:00",
+   "date": "2027-01-02",
+   "league": "英冠",
+   "leagueSlug": "eng.2",
+   "home": "伯恩利",
+   "away": "谢菲尔德联",
+   "homeEn": "Burnley",
+   "awayEn": "Sheffield United",
+   "espnHomeId": 379,
+   "espnAwayId": 398,
+   "espnEventId": 401879663,
+   "pH": 43.4,
+   "pD": 24.7,
+   "pA": 31.9,
+   "pick": "H",
+   "tier": "中置信",
+   "rawProbs": [
+    50.2,
+    19.4,
+    30.4
+   ],
+   "rq": -1,
+   "rqModel": true,
+   "rqPH": 32.7,
+   "rqPD": 17.6,
+   "rqPA": 49.8,
+   "rqPick": "A",
+   "ou25": 69.3,
+   "btts": 62.8,
+   "topScores": [
+    "1:1",
+    "2:1",
+    "1:0"
+   ],
+   "lamH": 1.85,
+   "lamA": 1.26,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798652982783,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-31 00:52",
+ "generatedAt": "2026-12-31 01:49",
  "modelVer": "20261226-205"
 }
