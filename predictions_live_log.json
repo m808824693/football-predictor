@@ -25392,8 +25392,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798635579322,
    "scored": false
+  },
+  {
+   "kickoffISO": "2027-01-01T22:00:00+08:00",
+   "date": "2027-01-01",
+   "league": "沙特联",
+   "leagueSlug": "ksa.1",
+   "home": "Neom SC",
+   "away": "吉达国民",
+   "homeEn": "Neom SC",
+   "awayEn": "Al Ahli",
+   "espnHomeId": 130899,
+   "espnAwayId": 8346,
+   "espnEventId": 401900838,
+   "pH": 40.0,
+   "pD": 24.0,
+   "pA": 36.0,
+   "pick": "H",
+   "tier": "胶着/谨慎",
+   "rawProbs": [
+    41.0,
+    18.0,
+    41.0
+   ],
+   "rq": 0,
+   "rqModel": true,
+   "rqPH": 41.0,
+   "rqPD": 18.0,
+   "rqPA": 41.0,
+   "rqPick": "H",
+   "ou25": 76.7,
+   "btts": 70.1,
+   "topScores": [
+    "1:1",
+    "2:1",
+    "1:2"
+   ],
+   "lamH": 1.85,
+   "lamA": 1.85,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798639424163,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-30 20:59",
+ "generatedAt": "2026-12-30 22:03",
  "modelVer": "20261226-205"
 }
