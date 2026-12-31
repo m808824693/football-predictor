@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-01 00:55",
+  "updatedAt": "2027-01-01 01:52",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -1785,10 +1785,10 @@
       "lastUpdate": "2026-12-31"
     },
     "Al Hazem": {
-      "attBias": 1.0483,
-      "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-16"
+      "attBias": 1.0925,
+      "defBias": 0.9654,
+      "n": 3,
+      "lastUpdate": "2027-01-01"
     },
     "FC Cologne": {
       "attBias": 1.18,
@@ -3381,10 +3381,10 @@
       "lastUpdate": "2026-12-17"
     },
     "霍洛德": {
-      "attBias": 0.9699,
-      "defBias": 0.9585,
-      "n": 1,
-      "lastUpdate": "2026-12-17"
+      "attBias": 0.85,
+      "defBias": 0.999,
+      "n": 2,
+      "lastUpdate": "2027-01-01"
     },
     "费哈": {
       "attBias": 0.937,
@@ -4848,12 +4848,13 @@
     "pll:2026-12-31T04:15:00+08:00|伊普斯维奇|切尔西",
     "pll:2026-12-31T04:15:00+08:00|阿斯顿维拉|利物浦",
     "pll:2026-12-31T16:00:00+08:00|Central Coast Mariners FC|Melbourne City FC",
-    "pll:2026-12-31T21:10:00+08:00|Al Ettifaq|费哈"
+    "pll:2026-12-31T21:10:00+08:00|Al Ettifaq|费哈",
+    "pll:2026-12-31T23:10:00+08:00|霍洛德|Al Hazem"
   ],
   "stats": {
-    "totalScored": 1045,
+    "totalScored": 1046,
     "wdlHits": 496,
-    "wdlHitRate": 47.46,
+    "wdlHitRate": 47.42,
     "avgBrier": 0.6574,
     "teamsLearned": 628
   },
