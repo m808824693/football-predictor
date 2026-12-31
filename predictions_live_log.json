@@ -26868,8 +26868,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798725822831,
    "scored": false
+  },
+  {
+   "kickoffISO": "2027-01-02T22:55:00+08:00",
+   "date": "2027-01-02",
+   "league": "沙特联",
+   "leagueSlug": "ksa.1",
+   "home": "Al Diriyah",
+   "away": "Al Shabab",
+   "homeEn": "Al Diriyah",
+   "awayEn": "Al Shabab",
+   "espnHomeId": 131746,
+   "espnAwayId": 793,
+   "espnEventId": 401900438,
+   "pH": 39.2,
+   "pD": 25.2,
+   "pA": 35.6,
+   "pick": "H",
+   "tier": "胶着/谨慎",
+   "rawProbs": [
+    39.2,
+    20.6,
+    40.2
+   ],
+   "rq": 0,
+   "rqModel": true,
+   "rqPH": 39.2,
+   "rqPD": 20.6,
+   "rqPA": 40.2,
+   "rqPick": "A",
+   "ou25": 66.7,
+   "btts": 61.9,
+   "topScores": [
+    "1:1",
+    "1:2",
+    "2:1"
+   ],
+   "lamH": 1.45,
+   "lamA": 1.48,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798729029745,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-31 22:03",
+ "generatedAt": "2026-12-31 22:57",
  "modelVer": "20261226-205"
 }
