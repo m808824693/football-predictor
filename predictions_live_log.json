@@ -25325,7 +25325,13 @@
    "modelVer": "20261226-205",
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798566614100,
-   "scored": false
+   "scored": true,
+   "actualScore": "2:2",
+   "actualResult": "D",
+   "hit": false,
+   "rqHit": false,
+   "brier": 0.9571,
+   "scoredAt": 1798746513468
   },
   {
    "kickoffISO": "2027-01-01T12:00:00+08:00",
@@ -27972,8 +27978,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798743086680,
    "scored": false
+  },
+  {
+   "kickoffISO": "2027-01-03T03:45:00+08:00",
+   "date": "2027-01-03",
+   "league": "意甲",
+   "leagueSlug": "ita.1",
+   "home": "蒙扎",
+   "away": "米兰",
+   "homeEn": "Monza",
+   "awayEn": "AC Milan",
+   "espnHomeId": 4007,
+   "espnAwayId": 103,
+   "espnEventId": 401874986,
+   "pH": 39.8,
+   "pD": 28.2,
+   "pA": 32.0,
+   "pick": "H",
+   "tier": "胶着/谨慎",
+   "rawProbs": [
+    41.4,
+    27.5,
+    31.2
+   ],
+   "rq": 0,
+   "rqModel": true,
+   "rqPH": 41.4,
+   "rqPD": 27.5,
+   "rqPA": 31.2,
+   "rqPick": "H",
+   "ou25": 42.7,
+   "btts": 42.7,
+   "topScores": [
+    "0:0",
+    "1:0",
+    "1:1"
+   ],
+   "lamH": 0.96,
+   "lamA": 0.74,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798746513468,
+   "scored": false
   }
  ],
- "generatedAt": "2027-01-01 02:51",
+ "generatedAt": "2027-01-01 03:48",
  "modelVer": "20261226-205"
 }

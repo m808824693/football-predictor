@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-01 02:51",
+  "updatedAt": "2027-01-01 03:49",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -861,10 +861,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Al Ittihad": {
-      "attBias": 1.18,
+      "attBias": 1.0636,
       "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-22"
+      "n": 4,
+      "lastUpdate": "2027-01-01"
     },
     "Al Ahli": {
       "attBias": 1.1545,
@@ -1659,10 +1659,10 @@
       "lastUpdate": "2026-12-17"
     },
     "Al Taawoun": {
-      "attBias": 0.9224,
+      "attBias": 1.18,
       "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-19"
+      "n": 3,
+      "lastUpdate": "2027-01-01"
     },
     "Levante": {
       "attBias": 1.062,
@@ -4849,13 +4849,14 @@
     "pll:2026-12-31T04:15:00+08:00|阿斯顿维拉|利物浦",
     "pll:2026-12-31T16:00:00+08:00|Central Coast Mariners FC|Melbourne City FC",
     "pll:2026-12-31T21:10:00+08:00|Al Ettifaq|费哈",
-    "pll:2026-12-31T23:10:00+08:00|霍洛德|Al Hazem"
+    "pll:2026-12-31T23:10:00+08:00|霍洛德|Al Hazem",
+    "pll:2027-01-01T01:00:00+08:00|Al Ittihad|Al Taawoun"
   ],
   "stats": {
-    "totalScored": 1046,
+    "totalScored": 1047,
     "wdlHits": 496,
-    "wdlHitRate": 47.42,
-    "avgBrier": 0.6574,
+    "wdlHitRate": 47.37,
+    "avgBrier": 0.6577,
     "teamsLearned": 628
   },
   "publicModelsRef": [
