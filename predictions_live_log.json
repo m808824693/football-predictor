@@ -26484,8 +26484,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798693234003,
    "scored": false
+  },
+  {
+   "kickoffISO": "2027-01-02T16:40:00+08:00",
+   "date": "2027-01-02",
+   "league": "澳超",
+   "leagueSlug": "aus.1",
+   "home": "Sydney FC",
+   "away": "Brisbane Roar FC",
+   "homeEn": "Sydney FC",
+   "awayEn": "Brisbane Roar FC",
+   "espnHomeId": 5327,
+   "espnAwayId": 5326,
+   "espnEventId": 401892106,
+   "pH": 33.2,
+   "pD": 29.5,
+   "pA": 37.3,
+   "pick": "A",
+   "tier": "胶着/谨慎",
+   "rawProbs": [
+    25.5,
+    30.1,
+    44.4
+   ],
+   "rq": 0,
+   "rqModel": true,
+   "rqPH": 25.5,
+   "rqPD": 30.1,
+   "rqPA": 44.4,
+   "rqPick": "A",
+   "ou25": 34.6,
+   "btts": 35.5,
+   "topScores": [
+    "0:0",
+    "0:1",
+    "1:0"
+   ],
+   "lamH": 0.51,
+   "lamA": 0.88,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798707395291,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-31 13:00",
+ "generatedAt": "2026-12-31 16:56",
  "modelVer": "20261226-205"
 }
