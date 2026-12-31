@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-31 17:54",
+  "updatedAt": "2026-12-31 18:54",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -795,10 +795,10 @@
       "lastUpdate": "2026-12-30"
     },
     "Melbourne City FC": {
-      "attBias": 0.9205,
-      "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-27"
+      "attBias": 1.18,
+      "defBias": 1.1554,
+      "n": 4,
+      "lastUpdate": "2026-12-31"
     },
     "Al Qadsiah": {
       "attBias": 1.1089,
@@ -1185,10 +1185,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Central Coast Mariners FC": {
-      "attBias": 1.062,
-      "defBias": 1.1,
-      "n": 3,
-      "lastUpdate": "2026-12-27"
+      "attBias": 1.18,
+      "defBias": 1.18,
+      "n": 4,
+      "lastUpdate": "2026-12-31"
     },
     "Brisbane Roar FC": {
       "attBias": 0.9492,
@@ -4846,13 +4846,14 @@
     "pll:2026-12-31T03:45:00+08:00|阿伯丁|马瑟韦尔",
     "pll:2026-12-31T04:15:00+08:00|Estoril|阿尔维卡",
     "pll:2026-12-31T04:15:00+08:00|伊普斯维奇|切尔西",
-    "pll:2026-12-31T04:15:00+08:00|阿斯顿维拉|利物浦"
+    "pll:2026-12-31T04:15:00+08:00|阿斯顿维拉|利物浦",
+    "pll:2026-12-31T16:00:00+08:00|Central Coast Mariners FC|Melbourne City FC"
   ],
   "stats": {
-    "totalScored": 1043,
+    "totalScored": 1044,
     "wdlHits": 495,
-    "wdlHitRate": 47.46,
-    "avgBrier": 0.6576,
+    "wdlHitRate": 47.41,
+    "avgBrier": 0.6577,
     "teamsLearned": 628
   },
   "publicModelsRef": [
