@@ -26532,8 +26532,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798707395291,
    "scored": false
+  },
+  {
+   "kickoffISO": "2027-01-02T19:30:00+08:00",
+   "date": "2027-01-02",
+   "league": "意甲",
+   "leagueSlug": "ita.1",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "homeEn": "Cagliari",
+   "awayEn": "Genoa",
+   "espnHomeId": 2925,
+   "espnAwayId": 3263,
+   "espnEventId": 401875057,
+   "pH": 36.6,
+   "pD": 33.8,
+   "pA": 29.6,
+   "pick": "H",
+   "tier": "胶着/谨慎",
+   "rawProbs": [
+    32.7,
+    42.4,
+    24.9
+   ],
+   "rq": 0,
+   "rqModel": true,
+   "rqPH": 32.7,
+   "rqPD": 42.4,
+   "rqPA": 24.9,
+   "rqPick": "D",
+   "ou25": 14.9,
+   "btts": 19.8,
+   "topScores": [
+    "0:0",
+    "1:0",
+    "0:1"
+   ],
+   "lamH": 0.4,
+   "lamA": 0.29,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798717754389,
+   "scored": false
   }
  ],
- "generatedAt": "2026-12-31 18:54",
+ "generatedAt": "2026-12-31 19:49",
  "modelVer": "20261226-205"
 }
