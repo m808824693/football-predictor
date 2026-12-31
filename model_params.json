@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2026-12-31 22:57",
+  "updatedAt": "2026-12-31 23:53",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -1779,10 +1779,10 @@
       "lastUpdate": "2026-12-13"
     },
     "Al Ettifaq": {
-      "attBias": 1.1179,
-      "defBias": 0.9371,
-      "n": 3,
-      "lastUpdate": "2026-12-16"
+      "attBias": 1.1361,
+      "defBias": 0.9563,
+      "n": 4,
+      "lastUpdate": "2026-12-31"
     },
     "Al Hazem": {
       "attBias": 1.0483,
@@ -3387,10 +3387,10 @@
       "lastUpdate": "2026-12-17"
     },
     "费哈": {
-      "attBias": 0.9182,
+      "attBias": 0.937,
       "defBias": 1.18,
-      "n": 1,
-      "lastUpdate": "2026-12-17"
+      "n": 2,
+      "lastUpdate": "2026-12-31"
     },
     "利雅得新月": {
       "attBias": 0.9373,
@@ -4847,13 +4847,14 @@
     "pll:2026-12-31T04:15:00+08:00|Estoril|阿尔维卡",
     "pll:2026-12-31T04:15:00+08:00|伊普斯维奇|切尔西",
     "pll:2026-12-31T04:15:00+08:00|阿斯顿维拉|利物浦",
-    "pll:2026-12-31T16:00:00+08:00|Central Coast Mariners FC|Melbourne City FC"
+    "pll:2026-12-31T16:00:00+08:00|Central Coast Mariners FC|Melbourne City FC",
+    "pll:2026-12-31T21:10:00+08:00|Al Ettifaq|费哈"
   ],
   "stats": {
-    "totalScored": 1044,
-    "wdlHits": 495,
-    "wdlHitRate": 47.41,
-    "avgBrier": 0.6577,
+    "totalScored": 1045,
+    "wdlHits": 496,
+    "wdlHitRate": 47.46,
+    "avgBrier": 0.6574,
     "teamsLearned": 628
   },
   "publicModelsRef": [
