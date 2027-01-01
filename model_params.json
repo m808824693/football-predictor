@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-01 23:53",
+  "updatedAt": "2027-01-02 00:52",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -345,10 +345,10 @@
       "lastUpdate": "2026-12-30"
     },
     "普雷斯顿": {
-      "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 9,
-      "lastUpdate": "2026-12-30"
+      "attBias": 1.0922,
+      "defBias": 1.18,
+      "n": 10,
+      "lastUpdate": "2027-01-02"
     },
     "朴茨茅斯": {
       "attBias": 1.18,
@@ -1353,10 +1353,10 @@
       "lastUpdate": "2026-12-13"
     },
     "米德尔斯堡": {
-      "attBias": 1.0794,
-      "defBias": 1.18,
-      "n": 10,
-      "lastUpdate": "2026-12-30"
+      "attBias": 1.18,
+      "defBias": 1.0922,
+      "n": 11,
+      "lastUpdate": "2027-01-02"
     },
     "西布罗姆维奇": {
       "attBias": 0.85,
@@ -1653,10 +1653,10 @@
       "lastUpdate": "2026-12-30"
     },
     "Neom SC": {
-      "attBias": 1.1698,
-      "defBias": 1.0741,
-      "n": 2,
-      "lastUpdate": "2026-12-17"
+      "attBias": 1.18,
+      "defBias": 1.1002,
+      "n": 3,
+      "lastUpdate": "2027-01-02"
     },
     "Al Taawoun": {
       "attBias": 1.18,
@@ -3363,10 +3363,10 @@
       "lastUpdate": "2026-12-21"
     },
     "吉达国民": {
-      "attBias": 1.1025,
-      "defBias": 0.9905,
-      "n": 2,
-      "lastUpdate": "2026-12-16"
+      "attBias": 1.1293,
+      "defBias": 1.0146,
+      "n": 3,
+      "lastUpdate": "2027-01-02"
     },
     "町田泽维亚": {
       "attBias": 0.85,
@@ -4258,6 +4258,7 @@
     "pl:2026-12-31|BD57",
     "pl:2026-12-31|BD58",
     "pl:2026-12-31|周四001",
+    "pl:2027-01-01|BD9",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4854,13 +4855,14 @@
     "pll:2027-01-01T12:00:00+08:00|Auckland FC|Adelaide United FC",
     "pll:2027-01-01T16:00:00+08:00|Western Sydney Wanderers FC|麦克阿瑟FC",
     "pll:2027-01-01T20:30:00+08:00|米尔沃尔|Wolverhampton Wanderers",
-    "pll:2027-01-01T20:50:00+08:00|Abha|费特赫"
+    "pll:2027-01-01T20:50:00+08:00|Abha|费特赫",
+    "pll:2027-01-01T22:00:00+08:00|Neom SC|吉达国民"
   ],
   "stats": {
-    "totalScored": 1051,
+    "totalScored": 1053,
     "wdlHits": 499,
-    "wdlHitRate": 47.48,
-    "avgBrier": 0.6575,
+    "wdlHitRate": 47.39,
+    "avgBrier": 0.6577,
     "teamsLearned": 628
   },
   "publicModelsRef": [
