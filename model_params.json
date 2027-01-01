@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-02 02:53",
+  "updatedAt": "2027-01-02 03:49",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -447,10 +447,10 @@
       "lastUpdate": "2027-01-02"
     },
     "伯恩利": {
-      "attBias": 0.8695,
-      "defBias": 0.85,
-      "n": 11,
-      "lastUpdate": "2026-12-30"
+      "attBias": 0.9779,
+      "defBias": 0.9103,
+      "n": 12,
+      "lastUpdate": "2027-01-02"
     },
     "卡斯特伦": {
       "attBias": 1.18,
@@ -1822,9 +1822,9 @@
     },
     "谢菲尔德联": {
       "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 6,
-      "lastUpdate": "2026-12-30"
+      "defBias": 0.956,
+      "n": 7,
+      "lastUpdate": "2027-01-02"
     },
     "Wolverhampton Wanderers": {
       "attBias": 0.85,
@@ -2055,10 +2055,10 @@
       "lastUpdate": "2026-12-13"
     },
     "Al Nassr": {
-      "attBias": 1.18,
-      "defBias": 0.9589,
-      "n": 3,
-      "lastUpdate": "2026-12-17"
+      "attBias": 0.85,
+      "defBias": 0.8556,
+      "n": 4,
+      "lastUpdate": "2027-01-02"
     },
     "Al Shabab": {
       "attBias": 1.18,
@@ -3393,10 +3393,10 @@
       "lastUpdate": "2026-12-31"
     },
     "利雅得新月": {
-      "attBias": 0.9373,
+      "attBias": 0.85,
       "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-22"
+      "n": 3,
+      "lastUpdate": "2027-01-02"
     },
     "米亚尔比": {
       "attBias": 0.85,
@@ -4272,6 +4272,7 @@
     "pl:2027-01-01|周五005",
     "pl:2027-01-01|周五006",
     "pl:2027-01-01|周五007",
+    "pl:2027-01-01|周五008",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4888,13 +4889,14 @@
     "pll:2027-01-01T23:00:00+08:00|西布朗|斯托克城",
     "pll:2027-01-01T23:00:00+08:00|诺维奇|林肯城",
     "pll:2027-01-01T23:00:00+08:00|谢周三|Huddersfield Town",
-    "pll:2027-01-01T23:00:00+08:00|雷克斯汉姆|博尔顿"
+    "pll:2027-01-01T23:00:00+08:00|雷克斯汉姆|博尔顿",
+    "pll:2027-01-02T00:30:00+08:00|Al Nassr|利雅得新月"
   ],
   "stats": {
-    "totalScored": 1085,
-    "wdlHits": 513,
-    "wdlHitRate": 47.28,
-    "avgBrier": 0.6563,
+    "totalScored": 1087,
+    "wdlHits": 514,
+    "wdlHitRate": 47.29,
+    "avgBrier": 0.6561,
     "teamsLearned": 628
   },
   "publicModelsRef": [
