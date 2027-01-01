@@ -28314,8 +28314,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798749959358,
    "scored": false
+  },
+  {
+   "kickoffISO": "2027-01-03T14:00:00+08:00",
+   "date": "2027-01-03",
+   "league": "澳超",
+   "leagueSlug": "aus.1",
+   "home": "墨尔本胜利",
+   "away": "Perth Glory FC",
+   "homeEn": "Melbourne Victory",
+   "awayEn": "Perth Glory FC",
+   "espnHomeId": 5328,
+   "espnAwayId": 5322,
+   "espnEventId": 401892105,
+   "pH": 42.5,
+   "pD": 25.9,
+   "pA": 31.6,
+   "pick": "H",
+   "tier": "中置信",
+   "rawProbs": [
+    48.2,
+    22.1,
+    29.8
+   ],
+   "rq": 0,
+   "rqModel": true,
+   "rqPH": 48.2,
+   "rqPD": 22.1,
+   "rqPA": 29.8,
+   "rqPick": "H",
+   "ou25": 59.3,
+   "btts": 54.9,
+   "topScores": [
+    "1:1",
+    "1:0",
+    "0:0"
+   ],
+   "lamH": 1.49,
+   "lamA": 1.0,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798783218879,
+   "scored": false
   }
  ],
- "generatedAt": "2027-01-01 04:45",
+ "generatedAt": "2027-01-01 14:00",
  "modelVer": "20261226-205"
 }
