@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-02 03:49",
+  "updatedAt": "2027-01-02 04:46",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -447,9 +447,9 @@
       "lastUpdate": "2027-01-02"
     },
     "伯恩利": {
-      "attBias": 0.9779,
-      "defBias": 0.9103,
-      "n": 12,
+      "attBias": 1.0915,
+      "defBias": 0.9638,
+      "n": 13,
       "lastUpdate": "2027-01-02"
     },
     "卡斯特伦": {
@@ -1822,8 +1822,8 @@
     },
     "谢菲尔德联": {
       "attBias": 1.18,
-      "defBias": 0.956,
-      "n": 7,
+      "defBias": 1.0671,
+      "n": 8,
       "lastUpdate": "2027-01-02"
     },
     "Wolverhampton Wanderers": {
@@ -4890,13 +4890,14 @@
     "pll:2027-01-01T23:00:00+08:00|诺维奇|林肯城",
     "pll:2027-01-01T23:00:00+08:00|谢周三|Huddersfield Town",
     "pll:2027-01-01T23:00:00+08:00|雷克斯汉姆|博尔顿",
-    "pll:2027-01-02T00:30:00+08:00|Al Nassr|利雅得新月"
+    "pll:2027-01-02T00:30:00+08:00|Al Nassr|利雅得新月",
+    "pll:2027-01-02T01:30:00+08:00|伯恩利|谢菲尔德联"
   ],
   "stats": {
-    "totalScored": 1087,
-    "wdlHits": 514,
-    "wdlHitRate": 47.29,
-    "avgBrier": 0.6561,
+    "totalScored": 1088,
+    "wdlHits": 515,
+    "wdlHitRate": 47.33,
+    "avgBrier": 0.656,
     "teamsLearned": 628
   },
   "publicModelsRef": [
