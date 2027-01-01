@@ -28452,8 +28452,50 @@
    "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
    "ts": 1798804042793,
    "scored": false
+  },
+  {
+   "kickoffISO": "2027-01-03T20:00:00+08:00",
+   "date": "2027-01-03",
+   "league": "苏超",
+   "leagueSlug": "sco.1",
+   "home": "Rangers",
+   "away": "凯尔特人",
+   "homeEn": "Rangers",
+   "awayEn": "Celtic",
+   "espnHomeId": 257,
+   "espnAwayId": 256,
+   "espnEventId": 401878286,
+   "pH": 56.5,
+   "pD": 21.3,
+   "pA": 22.2,
+   "pick": "H",
+   "tier": "高置信",
+   "rawProbs": [
+    79.1,
+    10.9,
+    10.0
+   ],
+   "rq": -3,
+   "rqModel": true,
+   "rqPH": 34.2,
+   "rqPD": 15.0,
+   "rqPA": 50.8,
+   "rqPick": "A",
+   "ou25": 81.8,
+   "btts": 60.1,
+   "topScores": [
+    "3:0",
+    "4:0",
+    "2:0"
+   ],
+   "lamH": 3.61,
+   "lamA": 0.8,
+   "modelVer": "20261226-205",
+   "note": "系统自动预测（scripts/gen_live_predictions.py，ESPN 近10场，取样排除本场）；伤停调整 0；未含本机学习修正",
+   "ts": 1798808276012,
+   "scored": false
   }
  ],
- "generatedAt": "2027-01-01 19:47",
+ "generatedAt": "2027-01-01 20:57",
  "modelVer": "20261226-205"
 }
