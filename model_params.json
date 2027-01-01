@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-01 22:55",
+  "updatedAt": "2027-01-01 23:53",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -525,10 +525,10 @@
       "lastUpdate": "2026-12-21"
     },
     "Abha": {
-      "attBias": 0.85,
+      "attBias": 1.0011,
       "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-18"
+      "n": 3,
+      "lastUpdate": "2027-01-01"
     },
     "Al Riyadh": {
       "attBias": 0.85,
@@ -1828,15 +1828,15 @@
     },
     "Wolverhampton Wanderers": {
       "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 4,
-      "lastUpdate": "2026-12-30"
+      "defBias": 0.921,
+      "n": 5,
+      "lastUpdate": "2027-01-01"
     },
     "米尔沃尔": {
       "attBias": 1.18,
-      "defBias": 1.18,
-      "n": 8,
-      "lastUpdate": "2026-12-30"
+      "defBias": 1.062,
+      "n": 9,
+      "lastUpdate": "2027-01-01"
     },
     "KV Kortrijk": {
       "attBias": 0.85,
@@ -3375,10 +3375,10 @@
       "lastUpdate": "2026-12-16"
     },
     "费特赫": {
-      "attBias": 0.9585,
-      "defBias": 0.9699,
-      "n": 1,
-      "lastUpdate": "2026-12-17"
+      "attBias": 0.8627,
+      "defBias": 1.1423,
+      "n": 2,
+      "lastUpdate": "2027-01-01"
     },
     "霍洛德": {
       "attBias": 0.85,
@@ -4852,13 +4852,15 @@
     "pll:2026-12-31T23:10:00+08:00|霍洛德|Al Hazem",
     "pll:2027-01-01T01:00:00+08:00|Al Ittihad|Al Taawoun",
     "pll:2027-01-01T12:00:00+08:00|Auckland FC|Adelaide United FC",
-    "pll:2027-01-01T16:00:00+08:00|Western Sydney Wanderers FC|麦克阿瑟FC"
+    "pll:2027-01-01T16:00:00+08:00|Western Sydney Wanderers FC|麦克阿瑟FC",
+    "pll:2027-01-01T20:30:00+08:00|米尔沃尔|Wolverhampton Wanderers",
+    "pll:2027-01-01T20:50:00+08:00|Abha|费特赫"
   ],
   "stats": {
-    "totalScored": 1049,
-    "wdlHits": 497,
-    "wdlHitRate": 47.38,
-    "avgBrier": 0.6577,
+    "totalScored": 1051,
+    "wdlHits": 499,
+    "wdlHitRate": 47.48,
+    "avgBrier": 0.6575,
     "teamsLearned": 628
   },
   "publicModelsRef": [
