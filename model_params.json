@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-01 14:00",
+  "updatedAt": "2027-01-01 15:16",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -777,10 +777,10 @@
       "lastUpdate": "2026-12-12"
     },
     "Adelaide United FC": {
-      "attBias": 1.0437,
+      "attBias": 1.18,
       "defBias": 0.85,
-      "n": 4,
-      "lastUpdate": "2026-12-27"
+      "n": 5,
+      "lastUpdate": "2027-01-01"
     },
     "Macarthur FC": {
       "attBias": 0.9364,
@@ -1149,10 +1149,10 @@
       "lastUpdate": "2026-12-29"
     },
     "Auckland FC": {
-      "attBias": 1.0273,
-      "defBias": 0.9992,
-      "n": 3,
-      "lastUpdate": "2026-12-27"
+      "attBias": 0.8857,
+      "defBias": 1.18,
+      "n": 4,
+      "lastUpdate": "2027-01-01"
     },
     "Sydney FC": {
       "attBias": 1.1186,
@@ -4850,13 +4850,14 @@
     "pll:2026-12-31T16:00:00+08:00|Central Coast Mariners FC|Melbourne City FC",
     "pll:2026-12-31T21:10:00+08:00|Al Ettifaq|费哈",
     "pll:2026-12-31T23:10:00+08:00|霍洛德|Al Hazem",
-    "pll:2027-01-01T01:00:00+08:00|Al Ittihad|Al Taawoun"
+    "pll:2027-01-01T01:00:00+08:00|Al Ittihad|Al Taawoun",
+    "pll:2027-01-01T12:00:00+08:00|Auckland FC|Adelaide United FC"
   ],
   "stats": {
-    "totalScored": 1047,
+    "totalScored": 1048,
     "wdlHits": 496,
-    "wdlHitRate": 47.37,
-    "avgBrier": 0.6577,
+    "wdlHitRate": 47.33,
+    "avgBrier": 0.6579,
     "teamsLearned": 628
   },
   "publicModelsRef": [
