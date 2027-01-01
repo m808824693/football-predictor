@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 20:58",
+  "updatedAt": "2027-01-01 22:00",
   "repositories": [
     {
       "repo": "Hicruben/world-cup-2026-prediction-model",
@@ -64,6 +64,38 @@
       "updated": "2026-12-30",
       "url": "https://github.com/alex-man123/Football-analytics-platform",
       "summary": "Modular football analytics & match prediction platform (Poisson, Elo, Dixon-Coles) with chronological bac"
+    },
+    {
+      "repo": "samy-maker213/worldcup-2026-predictor",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-06-18",
+      "url": "https://github.com/samy-maker213/worldcup-2026-predictor",
+      "summary": "FIFA World Cup 2026 predictions — Elo + Poisson + Monte-Carlo, updated after every match   day"
+    },
+    {
+      "repo": "Arnol-P-S/wc2026-prediction-engine",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-08-03",
+      "url": "https://github.com/Arnol-P-S/wc2026-prediction-engine",
+      "summary": "Elo + Dixon-Coles Poisson match prediction engine for the 2026 FIFA World Cup, blended with de-vigged bookmaker odds. 1490 points over 104 m"
+    },
+    {
+      "repo": "flipiflopi/club-kelly-football-match-prediction",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-10-26",
+      "url": "https://github.com/flipiflopi/club-kelly-football-match-prediction",
+      "summary": "Football match prediction & value-betting engine: Dixon-Coles + Elo ensemble, edge detection vs bookmaker odds, fractional Kelly staking and"
+    },
+    {
+      "repo": "jabolos10/European_Football_Match_and_BTTS_Predictions",
+      "stars": 0,
+      "language": "Jupyter Notebook",
+      "updated": "2027-01-01",
+      "url": "https://github.com/jabolos10/European_Football_Match_and_BTTS_Predictions",
+      "summary": "Predicting Champions League, Premier League and La Liga matches: win/draw/loss and both-teams-to-score probabilities. Elo + form features, c"
     }
   ],
   "activeEnsemble": {
