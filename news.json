@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01 20:48",
+ "updatedAt": "2027-01-02 09:52",
  "schedule": "每天北京时间 09:00 / 20:00 更新",
  "sources": [
   "ESPN",
@@ -7,6 +7,586 @@
   "Sky Sports"
  ],
  "articles": [
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+   "headline": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+   "description": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
+   "published": "2027-01-01T23:51:39Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "espn-50941252",
+   "headline": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
+   "description": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land back-to-back Premier League titles.",
+   "url": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766354_1296x729_16-9.jpg",
+   "published": "2027-01-01T23:31:33Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50941252",
+   "headline": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
+   "description": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land back-to-back Premier League titles.",
+   "url": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766354_1296x729_16-9.jpg",
+   "published": "2027-01-01T23:31:33Z",
+   "league": "转会",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50941252",
+   "headline": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
+   "description": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land back-to-back Premier League titles.",
+   "url": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766354_1296x729_16-9.jpg",
+   "published": "2027-01-01T23:31:33Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50941311",
+   "headline": "Onuoha: Man City vs. Tottenham is must-win for Maresca's side",
+   "description": "Nedum Onuoha previews Manchester City clash with Tottenham in the Premier League.",
+   "url": "https://www.espn.com/video/clip/_/id/50941311/man-city-vs-tottenham-win-maresca-side",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_COM_SOC_Analysis_Onuoha_Man_City_vs_Tottenham_is_must_win_for_Marescas_side__20270101_GLOBAL/dm_270101_COM_SOC_Analysis_Onuoha_Man_City_vs_Tottenham_is_must_win_for_Marescas_side__20270101_GLOBAL.jpg",
+   "published": "2027-01-01T23:28:02Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50941311",
+   "headline": "Onuoha: Man City vs. Tottenham is must-win for Maresca's side",
+   "description": "Nedum Onuoha previews Manchester City clash with Tottenham in the Premier League.",
+   "url": "https://www.espn.com/video/clip/_/id/50941311/man-city-vs-tottenham-win-maresca-side",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_COM_SOC_Analysis_Onuoha_Man_City_vs_Tottenham_is_must_win_for_Marescas_side__20270101_GLOBAL/dm_270101_COM_SOC_Analysis_Onuoha_Man_City_vs_Tottenham_is_must_win_for_Marescas_side__20270101_GLOBAL.jpg",
+   "published": "2027-01-01T23:28:02Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50941138",
+   "headline": "Dominic Calvert-Lewin: 'My family received death threats' after I left Everton",
+   "description": "Dominic Calvert-Lewin dedicated his goal against former club Everton in Leeds' 3-1 victory on Friday to his family, after revealing that they had received death threats following his departure from the Toffees.",
+   "url": "https://www.espn.com/soccer/story/_/id/50941138/dominic-calvert-lewin-my-family-received-death-threats",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766349_594x334_16-9.jpg",
+   "published": "2027-01-01T23:19:11Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+   "headline": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+   "description": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
+   "published": "2027-01-01T23:17:56Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+   "headline": "My family received death threats - Calvert-Lewin",
+   "description": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
+   "published": "2027-01-01T23:00:55Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+   "headline": "Everton have been in more difficult positions before - Moyes",
+   "description": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4841/live/3f9ef790-0636-11f2-857b-116d6e26972c.jpg",
+   "published": "2027-01-01T22:55:23Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "espn-50936280",
+   "headline": "Player's contract terminated for 'gross misconduct' over 'non-football' incident",
+   "description": "Fleetwood Town have terminated the contract of Harrison Neal for gross misconduct.",
+   "url": "https://www.espn.com/soccer/story/_/id/50936280/harrison-neal-fleetwood-town-league-two",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766180_1296x729_16-9.jpg",
+   "published": "2027-01-01T22:53:13Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+   "headline": "I'm happy to have Calvert-Lewin - Farke",
+   "description": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg",
+   "published": "2027-01-01T22:46:49Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+   "headline": "Leeds beat struggling Everton to jump into top four",
+   "description": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
+   "published": "2027-01-01T22:39:12Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "espn-50940766",
+   "headline": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+   "description": "Manchester United have recalled teenage striker Chido Obi from his loan spell at Willem II.",
+   "url": "https://www.espn.com/soccer/story/_/id/50940766/man-united-chido-obi-willem-loan",
+   "image": "https://a.espncdn.com/photo/2026/1202/r1754401_1296x729_16-9.jpg",
+   "published": "2027-01-01T22:39:04Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50940766",
+   "headline": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+   "description": "Manchester United have recalled teenage striker Chido Obi from his loan spell at Willem II.",
+   "url": "https://www.espn.com/soccer/story/_/id/50940766/man-united-chido-obi-willem-loan",
+   "image": "https://a.espncdn.com/photo/2026/1202/r1754401_1296x729_16-9.jpg",
+   "published": "2027-01-01T22:39:04Z",
+   "league": "转会",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50940766",
+   "headline": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+   "description": "Manchester United have recalled teenage striker Chido Obi from his loan spell at Willem II.",
+   "url": "https://www.espn.com/soccer/story/_/id/50940766/man-united-chido-obi-willem-loan",
+   "image": "https://a.espncdn.com/photo/2026/1202/r1754401_1296x729_16-9.jpg",
+   "published": "2027-01-01T22:39:04Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50936180",
+   "headline": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
+   "description": "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal. Transfer Talk has the latest.",
+   "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766334_1296x729_16-9.jpg",
+   "published": "2027-01-01T22:27:35Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50936180",
+   "headline": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
+   "description": "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal. Transfer Talk has the latest.",
+   "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766334_1296x729_16-9.jpg",
+   "published": "2027-01-01T22:27:35Z",
+   "league": "转会",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50936180",
+   "headline": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
+   "description": "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal. Transfer Talk has the latest.",
+   "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766334_1296x729_16-9.jpg",
+   "published": "2027-01-01T22:27:35Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "headline": "Everton latest: Redknapp concerned after 'abysmal' performance at Leeds",
+   "description": "",
+   "url": "https://www.skysports.com/football/live-blog/12691/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "",
+   "published": "2027-01-01T22:20:00Z",
+   "league": "转会",
+   "source": "Sky Sports"
+  },
+  {
+   "id": "Sky Sports-https://www.skysports.com/football/news/12691/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+   "headline": "Papers: Man Utd open talks for defender amid PSG interest",
+   "description": "The top stories and transfer rumours from Saturday's newspapers...",
+   "url": "https://www.skysports.com/football/news/12691/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+   "image": "",
+   "published": "2027-01-01T22:15:00Z",
+   "league": "转会",
+   "source": "Sky Sports"
+  },
+  {
+   "id": "espn-50914609",
+   "headline": "Calvert-Lewin scores against former club as Leeds brush past Everton, go 4th",
+   "description": "Dominic Calvert-Lewin scored against his former club as Leeds comfortably beat Everton 3-1 for their fifth straight Premier League win at Elland Road.",
+   "url": "http://www.espn.com/soccer/report/_/gameId/401879182",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766332_1296x729_16-9.jpg",
+   "published": "2027-01-01T22:14:30Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50914609",
+   "headline": "Calvert-Lewin scores against former club as Leeds brush past Everton, go 4th",
+   "description": "Dominic Calvert-Lewin scored against his former club as Leeds comfortably beat Everton 3-1 for their fifth straight Premier League win at Elland Road.",
+   "url": "http://www.espn.com/soccer/report/_/gameId/401879182",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766332_1296x729_16-9.jpg",
+   "published": "2027-01-01T22:14:30Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "headline": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+   "description": "",
+   "url": "https://www.skysports.com/football/live-blog/12691/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "",
+   "published": "2027-01-01T22:00:00Z",
+   "league": "转会",
+   "source": "Sky Sports"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+   "headline": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+   "description": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
+   "published": "2027-01-01T20:17:58Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "espn-50939643",
+   "headline": "Montréal rescinds contract of Alexis Sánchez amid U of Chile reports",
+   "description": "CF Montréal said on Friday that it has mutually agreed to terminate the contract of Alexis Sánchez amid reports that he will sign with Universidad de Chile.",
+   "url": "https://www.espn.com/soccer/story/_/id/50939643/montreal-rescind-contract-alexis-sanchez-u-chile",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766249_1080x608_16-9.jpg",
+   "published": "2027-01-01T20:01:01Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50939643",
+   "headline": "Montréal rescinds contract of Alexis Sánchez amid U of Chile reports",
+   "description": "CF Montréal said on Friday that it has mutually agreed to terminate the contract of Alexis Sánchez amid reports that he will sign with Universidad de Chile.",
+   "url": "https://www.espn.com/soccer/story/_/id/50939643/montreal-rescind-contract-alexis-sanchez-u-chile",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766249_1080x608_16-9.jpg",
+   "published": "2027-01-01T20:01:01Z",
+   "league": "转会",
+   "source": "ESPN"
+  },
+  {
+   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "headline": "Man Utd latest: Would you sell Amad to AC Milan? Have your say!",
+   "description": "",
+   "url": "https://www.skysports.com/football/live-blog/12691/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "",
+   "published": "2027-01-01T20:00:00Z",
+   "league": "转会",
+   "source": "Sky Sports"
+  },
+  {
+   "id": "espn-50939468",
+   "headline": "Cristiano Ronaldo subbed off as Al Nassr's title hopes hit by Al Hilal defeat",
+   "description": "Cristiano Ronaldo endured a frustrating start to 2027 as he was substituted late on in Al Nassr's 1-0 defeat to Saudi Pro League title rivals Al Hilal on Friday.",
+   "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766293_1296x729_16-9.jpg",
+   "published": "2027-01-01T19:16:37Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+   "headline": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+   "description": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+   "published": "2027-01-01T19:08:26Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13210475/west-ham-latest-news",
+   "headline": "West Ham latest: 'Cardiff reject approach from Hammers for Moylan'",
+   "description": "",
+   "url": "https://www.skysports.com/football/live-blog/12691/13210475/west-ham-latest-news",
+   "image": "",
+   "published": "2027-01-01T18:40:00Z",
+   "league": "转会",
+   "source": "Sky Sports"
+  },
+  {
+   "id": "espn-50938459",
+   "headline": "Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training",
+   "description": "Mamelodi Sundowns announced on Friday that Brazilian forward Arthur Sales has died aged 24, 13 days after sustaining a head injury in a collision during training.",
+   "url": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766241_1296x729_16-9.jpg",
+   "published": "2027-01-01T18:36:14Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "headline": "Transfer Centre LIVE! AC Milan approach Man Utd for Amad",
+   "description": "",
+   "url": "https://www.skysports.com/football/live-blog/12691/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "image": "",
+   "published": "2027-01-01T18:30:00Z",
+   "league": "转会",
+   "source": "Sky Sports"
+  },
+  {
+   "id": "espn-50939148",
+   "headline": "Ashley Hatch joins Utah Royals after eight seasons with Washington Spirit",
+   "description": "The Utah Royals on Friday announced they have signed forward Ashley Hatch through 2029 from the Washington Spirit in exchange for an international roster spot.",
+   "url": "https://www.espn.com/soccer/story/_/id/50939148/ashley-hatch-joins-utah-royals-8-seasons-washington-spirit",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766262_1296x729_16-9.jpg",
+   "published": "2027-01-01T18:02:00Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50939148",
+   "headline": "Ashley Hatch joins Utah Royals after eight seasons with Washington Spirit",
+   "description": "The Utah Royals on Friday announced they have signed forward Ashley Hatch through 2029 from the Washington Spirit in exchange for an international roster spot.",
+   "url": "https://www.espn.com/soccer/story/_/id/50939148/ashley-hatch-joins-utah-royals-8-seasons-washington-spirit",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766262_1296x729_16-9.jpg",
+   "published": "2027-01-01T18:02:00Z",
+   "league": "转会",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50936181",
+   "headline": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
+   "description": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days.",
+   "url": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766179_1296x729_16-9.jpg",
+   "published": "2027-01-01T17:30:14Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50936181",
+   "headline": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
+   "description": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days.",
+   "url": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766179_1296x729_16-9.jpg",
+   "published": "2027-01-01T17:30:14Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50938820",
+   "headline": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+   "description": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kanté's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+   "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+   "published": "2027-01-01T17:23:24Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "headline": "Liverpool latest: Van Dijk injury update ahead of Coventry game",
+   "description": "",
+   "url": "https://www.skysports.com/football/live-blog/12691/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "",
+   "published": "2027-01-01T17:17:00Z",
+   "league": "转会",
+   "source": "Sky Sports"
+  },
+  {
+   "id": "espn-50914679",
+   "headline": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+   "description": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton.",
+   "url": "http://www.espn.com/soccer/report/_/gameId/401880564",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+   "published": "2027-01-01T17:16:24Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50938153",
+   "headline": "30 wishes for soccer in 2027: Transparency, Man City justice, United normality",
+   "description": "To celebrate the new year, Gab Marcotti shares his 30 wishes for world soccer that he'd like to become reality in 2027.",
+   "url": "https://www.espn.com/soccer/story/_/id/50938153/30-soccer-wishes-2027-new-year",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766226_1296x729_16-9.jpg",
+   "published": "2027-01-01T17:09:27Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+   "headline": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+   "description": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg",
+   "published": "2027-01-01T16:52:59Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "headline": "Man City latest: Donnarumma aware we are 'not happy' with errors, says Maresca",
+   "description": "",
+   "url": "https://www.skysports.com/football/live-blog/12691/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "",
+   "published": "2027-01-01T16:44:00Z",
+   "league": "转会",
+   "source": "Sky Sports"
+  },
+  {
+   "id": "espn-50936169",
+   "headline": "Mamelodi Sundowns vs. Orlando Pirates - Kick-off time, how to watch the PSL top of the table showdown",
+   "description": "Mamelodi Sundowns will host Orlando Pirates in a top-of-the-table South African Premiership clash at Loftus Versfeld on Tuesday.",
+   "url": "https://www.espn.com/espn/story/_/id/50936169/mamelodi-sundowns-orlando-pirates-kick-how-watch-psl",
+   "image": "https://a.espncdn.com/photo/2026/1010/r1728661_1296x729_16-9.jpg",
+   "published": "2027-01-01T16:23:43Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50938461",
+   "headline": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
+   "description": "AC Milan head coach Ruben Amorim has warned his side must end their trophy drought as they prepare for Saturday's Serie A trip to resurgent Monza.",
+   "url": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought",
+   "image": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
+   "published": "2027-01-01T16:19:58Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50938461",
+   "headline": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
+   "description": "AC Milan head coach Ruben Amorim has warned his side must end their trophy drought as they prepare for Saturday's Serie A trip to resurgent Monza.",
+   "url": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought",
+   "image": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
+   "published": "2027-01-01T16:19:58Z",
+   "league": "意甲",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50938487",
+   "headline": "Flick confirms Lamine Yamal fit for Barcelona vs. Espanyol",
+   "description": "Barcelona manager Hansi Flick has confirmed that Lamine Yamal is available to start in Saturday's LaLiga derby match against Espanyol.",
+   "url": "https://www.espn.com/soccer/story/_/id/50938487/flick-confirms-lamine-yamal-fit-barcelona-espanyol-derby",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766239_1296x729_16-9.jpg",
+   "published": "2027-01-01T16:19:40Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+   "headline": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+   "description": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
+   "published": "2027-01-01T15:44:39Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
+  {
+   "id": "espn-50938330",
+   "headline": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
+   "description": "Liverpool manager Andoni Iraola confirms that club captain Virgil van Dijk will miss their upcoming match against Coventry.",
+   "url": "https://www.espn.com/video/clip/_/id/50938330/iraola-rules-van-dijk-liverpool-clash-coventry",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_COM_SOC_PRESSER_Iraola_rules_Van_Dijk_out_of_Liverpools_clash_with_Coventry_2027_1_1/dm_270101_COM_SOC_PRESSER_Iraola_rules_Van_Dijk_out_of_Liverpools_clash_with_Coventry_2027_1_1.jpg",
+   "published": "2027-01-01T15:32:05Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50938330",
+   "headline": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
+   "description": "Liverpool manager Andoni Iraola confirms that club captain Virgil van Dijk will miss their upcoming match against Coventry.",
+   "url": "https://www.espn.com/video/clip/_/id/50938330/iraola-rules-van-dijk-liverpool-clash-coventry",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_COM_SOC_PRESSER_Iraola_rules_Van_Dijk_out_of_Liverpools_clash_with_Coventry_2027_1_1/dm_270101_COM_SOC_PRESSER_Iraola_rules_Van_Dijk_out_of_Liverpools_clash_with_Coventry_2027_1_1.jpg",
+   "published": "2027-01-01T15:32:05Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "headline": "Spurs latest: Richarlison arrives in Turkey ahead of move to Trabzonspor",
+   "description": "",
+   "url": "https://www.skysports.com/football/live-blog/12691/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "",
+   "published": "2027-01-01T15:04:00Z",
+   "league": "转会",
+   "source": "Sky Sports"
+  },
+  {
+   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "headline": "Ipswich latest: Caretaker Aluko has not lost belief in survival bid",
+   "description": "",
+   "url": "https://www.skysports.com/football/live-blog/12691/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "image": "",
+   "published": "2027-01-01T14:27:00Z",
+   "league": "转会",
+   "source": "Sky Sports"
+  },
+  {
+   "id": "espn-50937693",
+   "headline": "Man United must accept criticism from club's former stars - Pochettino",
+   "description": "Mauricio Pochettino has said the Manchester United squad must accept criticism from the club's former stars.",
+   "url": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766207_1296x729_16-9.jpg",
+   "published": "2027-01-01T14:00:08Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50937712",
+   "headline": "Federico Chiesa could leave Liverpool despite goal - Andoni Iraola",
+   "description": "Andoni Iraola has revealed forward Federico Chiesa could still leave Liverpool despite his match-winning cameo against Aston Villa.",
+   "url": "https://www.espn.com/soccer/story/_/id/50937712/federico-chiesa-liverpool-leave",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765850_1296x729_16-9.jpg",
+   "published": "2027-01-01T13:31:04Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50937712",
+   "headline": "Federico Chiesa could leave Liverpool despite goal - Andoni Iraola",
+   "description": "Andoni Iraola has revealed forward Federico Chiesa could still leave Liverpool despite his match-winning cameo against Aston Villa.",
+   "url": "https://www.espn.com/soccer/story/_/id/50937712/federico-chiesa-liverpool-leave",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765850_1296x729_16-9.jpg",
+   "published": "2027-01-01T13:31:04Z",
+   "league": "转会",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50937581",
+   "headline": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
+   "description": "Xabi Alonso has described Wesley Fofana's apology as an \"important step\" in his Chelsea career and ruled out a January departure.",
+   "url": "https://www.espn.com/soccer/story/_/id/50937581/wesley-fofana-xabi-alonso-chelsea-apology",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766206_1296x729_16-9.jpg",
+   "published": "2027-01-01T13:00:57Z",
+   "league": "最新",
+   "source": "ESPN"
+  },
+  {
+   "id": "espn-50937581",
+   "headline": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
+   "description": "Xabi Alonso has described Wesley Fofana's apology as an \"important step\" in his Chelsea career and ruled out a January departure.",
+   "url": "https://www.espn.com/soccer/story/_/id/50937581/wesley-fofana-xabi-alonso-chelsea-apology",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766206_1296x729_16-9.jpg",
+   "published": "2027-01-01T13:00:57Z",
+   "league": "英超",
+   "source": "ESPN"
+  },
+  {
+   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+   "headline": "We discussed following legends - Maresca on Moyes chat",
+   "description": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
+   "published": "2027-01-01T12:50:54Z",
+   "league": "最新",
+   "source": "BBC Sport"
+  },
   {
    "id": "espn-50937519",
    "headline": "Maresca on Foden's lack of minutes at Man City: 'It's a matter of time'",
@@ -36,16 +616,6 @@
    "published": "2027-01-01T12:09:49Z",
    "league": "西甲",
    "source": "ESPN"
-  },
-  {
-   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "headline": "Man City latest: 'No one has asked to leave club,' says Maresca",
-   "description": "",
-   "url": "https://www.skysports.com/football/live-blog/12691/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "",
-   "published": "2027-01-01T11:34:00Z",
-   "league": "转会",
-   "source": "Sky Sports"
   },
   {
    "id": "espn-50929132",
@@ -188,16 +758,6 @@
    "source": "ESPN"
   },
   {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
-   "headline": "Which striker is top priority? FPL gameweek 19 dilemmas",
-   "description": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e6/live/6099e5c0-0539-11f2-b462-6bbda1ac84cb.png",
-   "published": "2027-01-01T08:50:27Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
    "id": "espn-50569291",
    "headline": "As JJ Gabriel joins Real Madrid, how have other teen stars fared at Bernabéu?",
    "description": "Real Madrid's high-profile teen signings have produced stars, flops and everything in between. How will JJ Gabriel cope on his arrival from Man United?",
@@ -298,96 +858,6 @@
    "source": "ESPN"
   },
   {
-   "id": "espn-50936180",
-   "headline": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
-   "description": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
-   "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-   "image": "https://a.espncdn.com/photo/2027/0101/r1766181_1296x729_16-9.jpg",
-   "published": "2027-01-01T08:38:01Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50936180",
-   "headline": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
-   "description": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
-   "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-   "image": "https://a.espncdn.com/photo/2027/0101/r1766181_1296x729_16-9.jpg",
-   "published": "2027-01-01T08:38:01Z",
-   "league": "转会",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50936180",
-   "headline": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
-   "description": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
-   "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-   "image": "https://a.espncdn.com/photo/2027/0101/r1766181_1296x729_16-9.jpg",
-   "published": "2027-01-01T08:38:01Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50936180",
-   "headline": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
-   "description": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
-   "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-   "image": "https://a.espncdn.com/photo/2027/0101/r1766181_1296x729_16-9.jpg",
-   "published": "2027-01-01T08:38:01Z",
-   "league": "西甲",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50936181",
-   "headline": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
-   "description": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days.",
-   "url": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
-   "image": "https://a.espncdn.com/photo/2027/0101/r1766179_1296x729_16-9.jpg",
-   "published": "2027-01-01T08:31:46Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50936181",
-   "headline": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
-   "description": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days.",
-   "url": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
-   "image": "https://a.espncdn.com/photo/2027/0101/r1766179_1296x729_16-9.jpg",
-   "published": "2027-01-01T08:31:46Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50936280",
-   "headline": "Player's contract terminated for 'gross misconduct' over 'non-football' incident",
-   "description": "Fleetwood Town have terminated the contract of Harrison Neal for gross misconduct.",
-   "url": "https://www.espn.com/soccer/story/_/id/50936280/harrison-neal-fleetwood-town-league-two",
-   "image": "https://a.espncdn.com/photo/2027/0101/r1766180_1296x729_16-9.jpg",
-   "published": "2027-01-01T08:31:02Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
-   "headline": "The key player who never gets Wrexham headlines",
-   "description": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13a5/live/9f3d9d40-0529-11f2-99bc-6bc8f8b395ce.jpg",
-   "published": "2027-01-01T08:25:39Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "espn-50936169",
-   "headline": "Mamelodi Sundowns vs. Orlando Pirates - Kick-off time, how to watch the PSL top of the table showdown",
-   "description": "Mamelodi Sundowns will host Orlando Pirates in a top-of-the-table South African Premiership clash at Loftus Versfeld on Tuesday.",
-   "url": "https://www.espn.com/espn/story/_/id/50936169/mamelodi-sundowns-orlando-pirates-kick-how-watch-psl",
-   "image": "https://a.espncdn.com/photo/2026/1010/r1728661_1296x729_16-9.jpg",
-   "published": "2027-01-01T08:08:23Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
    "id": "espn-50926349",
    "headline": "ESPN's Premier League midseason awards: Best players, worst signings, more",
    "description": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectations? Bill Connelly hands out ESPN's midseason awards.",
@@ -468,46 +938,6 @@
    "source": "ESPN"
   },
   {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-   "headline": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-   "description": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
-   "published": "2026-12-31T20:39:11Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-   "headline": "Everton to open talks with Espanyol striker Fernandez",
-   "description": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
-   "published": "2026-12-31T20:03:49Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-   "headline": "Everton to open talks with Espanyol striker Fernandez",
-   "description": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
-   "published": "2026-12-31T20:03:49Z",
-   "league": "转会",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
-   "headline": "Black football pioneer Stacey dies aged 82",
-   "description": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg",
-   "published": "2026-12-31T19:48:17Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
    "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
    "headline": "The men's footballers who could be on the move in January",
    "description": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
@@ -566,56 +996,6 @@
    "published": "2026-12-31T17:32:44Z",
    "league": "英超",
    "source": "ESPN"
-  },
-  {
-   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "headline": "Man Utd latest: 'Excellent relations' helped conclude JJ Gabriel's Real move",
-   "description": "",
-   "url": "https://www.skysports.com/football/live-blog/12691/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "",
-   "published": "2026-12-31T17:18:00Z",
-   "league": "转会",
-   "source": "Sky Sports"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-   "headline": "Everton aiming to have new owners by summer 2027",
-   "description": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
-   "published": "2026-12-31T17:01:59Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "headline": "Transfer Centre LIVE! English window open as JJ Gabriel speaks on Real move",
-   "description": "",
-   "url": "https://www.skysports.com/football/live-blog/12691/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-   "image": "",
-   "published": "2026-12-31T17:00:00Z",
-   "league": "转会",
-   "source": "Sky Sports"
-  },
-  {
-   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "headline": "Everton latest: Offer made for Espanyol striker",
-   "description": "",
-   "url": "https://www.skysports.com/football/live-blog/12691/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "",
-   "published": "2026-12-31T17:00:00Z",
-   "league": "转会",
-   "source": "Sky Sports"
-  },
-  {
-   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "headline": "Villa latest: 'Club appeal against Mings' red card in Liverpool loss'",
-   "description": "",
-   "url": "https://www.skysports.com/football/live-blog/12691/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "image": "",
-   "published": "2026-12-31T16:57:00Z",
-   "league": "转会",
-   "source": "Sky Sports"
   },
   {
    "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
@@ -758,36 +1138,6 @@
    "source": "ESPN"
   },
   {
-   "id": "espn-50928365",
-   "headline": "Sources: Real Madrid's Courtois out 3 weeks with ankle injury",
-   "description": "Real Madrid's Thibaut Courtois sprained his ankle in training on Thursday and sources said he will miss at least three weeks.",
-   "url": "https://www.espn.com/soccer/story/_/id/50928365/thibaut-courtois-leaves-real-madrid-training-ankle",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765994_1296x729_16-9.jpg",
-   "published": "2026-12-31T14:04:20Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-   "headline": "Farke signs new Leeds deal until 2029",
-   "description": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg",
-   "published": "2026-12-31T13:59:50Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-   "headline": "Farke signs new Leeds deal until 2029",
-   "description": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg",
-   "published": "2026-12-31T13:59:50Z",
-   "league": "转会",
-   "source": "BBC Sport"
-  },
-  {
    "id": "espn-50919093",
    "headline": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
    "description": "Your guide to watching LaLiga live on Disney+ in the UK and Ireland, including the latest fixtures, results, standings and key dates.",
@@ -858,16 +1208,6 @@
    "source": "ESPN"
   },
   {
-   "id": "espn-50928373",
-   "headline": "Tony Popovic confirms South Korean move after quitting Socceroos",
-   "description": "Just days after quitting as Socceroos coach, Tony Popovic has made his return to clubland official and will enter the new year as boss of a South Korean giant.",
-   "url": "https://www.espn.com/soccer/story/_/id/50928373/socceroos-tony-popovic-south-korean-giants-ulsan-hd",
-   "image": "https://a.espncdn.com/photo/2026/1228/r1764882_1296x518_5-2.jpg",
-   "published": "2026-12-31T12:23:39Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
    "id": "espn-50911361",
    "headline": "Manchester United's January transfer window: Budget, needs and potential exits",
    "description": "Kobbie Mainoo to go? Sign Robert Lewandowski? With relegation still a real risk, Mark Ogden and Gab Marcotti debate the bold January moves that could rescue Manchester United's season.",
@@ -916,26 +1256,6 @@
    "published": "2026-12-31T12:10:55Z",
    "league": "国家队",
    "source": "ESPN"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-   "headline": "Arsenal's Dowman signs first professional contract",
-   "description": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9bd/live/13a2e400-044a-11f2-b2f2-99ab563de293.jpg",
-   "published": "2026-12-31T12:01:21Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-   "headline": "Arsenal's Dowman signs first professional contract",
-   "description": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9bd/live/13a2e400-044a-11f2-b2f2-99ab563de293.jpg",
-   "published": "2026-12-31T12:01:21Z",
-   "league": "转会",
-   "source": "BBC Sport"
   },
   {
    "id": "Sky Sports-https://www.skysports.com/football/news/12691/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
@@ -958,176 +1278,6 @@
    "source": "ESPN"
   },
   {
-   "id": "espn-50928341",
-   "headline": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
-   "description": "Xabi Alonso has promised more opportunities for Chelsea's teenage forward Chizaram Ezenwata after an encouraging first start in Wednesday's 4-0 win at Ipswich.",
-   "url": "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765993_1296x729_16-9.jpg",
-   "published": "2026-12-31T11:38:30Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50928341",
-   "headline": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
-   "description": "Xabi Alonso has promised more opportunities for Chelsea's teenage forward Chizaram Ezenwata after an encouraging first start in Wednesday's 4-0 win at Ipswich.",
-   "url": "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765993_1296x729_16-9.jpg",
-   "published": "2026-12-31T11:38:30Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "headline": "Forest latest: Glasner reveals Ndoye set to miss a 'couple of games'",
-   "description": "",
-   "url": "https://www.skysports.com/football/live-blog/12691/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "",
-   "published": "2026-12-31T11:37:00Z",
-   "league": "转会",
-   "source": "Sky Sports"
-  },
-  {
-   "id": "espn-50928275",
-   "headline": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
-   "description": "Manchester United should not have been awarded a penalty in their defeat at Arsenal, the Premier League Key Match Incidents (KMI) Panel has unanimously ruled.",
-   "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
-   "image": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
-   "published": "2026-12-31T11:15:46Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50928275",
-   "headline": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
-   "description": "Manchester United should not have been awarded a penalty in their defeat at Arsenal, the Premier League Key Match Incidents (KMI) Panel has unanimously ruled.",
-   "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
-   "image": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
-   "published": "2026-12-31T11:15:46Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50928259",
-   "headline": "Nottingham Forest in talks to sign Sporting's Maxi Araújo - sources",
-   "description": "Nottingham Forest are working on a deal to bring in Sporting CP and Uruguay full back Maxi Araújo, sources have told ESPN.",
-   "url": "https://www.espn.com/soccer/story/_/id/50928259/nottingham-forest-transfer-maxi-araujo",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765990_1296x729_16-9.jpg",
-   "published": "2026-12-31T11:05:13Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50928259",
-   "headline": "Nottingham Forest in talks to sign Sporting's Maxi Araújo - sources",
-   "description": "Nottingham Forest are working on a deal to bring in Sporting CP and Uruguay full back Maxi Araújo, sources have told ESPN.",
-   "url": "https://www.espn.com/soccer/story/_/id/50928259/nottingham-forest-transfer-maxi-araujo",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765990_1296x729_16-9.jpg",
-   "published": "2026-12-31T11:05:13Z",
-   "league": "转会",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50928259",
-   "headline": "Nottingham Forest in talks to sign Sporting's Maxi Araújo - sources",
-   "description": "Nottingham Forest are working on a deal to bring in Sporting CP and Uruguay full back Maxi Araújo, sources have told ESPN.",
-   "url": "https://www.espn.com/soccer/story/_/id/50928259/nottingham-forest-transfer-maxi-araujo",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765990_1296x729_16-9.jpg",
-   "published": "2026-12-31T11:05:13Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50928020",
-   "headline": "African football was cinema in 2026 - ESPN's film-themed awards, from amazing to meh",
-   "description": "After an extraordinary year of implausible plot twists, memorable comebacks, heroes and villains, ESPN rolls out the red carpet for its 2026 African football awards.",
-   "url": "https://www.espn.com/espn/story/_/id/50928020/african-football-cinema-2026-espn-film-themed-awards",
-   "image": "https://a.espncdn.com/photo/2026/1027/r1736984_1296x729_16-9.jpg",
-   "published": "2026-12-31T10:07:36Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50928020",
-   "headline": "African football was cinema in 2026 - ESPN's film-themed awards, from amazing to meh",
-   "description": "After an extraordinary year of implausible plot twists, memorable comebacks, heroes and villains, ESPN rolls out the red carpet for its 2026 African football awards.",
-   "url": "https://www.espn.com/espn/story/_/id/50928020/african-football-cinema-2026-espn-film-themed-awards",
-   "image": "https://a.espncdn.com/photo/2026/1027/r1736984_1296x729_16-9.jpg",
-   "published": "2026-12-31T10:07:36Z",
-   "league": "国家队",
-   "source": "ESPN"
-  },
-  {
-   "id": "Sky Sports-https://www.skysports.com/football/live-blog/12691/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "headline": "Ipswich latest: Caretaker boss Aluko 'geared' for Arsenal test",
-   "description": "",
-   "url": "https://www.skysports.com/football/live-blog/12691/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-   "image": "",
-   "published": "2026-12-31T09:46:00Z",
-   "league": "转会",
-   "source": "Sky Sports"
-  },
-  {
-   "id": "espn-50865171",
-   "headline": "Chawinga to Vozinha - The 12 players who defined African football in 2026",
-   "description": "These aren't the continent's finest players of 2026, or the most successful, but their individual stories, considered alongside one another, tell the story of the African football year.",
-   "url": "https://www.espn.com/espn/story/_/id/50865171/chawinga-vozinha-12-players-defined-african-football-2026",
-   "image": "https://a.espncdn.com/photo/2026/0615/r1673689_1296x729_16-9.jpg",
-   "published": "2026-12-31T09:35:56Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50907446",
-   "headline": "Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-   "description": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
-   "url": "https://www.espn.com/espn/story/_/id/50907446/nigeria-breakout-stars-2026-usor-bassey-ajayi-bright-lights-gloom",
-   "image": "https://a.espncdn.com/photo/2026/1229/r1765190_1296x729_16-9.jpg",
-   "published": "2026-12-31T09:34:24Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50918294",
-   "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-   "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion race.",
-   "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-   "published": "2026-12-31T09:33:19Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50918294",
-   "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
-   "description": "While much of the Boxing Day attention was focused on the Premier League, Africa's English League Championship contingent took centre stage in the second tier as they reached the halfway point of a compelling promotion race.",
-   "url": "https://www.espn.com/espn/story/_/id/50918294/ayew-african-players-championship-charge-premier-league",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765542_1296x729_16-9.jpg",
-   "published": "2026-12-31T09:33:19Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-49703019",
-   "headline": "VAR review: Why was Newcastle's Dan Burn sent off with two balls on the pitch?",
-   "description": "Newcastle's Dan Burn was sent off for a serious foul play challenge on Nottingham Forest's Ryan Yates, but was the ball out of play?",
-   "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-red-penalty-handball-technology",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765986_1296x729_16-9.jpg",
-   "published": "2026-12-31T09:33:06Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-49703019",
-   "headline": "VAR review: Why was Newcastle's Dan Burn sent off with two balls on the pitch?",
-   "description": "Newcastle's Dan Burn was sent off for a serious foul play challenge on Nottingham Forest's Ryan Yates, but was the ball out of play?",
-   "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-red-penalty-handball-technology",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765986_1296x729_16-9.jpg",
-   "published": "2026-12-31T09:33:06Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
    "id": "Sky Sports-https://www.skysports.com/football/news/12691/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
    "headline": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
    "description": "Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 at Fulham.",
@@ -1136,186 +1286,6 @@
    "published": "2026-12-31T09:25:00Z",
    "league": "转会",
    "source": "Sky Sports"
-  },
-  {
-   "id": "espn-50918605",
-   "headline": "Five South American U21 stars who could transfer in January",
-   "description": "South America continues to be a destination to find some of the world's best young talent and here are five U21 players who could be leaving the continent soon.",
-   "url": "https://www.espn.com/soccer/story/_/id/50918605/south-american-stars-transfer-january-brazil-argentina",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765556_1296x729_16-9.jpg",
-   "published": "2026-12-31T09:05:49Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50918605",
-   "headline": "Five South American U21 stars who could transfer in January",
-   "description": "South America continues to be a destination to find some of the world's best young talent and here are five U21 players who could be leaving the continent soon.",
-   "url": "https://www.espn.com/soccer/story/_/id/50918605/south-american-stars-transfer-january-brazil-argentina",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765556_1296x729_16-9.jpg",
-   "published": "2026-12-31T09:05:49Z",
-   "league": "转会",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50927849",
-   "headline": "ESPN's 12 wishes for African football in 2027 (A drama-free AFCON, perhaps?!)",
-   "description": "With another AFCON on the horizon, potentially six teams heading to the Women's World Cup in Brazil, as well as a FIFA presidential election looming, here are ESPN's 12 wishes for African football in 2027.",
-   "url": "https://www.espn.com/espn/story/_/id/50927849/espn-12-wishes-african-football-2027-drama-free-afcon",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765982_1296x729_16-9.jpg",
-   "published": "2026-12-31T08:52:59Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50927849",
-   "headline": "ESPN's 12 wishes for African football in 2027 (A drama-free AFCON, perhaps?!)",
-   "description": "With another AFCON on the horizon, potentially six teams heading to the Women's World Cup in Brazil, as well as a FIFA presidential election looming, here are ESPN's 12 wishes for African football in 2027.",
-   "url": "https://www.espn.com/espn/story/_/id/50927849/espn-12-wishes-african-football-2027-drama-free-afcon",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765982_1296x729_16-9.jpg",
-   "published": "2026-12-31T08:52:59Z",
-   "league": "国家队",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50924155",
-   "headline": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
-   "description": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford.",
-   "url": "https://www.espn.com/soccer/story/_/id/50924155/frank-lampard-human-side-var-coventry-brentford",
-   "image": "https://a.espncdn.com/photo/2026/0917/r1718005_1296x729_16-9.jpg",
-   "published": "2026-12-31T08:24:42Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50924155",
-   "headline": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
-   "description": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford.",
-   "url": "https://www.espn.com/soccer/story/_/id/50924155/frank-lampard-human-side-var-coventry-brentford",
-   "image": "https://a.espncdn.com/photo/2026/0917/r1718005_1296x729_16-9.jpg",
-   "published": "2026-12-31T08:24:42Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50927755",
-   "headline": "Former Nigeria captain Ahmed Musa slams NPFL over failure to 'utilise my image'",
-   "description": "Former Nigeria captain Ahmed Musa has hit out at organisers of the Nigeria domestic league for failing to capitalize on his image and commercial appeal during his two-year return to the NPFL.",
-   "url": "https://www.espn.com/espn/story/_/id/50927755/former-nigeria-captain-ahmed-musa-npfl-image",
-   "image": "https://a.espncdn.com/photo/2025/0527/r1498882_1296x729_16-9.jpg",
-   "published": "2026-12-31T08:05:56Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-   "headline": "Transfer sagas and wonder kids - young players to watch in 2027",
-   "description": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png",
-   "published": "2026-12-31T08:05:56Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-   "headline": "Transfer sagas and wonder kids - young players to watch in 2027",
-   "description": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png",
-   "published": "2026-12-31T08:05:56Z",
-   "league": "转会",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "espn-50927816",
-   "headline": "Man United achieve Premier League first with rapid climb out of relegation zone",
-   "description": "Manchester United's resurgence over the festive period has seen them achieve something no English top-flight team has managed since 1910.",
-   "url": "https://www.espn.com/soccer/story/_/id/50927816/man-united-premier-league-relegation-zone",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765759_1296x729_16-9.jpg",
-   "published": "2026-12-31T08:01:03Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50927816",
-   "headline": "Man United achieve Premier League first with rapid climb out of relegation zone",
-   "description": "Manchester United's resurgence over the festive period has seen them achieve something no English top-flight team has managed since 1910.",
-   "url": "https://www.espn.com/soccer/story/_/id/50927816/man-united-premier-league-relegation-zone",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765759_1296x729_16-9.jpg",
-   "published": "2026-12-31T08:01:03Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50924034",
-   "headline": "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
-   "description": "Mikel Arteta has said that Myles Lewis-Skelly's continued absence from the Arsenal squad is related to \"form\" after Gunners fans sang the player's name during the 2-1 win at Fulham.",
-   "url": "https://www.espn.com/soccer/story/_/id/50924034/mikel-arteta-myles-lewis-skelly-arsenal",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765877_1296x729_16-9.jpg",
-   "published": "2026-12-31T07:17:52Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50924034",
-   "headline": "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
-   "description": "Mikel Arteta has said that Myles Lewis-Skelly's continued absence from the Arsenal squad is related to \"form\" after Gunners fans sang the player's name during the 2-1 win at Fulham.",
-   "url": "https://www.espn.com/soccer/story/_/id/50924034/mikel-arteta-myles-lewis-skelly-arsenal",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765877_1296x729_16-9.jpg",
-   "published": "2026-12-31T07:17:52Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50924166",
-   "headline": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-   "description": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
-   "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765885_3_1296x729_16-9.jpg",
-   "published": "2026-12-31T00:40:26Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50924166",
-   "headline": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-   "description": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
-   "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
-   "image": "https://a.espncdn.com/photo/2026/1231/r1765885_3_1296x729_16-9.jpg",
-   "published": "2026-12-31T00:40:26Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50924347",
-   "headline": "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-   "description": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa.",
-   "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765880_1296x729_16-9.jpg",
-   "published": "2026-12-31T00:31:36Z",
-   "league": "最新",
-   "source": "ESPN"
-  },
-  {
-   "id": "espn-50924347",
-   "headline": "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-   "description": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa.",
-   "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765880_1296x729_16-9.jpg",
-   "published": "2026-12-31T00:31:36Z",
-   "league": "英超",
-   "source": "ESPN"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
-   "headline": "Coventry can't afford defensive errors - Warnock",
-   "description": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League.",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/baba/live/cdad0120-04ac-11f2-83aa-1be806eb3ef7.jpg",
-   "published": "2026-12-31T00:08:36Z",
-   "league": "最新",
-   "source": "BBC Sport"
   },
   {
    "id": "BBC Sport-https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
@@ -1344,16 +1314,6 @@
    "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8284/live/1bb38e10-049f-11f2-857b-116d6e26972c.jpg",
    "published": "2026-12-30T23:08:07Z",
-   "league": "最新",
-   "source": "BBC Sport"
-  },
-  {
-   "id": "BBC Sport-https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
-   "headline": "VAR is being ruined by the 'human' element - Lampard",
-   "description": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c519/live/a28a83f0-049d-11f2-83aa-1be806eb3ef7.jpg",
-   "published": "2026-12-30T22:54:06Z",
    "league": "最新",
    "source": "BBC Sport"
   },
@@ -1388,42 +1348,12 @@
    "source": "Sky Sports"
   },
   {
-   "id": "Sky Sports-https://www.skysports.com/football/news/12691/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-   "headline": "Papers: Alexander-Arnold to reject PL return",
-   "description": "The top stories and transfer rumours from Sunday's newspapers...",
-   "url": "https://www.skysports.com/football/news/12691/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-   "image": "",
-   "published": "2026-12-26T22:15:00Z",
-   "league": "转会",
-   "source": "Sky Sports"
-  },
-  {
-   "id": "Sky Sports-https://www.skysports.com/football/news/12691/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
-   "headline": "Arsenal may reignite Vinicius Jr interest in January",
-   "description": "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, Sky Sports News&#160;understands.",
-   "url": "https://www.skysports.com/football/news/12691/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
-   "image": "",
-   "published": "2026-12-24T09:31:00Z",
-   "league": "转会",
-   "source": "Sky Sports"
-  },
-  {
    "id": "Sky Sports-https://www.skysports.com/football/news/12691/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
    "headline": "Every Premier League club's January transfer plans revealed",
    "description": "",
    "url": "https://www.skysports.com/football/news/12691/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
    "image": "",
    "published": "2026-12-22T13:51:00Z",
-   "league": "转会",
-   "source": "Sky Sports"
-  },
-  {
-   "id": "Sky Sports-https://www.skysports.com/football/news/12691/13626463/man-utd-transfers",
-   "headline": "Man Utd's most significant transfer window ever - but can they spend?",
-   "description": "Man Utd have their most significant transfer window ever ahead in January - and they need to make the very best of the market to help avoid relegation.",
-   "url": "https://www.skysports.com/football/news/12691/13626463/man-utd-transfers",
-   "image": "",
-   "published": "2026-12-21T14:00:00Z",
    "league": "转会",
    "source": "Sky Sports"
   }
