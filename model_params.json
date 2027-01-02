@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-02 21:51",
+  "updatedAt": "2027-01-02 22:42",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -1377,10 +1377,10 @@
       "lastUpdate": "2026-12-21"
     },
     "卡利亚里": {
-      "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 6,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.18,
+      "defBias": 1.18,
+      "n": 10,
+      "lastUpdate": "2027-01-02"
     },
     "威尼斯": {
       "attBias": 0.85,
@@ -1725,10 +1725,10 @@
       "lastUpdate": "2026-12-21"
     },
     "Cagliari": {
-      "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 2,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.18,
+      "defBias": 1.0483,
+      "n": 3,
+      "lastUpdate": "2027-01-02"
     },
     "Juve Stabia": {
       "attBias": 0.85,
@@ -3327,10 +3327,10 @@
       "lastUpdate": "2026-12-21"
     },
     "Genoa": {
-      "attBias": 0.85,
+      "attBias": 1.0483,
       "defBias": 1.18,
-      "n": 2,
-      "lastUpdate": "2026-12-21"
+      "n": 3,
+      "lastUpdate": "2027-01-02"
     },
     "Eldense": {
       "attBias": 1.18,
@@ -3357,10 +3357,10 @@
       "lastUpdate": "2026-12-21"
     },
     "热那亚": {
-      "attBias": 0.85,
+      "attBias": 1.18,
       "defBias": 1.18,
-      "n": 6,
-      "lastUpdate": "2026-12-21"
+      "n": 10,
+      "lastUpdate": "2027-01-02"
     },
     "吉达国民": {
       "attBias": 1.1293,
@@ -4249,6 +4249,7 @@
     "pl:2026-12-31|BD1",
     "pl:2026-12-31|BD14",
     "pl:2026-12-31|BD36",
+    "pl:2026-12-31|BD39",
     "pl:2026-12-31|BD46",
     "pl:2026-12-31|BD47",
     "pl:2026-12-31|BD48",
@@ -4266,6 +4267,7 @@
     "pl:2027-01-01|BD12",
     "pl:2027-01-01|BD14",
     "pl:2027-01-01|BD36",
+    "pl:2027-01-01|BD39",
     "pl:2027-01-01|BD6",
     "pl:2027-01-01|BD7",
     "pl:2027-01-01|BD8",
@@ -4278,6 +4280,8 @@
     "pl:2027-01-01|周五009",
     "pl:2027-01-02|BD36",
     "pl:2027-01-02|BD37",
+    "pl:2027-01-02|BD39",
+    "pl:2027-01-02|周六002",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4899,13 +4903,14 @@
     "pll:2027-01-02T01:30:00+08:00|伯恩利|谢菲尔德联",
     "pll:2027-01-02T04:00:00+08:00|利兹联|埃弗顿",
     "pll:2027-01-02T12:00:00+08:00|惠灵顿凤凰|纽卡斯尔喷气机",
-    "pll:2027-01-02T16:40:00+08:00|Sydney FC|Brisbane Roar FC"
+    "pll:2027-01-02T16:40:00+08:00|Sydney FC|Brisbane Roar FC",
+    "pll:2027-01-02T19:30:00+08:00|Cagliari|Genoa"
   ],
   "stats": {
-    "totalScored": 1096,
-    "wdlHits": 520,
-    "wdlHitRate": 47.45,
-    "avgBrier": 0.654,
+    "totalScored": 1101,
+    "wdlHits": 525,
+    "wdlHitRate": 47.68,
+    "avgBrier": 0.6535,
     "teamsLearned": 628
   },
   "publicModelsRef": [
