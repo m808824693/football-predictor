@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-02 22:42",
+  "updatedAt": "2027-01-02 23:40",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -262,9 +262,9 @@
     },
     "巴列卡诺": {
       "attBias": 1.18,
-      "defBias": 1.18,
-      "n": 8,
-      "lastUpdate": "2026-12-21"
+      "defBias": 1.1102,
+      "n": 10,
+      "lastUpdate": "2027-01-02"
     },
     "Athletic Club": {
       "attBias": 1.18,
@@ -423,10 +423,10 @@
       "lastUpdate": "2026-12-21"
     },
     "Atlético Madrid": {
-      "attBias": 1.18,
-      "defBias": 0.8692,
-      "n": 3,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.1425,
+      "defBias": 0.8896,
+      "n": 4,
+      "lastUpdate": "2027-01-02"
     },
     "斯图加特": {
       "attBias": 0.85,
@@ -459,10 +459,10 @@
       "lastUpdate": "2026-12-21"
     },
     "埃瓦尔": {
-      "attBias": 1.18,
+      "attBias": 0.85,
       "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-20"
+      "n": 4,
+      "lastUpdate": "2027-01-02"
     },
     "FC Andorra": {
       "attBias": 1.1213,
@@ -1227,10 +1227,10 @@
       "lastUpdate": "2026-12-19"
     },
     "邓迪联": {
-      "attBias": 1.1012,
-      "defBias": 0.8522,
-      "n": 8,
-      "lastUpdate": "2026-12-31"
+      "attBias": 1.0416,
+      "defBias": 1.049,
+      "n": 9,
+      "lastUpdate": "2027-01-02"
     },
     "圣米伦": {
       "attBias": 0.85,
@@ -1857,10 +1857,10 @@
       "lastUpdate": "2026-12-31"
     },
     "Dundee": {
-      "attBias": 1.062,
-      "defBias": 0.9134,
-      "n": 4,
-      "lastUpdate": "2026-12-31"
+      "attBias": 1.18,
+      "defBias": 0.864,
+      "n": 5,
+      "lastUpdate": "2027-01-02"
     },
     "Kalamata": {
       "attBias": 0.8528,
@@ -2133,10 +2133,10 @@
       "lastUpdate": "2026-12-21"
     },
     "Real Sociedad II": {
-      "attBias": 1.0401,
-      "defBias": 0.92,
-      "n": 2,
-      "lastUpdate": "2026-12-20"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2027-01-02"
     },
     "Maritimo": {
       "attBias": 0.8782,
@@ -2499,10 +2499,10 @@
       "lastUpdate": "2027-01-02"
     },
     "马德里竞技": {
-      "attBias": 1.18,
-      "defBias": 0.8744,
-      "n": 2,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.1466,
+      "defBias": 0.8949,
+      "n": 3,
+      "lastUpdate": "2027-01-02"
     },
     "巴伦西亚": {
       "attBias": 0.85,
@@ -2739,10 +2739,10 @@
       "lastUpdate": "2026-12-14"
     },
     "布莱顿": {
-      "attBias": 1.18,
-      "defBias": 1.095,
-      "n": 4,
-      "lastUpdate": "2026-12-30"
+      "attBias": 1.1744,
+      "defBias": 1.18,
+      "n": 5,
+      "lastUpdate": "2027-01-02"
     },
     "埃弗顿": {
       "attBias": 1.18,
@@ -2987,8 +2987,8 @@
     "曼联": {
       "attBias": 1.18,
       "defBias": 0.85,
-      "n": 7,
-      "lastUpdate": "2026-12-31"
+      "n": 8,
+      "lastUpdate": "2027-01-02"
     },
     "Girona": {
       "attBias": 0.8978,
@@ -4282,6 +4282,7 @@
     "pl:2027-01-02|BD37",
     "pl:2027-01-02|BD39",
     "pl:2027-01-02|周六002",
+    "pl:2027-01-02|周六003",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4904,13 +4905,17 @@
     "pll:2027-01-02T04:00:00+08:00|利兹联|埃弗顿",
     "pll:2027-01-02T12:00:00+08:00|惠灵顿凤凰|纽卡斯尔喷气机",
     "pll:2027-01-02T16:40:00+08:00|Sydney FC|Brisbane Roar FC",
-    "pll:2027-01-02T19:30:00+08:00|Cagliari|Genoa"
+    "pll:2027-01-02T19:30:00+08:00|Cagliari|Genoa",
+    "pll:2027-01-02T20:30:00+08:00|Dundee|邓迪联",
+    "pll:2027-01-02T20:30:00+08:00|布莱顿|曼联",
+    "pll:2027-01-02T21:00:00+08:00|埃瓦尔|Real Sociedad II",
+    "pll:2027-01-02T21:00:00+08:00|巴列卡诺|Atlético Madrid"
   ],
   "stats": {
-    "totalScored": 1101,
-    "wdlHits": 525,
-    "wdlHitRate": 47.68,
-    "avgBrier": 0.6535,
+    "totalScored": 1106,
+    "wdlHits": 528,
+    "wdlHitRate": 47.74,
+    "avgBrier": 0.653,
     "teamsLearned": 628
   },
   "publicModelsRef": [
