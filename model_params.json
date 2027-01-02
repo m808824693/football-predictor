@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-02 23:40",
+  "updatedAt": "2027-01-03 00:43",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -531,10 +531,10 @@
       "lastUpdate": "2027-01-01"
     },
     "Al Riyadh": {
-      "attBias": 0.85,
-      "defBias": 0.8589,
-      "n": 3,
-      "lastUpdate": "2026-12-22"
+      "attBias": 1.0483,
+      "defBias": 1.0208,
+      "n": 4,
+      "lastUpdate": "2027-01-03"
     },
     "Chennaiyin FC": {
       "attBias": 0.9776,
@@ -549,10 +549,10 @@
       "lastUpdate": "2026-12-21"
     },
     "Al Faisaly": {
-      "attBias": 0.9041,
-      "defBias": 1.0383,
-      "n": 2,
-      "lastUpdate": "2026-12-19"
+      "attBias": 1.0745,
+      "defBias": 1.18,
+      "n": 3,
+      "lastUpdate": "2027-01-03"
     },
     "Al Khaleej": {
       "attBias": 0.85,
@@ -1383,10 +1383,10 @@
       "lastUpdate": "2027-01-02"
     },
     "威尼斯": {
-      "attBias": 0.85,
+      "attBias": 1.18,
       "defBias": 1.18,
-      "n": 8,
-      "lastUpdate": "2026-12-21"
+      "n": 12,
+      "lastUpdate": "2027-01-03"
     },
     "奥格斯堡": {
       "attBias": 1.0248,
@@ -2409,10 +2409,10 @@
       "lastUpdate": "2026-12-20"
     },
     "拉齐奥": {
-      "attBias": 1.18,
-      "defBias": 0.8502,
-      "n": 4,
-      "lastUpdate": "2026-12-19"
+      "attBias": 0.85,
+      "defBias": 1.18,
+      "n": 8,
+      "lastUpdate": "2027-01-03"
     },
     "罗马": {
       "attBias": 0.85,
@@ -2619,10 +2619,10 @@
       "lastUpdate": "2026-12-19"
     },
     "Lazio": {
-      "attBias": 1.18,
-      "defBias": 0.8725,
-      "n": 2,
-      "lastUpdate": "2026-12-19"
+      "attBias": 0.9946,
+      "defBias": 1.18,
+      "n": 3,
+      "lastUpdate": "2027-01-03"
     },
     "Mumbai City FC": {
       "attBias": 1.1044,
@@ -2751,10 +2751,10 @@
       "lastUpdate": "2027-01-02"
     },
     "Torino": {
-      "attBias": 1.0948,
-      "defBias": 0.8839,
-      "n": 2,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.118,
+      "defBias": 1.0901,
+      "n": 3,
+      "lastUpdate": "2027-01-03"
     },
     "Lorient": {
       "attBias": 1.0852,
@@ -2889,10 +2889,10 @@
       "lastUpdate": "2026-12-20"
     },
     "佛罗伦萨": {
-      "attBias": 0.85,
-      "defBias": 1.0166,
-      "n": 7,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 11,
+      "lastUpdate": "2027-01-03"
     },
     "皇家社会": {
       "attBias": 1.0457,
@@ -3111,10 +3111,10 @@
       "lastUpdate": "2026-12-20"
     },
     "Fiorentina": {
-      "attBias": 0.85,
-      "defBias": 0.9611,
-      "n": 2,
-      "lastUpdate": "2026-12-21"
+      "attBias": 1.18,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2027-01-03"
     },
     "雅典AEK": {
       "attBias": 1.1745,
@@ -3645,10 +3645,10 @@
       "lastUpdate": "2026-12-21"
     },
     "都灵": {
-      "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 4,
-      "lastUpdate": "2026-12-21"
+      "attBias": 0.9571,
+      "defBias": 1.18,
+      "n": 7,
+      "lastUpdate": "2027-01-03"
     },
     "根克勒比利吉": {
       "attBias": 0.9826,
@@ -4250,6 +4250,7 @@
     "pl:2026-12-31|BD14",
     "pl:2026-12-31|BD36",
     "pl:2026-12-31|BD39",
+    "pl:2026-12-31|BD43",
     "pl:2026-12-31|BD46",
     "pl:2026-12-31|BD47",
     "pl:2026-12-31|BD48",
@@ -4268,6 +4269,8 @@
     "pl:2027-01-01|BD14",
     "pl:2027-01-01|BD36",
     "pl:2027-01-01|BD39",
+    "pl:2027-01-01|BD43",
+    "pl:2027-01-01|BD44",
     "pl:2027-01-01|BD6",
     "pl:2027-01-01|BD7",
     "pl:2027-01-01|BD8",
@@ -4281,8 +4284,12 @@
     "pl:2027-01-02|BD36",
     "pl:2027-01-02|BD37",
     "pl:2027-01-02|BD39",
+    "pl:2027-01-02|BD43",
+    "pl:2027-01-02|BD44",
     "pl:2027-01-02|周六002",
     "pl:2027-01-02|周六003",
+    "pl:2027-01-02|周六004",
+    "pl:2027-01-02|周六005",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4909,13 +4916,16 @@
     "pll:2027-01-02T20:30:00+08:00|Dundee|邓迪联",
     "pll:2027-01-02T20:30:00+08:00|布莱顿|曼联",
     "pll:2027-01-02T21:00:00+08:00|埃瓦尔|Real Sociedad II",
-    "pll:2027-01-02T21:00:00+08:00|巴列卡诺|Atlético Madrid"
+    "pll:2027-01-02T21:00:00+08:00|巴列卡诺|Atlético Madrid",
+    "pll:2027-01-02T21:30:00+08:00|Al Faisaly|Al Riyadh",
+    "pll:2027-01-02T22:00:00+08:00|Fiorentina|Lazio",
+    "pll:2027-01-02T22:00:00+08:00|Torino|威尼斯"
   ],
   "stats": {
-    "totalScored": 1106,
-    "wdlHits": 528,
-    "wdlHitRate": 47.74,
-    "avgBrier": 0.653,
+    "totalScored": 1116,
+    "wdlHits": 535,
+    "wdlHitRate": 47.94,
+    "avgBrier": 0.6521,
     "teamsLearned": 628
   },
   "publicModelsRef": [
