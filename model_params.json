@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-03 00:43",
+  "updatedAt": "2027-01-03 01:38",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -27,10 +27,10 @@
       "lastUpdate": "2026-12-12"
     },
     "水晶宫": {
-      "attBias": 0.85,
+      "attBias": 1.18,
       "defBias": 1.18,
-      "n": 20,
-      "lastUpdate": "2026-12-31"
+      "n": 23,
+      "lastUpdate": "2027-01-03"
     },
     "安德莱赫特": {
       "attBias": 1.18,
@@ -76,9 +76,9 @@
     },
     "桑德兰": {
       "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 17,
-      "lastUpdate": "2026-12-31"
+      "defBias": 0.9514,
+      "n": 20,
+      "lastUpdate": "2027-01-03"
     },
     "里昂": {
       "attBias": 0.9543,
@@ -357,10 +357,10 @@
       "lastUpdate": "2027-01-02"
     },
     "阿森纳": {
-      "attBias": 0.8509,
-      "defBias": 1.18,
-      "n": 18,
-      "lastUpdate": "2026-12-31"
+      "attBias": 0.85,
+      "defBias": 0.8602,
+      "n": 21,
+      "lastUpdate": "2027-01-03"
     },
     "皇家马德里": {
       "attBias": 1.1788,
@@ -405,10 +405,10 @@
       "lastUpdate": "2026-12-14"
     },
     "利物浦": {
-      "attBias": 1.18,
-      "defBias": 0.85,
-      "n": 15,
-      "lastUpdate": "2026-12-31"
+      "attBias": 1.0235,
+      "defBias": 1.18,
+      "n": 18,
+      "lastUpdate": "2027-01-03"
     },
     "FC Porto": {
       "attBias": 1.1331,
@@ -561,10 +561,10 @@
       "lastUpdate": "2026-12-19"
     },
     "Al Diriyah": {
-      "attBias": 1.18,
-      "defBias": 0.9113,
-      "n": 2,
-      "lastUpdate": "2026-12-19"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 3,
+      "lastUpdate": "2027-01-03"
     },
     "Al Fayha": {
       "attBias": 1.18,
@@ -1240,9 +1240,9 @@
     },
     "福尔柯克": {
       "attBias": 0.85,
-      "defBias": 1.13,
-      "n": 8,
-      "lastUpdate": "2026-12-31"
+      "defBias": 1.18,
+      "n": 10,
+      "lastUpdate": "2027-01-03"
     },
     "阿伯丁": {
       "attBias": 1.18,
@@ -1365,10 +1365,10 @@
       "lastUpdate": "2027-01-02"
     },
     "莱万特": {
-      "attBias": 0.8602,
-      "defBias": 1.0319,
-      "n": 5,
-      "lastUpdate": "2026-12-21"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 6,
+      "lastUpdate": "2027-01-03"
     },
     "阿拉维斯": {
       "attBias": 1.18,
@@ -1401,22 +1401,22 @@
       "lastUpdate": "2026-12-21"
     },
     "富勒姆": {
-      "attBias": 1.18,
-      "defBias": 1.1427,
-      "n": 13,
-      "lastUpdate": "2026-12-31"
+      "attBias": 0.85,
+      "defBias": 0.9125,
+      "n": 17,
+      "lastUpdate": "2027-01-03"
     },
     "布伦特福德": {
-      "attBias": 1.0664,
+      "attBias": 1.0711,
       "defBias": 1.18,
-      "n": 15,
-      "lastUpdate": "2026-12-31"
+      "n": 18,
+      "lastUpdate": "2027-01-03"
     },
     "伊普斯维奇": {
       "attBias": 0.85,
-      "defBias": 1.1337,
-      "n": 12,
-      "lastUpdate": "2026-12-31"
+      "defBias": 0.9683,
+      "n": 15,
+      "lastUpdate": "2027-01-03"
     },
     "纽卡斯尔联": {
       "attBias": 1.065,
@@ -1629,10 +1629,10 @@
       "lastUpdate": "2027-01-02"
     },
     "Burton Albion": {
-      "attBias": 0.8895,
-      "defBias": 1.18,
-      "n": 4,
-      "lastUpdate": "2026-12-30"
+      "attBias": 0.85,
+      "defBias": 1.0993,
+      "n": 5,
+      "lastUpdate": "2027-01-03"
     },
     "Reading": {
       "attBias": 0.85,
@@ -1647,10 +1647,10 @@
       "lastUpdate": "2027-01-02"
     },
     "Stockport County": {
-      "attBias": 0.9326,
+      "attBias": 0.8689,
       "defBias": 0.85,
-      "n": 4,
-      "lastUpdate": "2026-12-30"
+      "n": 5,
+      "lastUpdate": "2027-01-03"
     },
     "Neom SC": {
       "attBias": 1.18,
@@ -1851,10 +1851,10 @@
       "lastUpdate": "2026-12-28"
     },
     "基尔马诺克": {
-      "attBias": 0.85,
+      "attBias": 1.18,
       "defBias": 0.85,
-      "n": 8,
-      "lastUpdate": "2026-12-31"
+      "n": 10,
+      "lastUpdate": "2027-01-03"
     },
     "Dundee": {
       "attBias": 1.18,
@@ -1911,10 +1911,10 @@
       "lastUpdate": "2027-01-02"
     },
     "Luton Town": {
-      "attBias": 1.0973,
+      "attBias": 0.9025,
       "defBias": 1.18,
-      "n": 4,
-      "lastUpdate": "2026-12-30"
+      "n": 5,
+      "lastUpdate": "2027-01-03"
     },
     "Wigan Athletic": {
       "attBias": 1.18,
@@ -1923,10 +1923,10 @@
       "lastUpdate": "2027-01-02"
     },
     "Mansfield Town": {
-      "attBias": 1.062,
-      "defBias": 1.18,
-      "n": 5,
-      "lastUpdate": "2026-12-30"
+      "attBias": 0.9558,
+      "defBias": 1.1122,
+      "n": 6,
+      "lastUpdate": "2027-01-03"
     },
     "Wycombe Wanderers": {
       "attBias": 0.85,
@@ -1943,8 +1943,8 @@
     "Cambridge United": {
       "attBias": 0.85,
       "defBias": 0.85,
-      "n": 4,
-      "lastUpdate": "2026-12-30"
+      "n": 5,
+      "lastUpdate": "2027-01-03"
     },
     "Notts County": {
       "attBias": 1.072,
@@ -1953,10 +1953,10 @@
       "lastUpdate": "2027-01-02"
     },
     "普利茅斯": {
-      "attBias": 1.0983,
-      "defBias": 1.18,
-      "n": 5,
-      "lastUpdate": "2026-12-30"
+      "attBias": 1.18,
+      "defBias": 0.9705,
+      "n": 6,
+      "lastUpdate": "2027-01-03"
     },
     "牛津联": {
       "attBias": 0.85,
@@ -2061,10 +2061,10 @@
       "lastUpdate": "2027-01-02"
     },
     "Al Shabab": {
-      "attBias": 1.18,
-      "defBias": 1.18,
-      "n": 4,
-      "lastUpdate": "2026-12-22"
+      "attBias": 0.85,
+      "defBias": 0.85,
+      "n": 5,
+      "lastUpdate": "2027-01-03"
     },
     "Levadiakos": {
       "attBias": 1.18,
@@ -2433,10 +2433,10 @@
       "lastUpdate": "2026-12-21"
     },
     "诺丁汉森林": {
-      "attBias": 0.9947,
-      "defBias": 1.18,
-      "n": 9,
-      "lastUpdate": "2026-12-28"
+      "attBias": 0.8514,
+      "defBias": 0.8602,
+      "n": 12,
+      "lastUpdate": "2027-01-03"
     },
     "洛里昂": {
       "attBias": 1.18,
@@ -2476,15 +2476,15 @@
     },
     "哈茨": {
       "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 9,
-      "lastUpdate": "2026-12-31"
+      "defBias": 1.18,
+      "n": 11,
+      "lastUpdate": "2027-01-03"
     },
     "马瑟韦尔": {
-      "attBias": 0.9816,
-      "defBias": 1.0604,
-      "n": 7,
-      "lastUpdate": "2026-12-31"
+      "attBias": 1.0017,
+      "defBias": 0.9544,
+      "n": 8,
+      "lastUpdate": "2027-01-03"
     },
     "西悉尼漫步者": {
       "attBias": 1.18,
@@ -2506,9 +2506,9 @@
     },
     "巴伦西亚": {
       "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-20"
+      "defBias": 0.85,
+      "n": 4,
+      "lastUpdate": "2027-01-03"
     },
     "拉科鲁尼亚": {
       "attBias": 0.85,
@@ -2872,9 +2872,9 @@
     },
     "考文垂": {
       "attBias": 1.18,
-      "defBias": 1.18,
-      "n": 17,
-      "lastUpdate": "2026-12-31"
+      "defBias": 1.0235,
+      "n": 20,
+      "lastUpdate": "2027-01-03"
     },
     "阿斯顿维拉": {
       "attBias": 0.9942,
@@ -3280,9 +3280,9 @@
     },
     "赫尔城": {
       "attBias": 0.85,
-      "defBias": 1.18,
-      "n": 12,
-      "lastUpdate": "2026-12-30"
+      "defBias": 0.85,
+      "n": 15,
+      "lastUpdate": "2027-01-03"
     },
     "托特纳姆热刺": {
       "attBias": 1.18,
@@ -3531,16 +3531,16 @@
       "lastUpdate": "2026-12-20"
     },
     "希伯尼安": {
-      "attBias": 0.85,
+      "attBias": 1.18,
       "defBias": 0.85,
-      "n": 5,
-      "lastUpdate": "2026-12-31"
+      "n": 7,
+      "lastUpdate": "2027-01-03"
     },
     "St Johnstone": {
       "attBias": 0.85,
-      "defBias": 0.85,
-      "n": 3,
-      "lastUpdate": "2026-12-31"
+      "defBias": 0.8674,
+      "n": 4,
+      "lastUpdate": "2027-01-03"
     },
     "芬洛": {
       "attBias": 1.18,
@@ -3675,10 +3675,10 @@
       "lastUpdate": "2026-12-21"
     },
     "Nottingham Forest": {
-      "attBias": 1.18,
-      "defBias": 1.18,
-      "n": 3,
-      "lastUpdate": "2026-12-31"
+      "attBias": 1.1008,
+      "defBias": 1.062,
+      "n": 4,
+      "lastUpdate": "2027-01-03"
     },
     "Rangers": {
       "attBias": 1.1463,
@@ -4271,6 +4271,7 @@
     "pl:2027-01-01|BD39",
     "pl:2027-01-01|BD43",
     "pl:2027-01-01|BD44",
+    "pl:2027-01-01|BD48",
     "pl:2027-01-01|BD6",
     "pl:2027-01-01|BD7",
     "pl:2027-01-01|BD8",
@@ -4286,10 +4287,23 @@
     "pl:2027-01-02|BD39",
     "pl:2027-01-02|BD43",
     "pl:2027-01-02|BD44",
+    "pl:2027-01-02|BD45",
+    "pl:2027-01-02|BD46",
+    "pl:2027-01-02|BD47",
+    "pl:2027-01-02|BD48",
+    "pl:2027-01-02|BD49",
+    "pl:2027-01-02|BD55",
+    "pl:2027-01-02|BD56",
     "pl:2027-01-02|周六002",
     "pl:2027-01-02|周六003",
     "pl:2027-01-02|周六004",
     "pl:2027-01-02|周六005",
+    "pl:2027-01-02|周六006",
+    "pl:2027-01-02|周六007",
+    "pl:2027-01-02|周六008",
+    "pl:2027-01-02|周六009",
+    "pl:2027-01-02|周六010",
+    "pl:2027-01-02|周六011",
     "pll:2026-12-09T19:30:00+08:00|Odisha FC|FC GOA",
     "pll:2026-12-09T22:00:00+08:00|Mohun Bagan Super Giant|Bengaluru FC",
     "pll:2026-12-10T01:45:00+08:00|布拉迪斯拉发斯洛万体育|顿涅茨克矿工",
@@ -4919,13 +4933,25 @@
     "pll:2027-01-02T21:00:00+08:00|巴列卡诺|Atlético Madrid",
     "pll:2027-01-02T21:30:00+08:00|Al Faisaly|Al Riyadh",
     "pll:2027-01-02T22:00:00+08:00|Fiorentina|Lazio",
-    "pll:2027-01-02T22:00:00+08:00|Torino|威尼斯"
+    "pll:2027-01-02T22:00:00+08:00|Torino|威尼斯",
+    "pll:2027-01-02T22:55:00+08:00|Al Diriyah|Al Shabab",
+    "pll:2027-01-02T23:00:00+08:00|Cambridge United|Mansfield Town",
+    "pll:2027-01-02T23:00:00+08:00|Nottingham Forest|富勒姆",
+    "pll:2027-01-02T23:00:00+08:00|Stockport County|Burton Albion",
+    "pll:2027-01-02T23:00:00+08:00|利物浦|考文垂",
+    "pll:2027-01-02T23:00:00+08:00|哈茨|基尔马诺克",
+    "pll:2027-01-02T23:00:00+08:00|布伦特福德|水晶宫",
+    "pll:2027-01-02T23:00:00+08:00|普利茅斯|Luton Town",
+    "pll:2027-01-02T23:00:00+08:00|桑德兰|赫尔城",
+    "pll:2027-01-02T23:00:00+08:00|福尔柯克|希伯尼安",
+    "pll:2027-01-02T23:00:00+08:00|阿森纳|伊普斯维奇",
+    "pll:2027-01-02T23:00:00+08:00|马瑟韦尔|St Johnstone"
   ],
   "stats": {
-    "totalScored": 1116,
-    "wdlHits": 535,
-    "wdlHitRate": 47.94,
-    "avgBrier": 0.6521,
+    "totalScored": 1142,
+    "wdlHits": 550,
+    "wdlHitRate": 48.16,
+    "avgBrier": 0.6495,
     "teamsLearned": 628
   },
   "publicModelsRef": [
