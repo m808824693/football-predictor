@@ -1,6 +1,6 @@
 {
   "version": "20261212-181",
-  "updatedAt": "2027-01-02 18:43",
+  "updatedAt": "2027-01-02 19:39",
   "calS": 0.6,
   "weights": {
     "dc": 0.45,
@@ -1155,10 +1155,10 @@
       "lastUpdate": "2027-01-01"
     },
     "Sydney FC": {
-      "attBias": 1.1186,
-      "defBias": 1.0756,
-      "n": 3,
-      "lastUpdate": "2026-12-28"
+      "attBias": 1.18,
+      "defBias": 1.1196,
+      "n": 4,
+      "lastUpdate": "2027-01-02"
     },
     "Cerezo Osaka": {
       "attBias": 1.062,
@@ -1191,10 +1191,10 @@
       "lastUpdate": "2026-12-31"
     },
     "Brisbane Roar FC": {
-      "attBias": 0.9492,
+      "attBias": 0.988,
       "defBias": 1.18,
-      "n": 4,
-      "lastUpdate": "2026-12-30"
+      "n": 5,
+      "lastUpdate": "2027-01-02"
     },
     "大阪钢巴": {
       "attBias": 1.18,
@@ -4898,13 +4898,14 @@
     "pll:2027-01-02T00:30:00+08:00|Al Nassr|利雅得新月",
     "pll:2027-01-02T01:30:00+08:00|伯恩利|谢菲尔德联",
     "pll:2027-01-02T04:00:00+08:00|利兹联|埃弗顿",
-    "pll:2027-01-02T12:00:00+08:00|惠灵顿凤凰|纽卡斯尔喷气机"
+    "pll:2027-01-02T12:00:00+08:00|惠灵顿凤凰|纽卡斯尔喷气机",
+    "pll:2027-01-02T16:40:00+08:00|Sydney FC|Brisbane Roar FC"
   ],
   "stats": {
-    "totalScored": 1095,
+    "totalScored": 1096,
     "wdlHits": 520,
-    "wdlHitRate": 47.49,
-    "avgBrier": 0.6539,
+    "wdlHitRate": 47.45,
+    "avgBrier": 0.654,
     "teamsLearned": 628
   },
   "publicModelsRef": [
